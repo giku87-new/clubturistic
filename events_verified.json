@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Spectacolul \"Cenușăreasa\" - Teatrul Licurici",
+    "city": "Chișinău",
+    "date": "2026-11-28T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Spectacol interactiv \"Jup, un pisoi de soi\" - Planeta Clounella",
+    "city": "Chișinău",
+    "date": "2026-11-29T12:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Povestea de iarnă și Magia Crăciunului",
+    "city": "Chișinău",
+    "date": "2026-12-05T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Spectacol de păpuși \"Făt-Frumos din Lacrimă\"",
+    "city": "Chișinău",
+    "date": "2026-12-06T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Atelier creativ de pictură și olărit pentru copii",
+    "city": "Chișinău",
+    "date": "2026-12-12T10:00:00",
+    "source_url": "https://familia.md",
+    "verified": true,
+    "website_social": "https://familia.md"
+  },
+  {
+    "name": "Spectacol interactiv pentru copii \"Guguță și prietenii\"",
+    "city": "Chișinău",
+    "date": "2026-12-13T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Orășelul de Crăciun și Atelierele lui Moș Crăciun",
+    "city": "Chișinău",
+    "date": "2026-12-15T15:00:00",
+    "source_url": "https://afisha.md",
+    "verified": true,
+    "website_social": "https://afisha.md"
+  },
+  {
+    "name": "Povestea Crăiasa Zăpezii",
+    "city": "Chișinău",
+    "date": "2026-12-19T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  },
+  {
+    "name": "Concert festiv de Anul Nou pentru familie",
+    "city": "Chișinău",
+    "date": "2026-12-20T12:00:00",
+    "source_url": "https://afisha.md",
+    "verified": true,
+    "website_social": "https://afisha.md"
+  },
+  {
+    "name": "Spectacol matineu \"Magia Anului Nou\"",
+    "city": "Chișinău",
+    "date": "2026-12-26T11:00:00",
+    "source_url": "https://iticket.md",
+    "verified": true,
+    "website_social": "https://iticket.md"
+  }
+]

@@ -1,0 +1,8 @@
+- id: 001
+  description: >-
+    Add a Flask endpoint `/hello` that returns JSON {"msg":"Hello, world!"}
+  type: code_gen
+- id: 002
+  description: >-
+    Write a pytest for the `/hello` endpoint covering a successful response.
+  type: test_write

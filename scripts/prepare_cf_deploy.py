@@ -136,9 +136,7 @@ def generate_kv_payloads() -> None:
     static_entries = [
         {"key": "__static__/index.html", "value": read_utf8("index.html")},
         {"key": "__static__/detail.html", "value": read_utf8("detail.html")},
-        {"key": "__static__/admin.html", "value": read_utf8("admin.html")},
         {"key": "__static__/js/app.js", "value": read_utf8(os.path.join("js", "app.js"))},
-        {"key": "__static__/js/admin.js", "value": read_utf8(os.path.join("js", "admin.js"))},
     ]
 
     logo_path = os.path.join(IMAGES_DIR, "logo.png")

@@ -54,7 +54,13 @@ def main() -> None:
     run_step([*npx_prefix, "deploy"], cwd=CF_DIR, env=env)
 
     # Verificare live automata post-deploy
-    with urllib.request.urlopen(urllib.request.Request(f"{LIVE_BASE}/api/stats", headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+    with urllib.request.urlopen(
+        urllib.request.Request(
+            f"{LIVE_BASE}/api/stats",
+            headers={"User-Agent": "Mozilla/5.0", "X-CT-Client": "1", "Referer": f"{LIVE_BASE}/"},
+        ),
+        timeout=20,
+    ) as r:
         assert r.status == 200
         stats = json.loads(r.read().decode("utf-8"))
         print("LIVE /api/stats:", stats)

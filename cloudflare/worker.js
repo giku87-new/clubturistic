@@ -17,9 +17,16 @@ import {
 import { MEDIA_SOURCES } from "./media_sources.js";
 import { runMonitorScan } from "./monitor.js";
 
+const SECURITY_HEADERS = {
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+};
+
 const HTML_HEADERS = {
   "Content-Type": "text/html; charset=utf-8",
   "Cache-Control": "public, max-age=300",
+  ...SECURITY_HEADERS,
 };
 
 function jsonResponse(data, status = 200, extraHeaders = {}) {
@@ -27,9 +34,22 @@ function jsonResponse(data, status = 200, extraHeaders = {}) {
     status,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
+      ...SECURITY_HEADERS,
       ...extraHeaders,
     },
   });
+}
+
+function isAllowedApiRequest(request, url) {
+  if (request.headers.get("X-CT-Client") !== "1") return false;
+  if (request.headers.get("Sec-Fetch-Mode") === "navigate") return false;
+  const fetchSite = request.headers.get("Sec-Fetch-Site");
+  if (fetchSite && fetchSite !== "same-origin") return false;
+  const origin = request.headers.get("Origin");
+  if (origin && origin !== url.origin) return false;
+  const referer = request.headers.get("Referer");
+  if (referer && !referer.startsWith(`${url.origin}/`)) return false;
+  return true;
 }
 
 function escapeHtmlAttr(val) {
@@ -149,6 +169,7 @@ async function serveStaticFromKv(env, kvKey, contentType, cacheControl) {
     headers: {
       "Content-Type": contentType,
       "Cache-Control": cacheControl,
+      ...SECURITY_HEADERS,
     },
   });
 }
@@ -703,15 +724,28 @@ export default {
     console.log(JSON.stringify({ message: "incoming_request", method, path: pathname }));
 
     try {
+      // Dezactivăm complet rutele de administrare pe site-ul public
+      if (
+        pathname === "/admin" ||
+        pathname === "/admin.html" ||
+        pathname === "/static/js/admin.js" ||
+        pathname.startsWith("/api/admin/")
+      ) {
+        return new Response("Not Found", {
+          status: 404,
+          headers: { "Cache-Control": "no-store", ...SECURITY_HEADERS },
+        });
+      }
+
       // Static HTML, SEO & JS routes
       if (method === "GET" && (pathname === "/" || pathname === "/index.html")) {
         return serveStaticFromKv(env, "__static__/index.html", "text/html; charset=utf-8", "public, max-age=300");
       }
       if (method === "GET" && pathname === "/robots.txt") {
-        const body = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/admin/\nSitemap: ${url.origin}/sitemap.xml\n`;
+        const body = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: ${url.origin}/sitemap.xml\n`;
         return new Response(body, {
           status: 200,
-          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+          headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600", ...SECURITY_HEADERS },
         });
       }
       if (method === "GET" && (pathname === "/sitemap.xml" || pathname === "/static/sitemap.xml")) {
@@ -741,14 +775,8 @@ export default {
           headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" },
         });
       }
-      if (method === "GET" && (pathname === "/admin" || pathname === "/admin.html")) {
-        return serveStaticFromKv(env, "__static__/admin.html", "text/html; charset=utf-8", "no-store");
-      }
       if (method === "GET" && pathname === "/static/js/app.js") {
         return serveStaticFromKv(env, "__static__/js/app.js", "application/javascript; charset=utf-8", "public, max-age=3600");
-      }
-      if (method === "GET" && pathname === "/static/js/admin.js") {
-        return serveStaticFromKv(env, "__static__/js/admin.js", "application/javascript; charset=utf-8", "public, max-age=3600");
       }
       if (method === "GET" && pathname.startsWith("/static/images/")) {
         const filename = decodeURIComponent(pathname.slice("/static/images/".length));
@@ -770,35 +798,45 @@ export default {
         return renderDetailPage(env, url, "locatie", row);
       }
 
-      // Public JSON API
-      if (method === "GET" && pathname === "/api/evenimente") {
-        return handleGetEvenimente(env, searchParams);
-      }
+      // Export calendar (.ics) — public și direct descărcabil
       if (method === "GET" && pathname.startsWith("/api/evenimente/") && pathname.endsWith("/ics")) {
         const slug = decodeURIComponent(pathname.slice("/api/evenimente/".length, -"/ics".length));
         return handleGetEventIcs(env, slug);
       }
-      if (method === "GET" && pathname.startsWith("/api/evenimente/")) {
-        const slug = decodeURIComponent(pathname.slice("/api/evenimente/".length));
-        const row = await env.DB.prepare("SELECT * FROM evenimente WHERE slug = ?").bind(slug).first();
-        return row ? jsonResponse(serializeRow(row)) : jsonResponse({ detail: "Evenimentul nu a fost găsit" }, 404);
-      }
-      if (method === "GET" && pathname === "/api/locatii") {
-        return handleGetLocatii(env, searchParams);
-      }
-      if (method === "GET" && pathname.startsWith("/api/locatii/")) {
-        const slug = decodeURIComponent(pathname.slice("/api/locatii/".length));
-        const row = await env.DB.prepare("SELECT * FROM locatii WHERE slug = ?").bind(slug).first();
-        return row ? jsonResponse(serializeRow(row)) : jsonResponse({ detail: "Locația nu a fost găsită" }, 404);
-      }
-      if (method === "GET" && pathname === "/api/hramuri") {
-        return handleGetHramuri(env, searchParams);
-      }
-      if (method === "GET" && pathname === "/api/stats") {
-        return handleGetStats(env);
-      }
-      if (method === "POST" && pathname === "/api/propuneri") {
-        return handleCreatePropunere(request, env);
+
+      // JSON API protejat împotriva navigării directe din browser
+      if (pathname.startsWith("/api/")) {
+        if (!isAllowedApiRequest(request, url)) {
+          return new Response("Forbidden", {
+            status: 403,
+            headers: { "Cache-Control": "no-store", ...SECURITY_HEADERS },
+          });
+        }
+        if (method === "GET" && pathname === "/api/evenimente") {
+          return handleGetEvenimente(env, searchParams);
+        }
+        if (method === "GET" && pathname.startsWith("/api/evenimente/")) {
+          const slug = decodeURIComponent(pathname.slice("/api/evenimente/".length));
+          const row = await env.DB.prepare("SELECT * FROM evenimente WHERE slug = ?").bind(slug).first();
+          return row ? jsonResponse(serializeRow(row)) : jsonResponse({ detail: "Evenimentul nu a fost găsit" }, 404);
+        }
+        if (method === "GET" && pathname === "/api/locatii") {
+          return handleGetLocatii(env, searchParams);
+        }
+        if (method === "GET" && pathname.startsWith("/api/locatii/")) {
+          const slug = decodeURIComponent(pathname.slice("/api/locatii/".length));
+          const row = await env.DB.prepare("SELECT * FROM locatii WHERE slug = ?").bind(slug).first();
+          return row ? jsonResponse(serializeRow(row)) : jsonResponse({ detail: "Locația nu a fost găsită" }, 404);
+        }
+        if (method === "GET" && pathname === "/api/hramuri") {
+          return handleGetHramuri(env, searchParams);
+        }
+        if (method === "GET" && pathname === "/api/stats") {
+          return handleGetStats(env);
+        }
+        if (method === "POST" && pathname === "/api/propuneri") {
+          return handleCreatePropunere(request, env);
+        }
       }
 
       // Admin API (Protected)

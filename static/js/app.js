@@ -189,9 +189,17 @@ function eventMatchesWeek7(e) {
 // DATA LOADING
 // ============================================================================
 
+function apiFetch(url, options = {}) {
+  const headers = {
+    ...(options.headers || {}),
+    "X-CT-Client": "1",
+  };
+  return fetch(url, { ...options, headers });
+}
+
 async function fetchStats() {
   try {
-    const res = await fetch("/api/stats");
+    const res = await apiFetch("/api/stats");
     if (!res.ok) return;
     const stats = await res.json();
     const set = (id, val) => {
@@ -209,9 +217,9 @@ async function fetchStats() {
 async function preloadAllData() {
   try {
     const [evRes, locRes, hrRes] = await Promise.all([
-      fetch("/api/evenimente"),
-      fetch("/api/locatii"),
-      fetch("/api/hramuri"),
+      apiFetch("/api/evenimente"),
+      apiFetch("/api/locatii"),
+      apiFetch("/api/hramuri"),
     ]);
     if (evRes.ok) allEventsCache = (await evRes.json()).items || [];
     if (locRes.ok) allLocationsCache = (await locRes.json()).items || [];
@@ -515,9 +523,9 @@ async function applyAndRender() {
   if (q) {
     const qp = new URLSearchParams({ q });
     const [evRes, locRes, hrRes] = await Promise.all([
-      fetch(`/api/evenimente?${qp.toString()}`),
-      fetch(`/api/locatii?${qp.toString()}`),
-      fetch(`/api/hramuri?${qp.toString()}`),
+      apiFetch(`/api/evenimente?${qp.toString()}`),
+      apiFetch(`/api/locatii?${qp.toString()}`),
+      apiFetch(`/api/hramuri?${qp.toString()}`),
     ]);
     if (evRes.ok) eventsPool = (await evRes.json()).items || [];
     if (locRes.ok) locsPool = (await locRes.json()).items || [];
@@ -837,7 +845,7 @@ async function openQuickPreview(kind, slug) {
       ? `/api/evenimente/${encodeURIComponent(slug)}`
       : `/api/locatii/${encodeURIComponent(slug)}`;
   try {
-    const res = await fetch(endpoint);
+    const res = await apiFetch(endpoint);
     if (!res.ok) return;
     const item = await res.json();
     const detailPath =
@@ -933,7 +941,7 @@ async function submitProposal(ev) {
   };
 
   try {
-    const res = await fetch("/api/propuneri", {
+    const res = await apiFetch("/api/propuneri", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),

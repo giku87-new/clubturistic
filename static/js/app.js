@@ -1,6 +1,6 @@
 /**
- * ClubTuristic.md — Portal Public (Travlocals / Moldova.travel / Afisha-inspired)
- * Planificator pe 7 zile, Calendar lunar, „Aproape de mine” GPS, Căutare FTS5 și Hartă Live Leaflet.
+ * ClubTuristic.md — Planificator 7 Zile (Moldova Autentică)
+ * Doar următoarele 7 zile, căutare FTS5, „Aproape de mine” GPS și salvare rapidă în Calendar (.ics + Google Calendar).
  */
 
 const RO_MONTHS = [
@@ -13,31 +13,19 @@ const RO_DAYS_FULL = ["Duminică", "Luni", "Marți", "Miercuri", "Joi", "Vineri"
 const CHISINAU_COORDS = { lat: 47.0105, lng: 28.8638 };
 
 let activeTab = "plan"; // "plan" | "evenimente" | "locatii" | "hramuri"
-let dateMode = "week7"; // "week7" | "day" | "month" | "all"
+let dateMode = "week7"; // "week7" | "day"
 let selectedDateIso = "";
-let selectedMonthIdx = null;
-let selectedMonthYear = new Date().getFullYear();
-
-let calViewYear = new Date().getFullYear();
-let calViewMonth = new Date().getMonth();
 
 let userCoords = { lat: CHISINAU_COORDS.lat, lng: CHISINAU_COORDS.lng, isGps: false };
 let radiusKm = 0; // 0 = Toată țara, else 25 / 50 / 100
-let filterByMapBounds = false;
 
 let allEventsCache = [];
 let allLocationsCache = [];
 let allHramuriCache = [];
-
 let searchTimer = null;
-let mapMoveTimer = null;
-let leafletMap = null;
-let mapMarkersLayer = null;
-let mapOverlayLayer = null;
-let markerRegistry = new Map();
 
 // ============================================================================
-// UTILS: XSS-SAFE, DATES, HAVERSINE DISTANCE
+// UTILS: XSS-SAFE, DATES, HAVERSINE, GOOGLE CALENDAR LINK
 // ============================================================================
 
 function escapeHtml(val) {
@@ -117,8 +105,26 @@ function formatDistanceLabel(km) {
   return km <= 2 ? "În Chișinău" : `${km} km de Chișinău`;
 }
 
+function buildGoogleCalendarUrl(e) {
+  const startRaw = (e.data_start || e.urmatoarea_data_estimata || toIsoDate(new Date())).slice(0, 10);
+  const startDt = parseIsoDate(startRaw) || new Date();
+  const endDt = parseIsoDate((e.data_end || "").slice(0, 10)) || new Date(startDt);
+  const nextDay = new Date(endDt);
+  nextDay.setDate(nextDay.getDate() + 1);
+  const fmt = (d) => toIsoDate(d).replace(/-/g, "");
+
+  const params = new URLSearchParams({
+    action: "TEMPLATE",
+    text: e.titlu || "Eveniment ClubTuristic.md",
+    dates: `${fmt(startDt)}/${fmt(nextDay)}`,
+    details: `${e.descriere_scurta || ""}\n\nDetalii: https://clubturistic.md/eveniment/${e.slug || ""}`.trim(),
+    location: [e.locatie_exacta, e.localitate, e.raion, "Moldova"].filter(Boolean).join(", "),
+  });
+  return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
 // ============================================================================
-// SMART DAY & CALENDAR MATCHING
+// 7-DAY MATCHING
 // ============================================================================
 
 function getWeeklyWeekdayIndices(event) {
@@ -131,7 +137,7 @@ function getWeeklyWeekdayIndices(event) {
   if (txt.includes("joi")) days.push(4);
   if (txt.includes("vineri")) days.push(5);
   if (txt.includes("sambat")) days.push(6);
-  if (days.length === 0) days.push(6); // Default weekend market: Saturday
+  if (days.length === 0) days.push(6);
   return days;
 }
 
@@ -140,19 +146,16 @@ function eventMatchesDate(e, dateObj) {
   const dow = dateObj.getDay();
   const monthNameNorm = stripDiacritics(RO_MONTHS[dateObj.getMonth()]);
 
-  // 1. Exact confirmed range
   if (e.data_start) {
     const start = e.data_start.slice(0, 10);
     const end = (e.data_end || e.data_start).slice(0, 10);
     if (iso >= start && iso <= end) return true;
   }
 
-  // 2. Estimated next date
   if (e.urmatoarea_data_estimata && e.urmatoarea_data_estimata.slice(0, 10) === iso) {
     return true;
   }
 
-  // 3. Weekly recurring (e.g. EcoLocal every Saturday)
   const statusNorm = stripDiacritics(e.status_data);
   if (statusNorm.includes("saptamanal")) {
     const activeMonthsNorm = stripDiacritics(`${e.luni_active || ""} ${e.luna_principala || ""}`);
@@ -166,7 +169,6 @@ function eventMatchesDate(e, dateObj) {
     }
   }
 
-  // 4. Daily seasonal fair in active month (e.g. Târgul de Crăciun in Decembrie)
   const dataTxtNorm = stripDiacritics(e.data_text);
   const activeMonthsNorm = stripDiacritics(`${e.luni_active || ""} ${e.luna_principala || ""}`);
   if (
@@ -180,21 +182,7 @@ function eventMatchesDate(e, dateObj) {
 }
 
 function eventMatchesWeek7(e) {
-  const days = getNext7Days();
-  return days.some((d) => eventMatchesDate(e, d));
-}
-
-function eventMatchesMonth(e, monthIdx) {
-  const monthNameNorm = stripDiacritics(RO_MONTHS[monthIdx]);
-  const fields = stripDiacritics(`${e.luna_principala || ""} ${e.luni_active || ""} ${e.data_text || ""}`);
-  if (fields.includes(monthNameNorm) || fields.includes("tot anul") || fields.includes("permanent")) {
-    return true;
-  }
-  if (e.data_start) {
-    const m = Number(e.data_start.slice(5, 7)) - 1;
-    if (m === monthIdx) return true;
-  }
-  return false;
+  return getNext7Days().some((d) => eventMatchesDate(e, d));
 }
 
 // ============================================================================
@@ -234,7 +222,7 @@ async function preloadAllData() {
 }
 
 // ============================================================================
-// 7-DAY TYPOGRAPHIC RIBBON & MONTHLY CALENDAR MODAL
+// 7-DAY TYPOGRAPHIC RIBBON
 // ============================================================================
 
 function renderWeekStrip() {
@@ -278,20 +266,12 @@ function renderWeekStrip() {
     })
     .join("");
 
-  // Sync active states of "Toate 7 zile" & "Tot anul"
   const btn7 = document.getElementById("btnAll7Days");
-  const btnAll = document.getElementById("btnAllYear");
   if (btn7) {
     btn7.className =
       dateMode === "week7"
         ? "px-4 py-2 rounded-full bg-[#141414] text-white text-xs font-bold transition shadow-xs"
         : "px-4 py-2 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs font-semibold transition";
-  }
-  if (btnAll) {
-    btnAll.className =
-      dateMode === "all"
-        ? "px-3.5 py-2 rounded-full bg-[#141414] text-white text-xs font-bold transition"
-        : "px-3.5 py-2 rounded-full border border-stone-300 hover:border-stone-500 text-xs font-semibold text-stone-700 transition";
   }
 
   updateHeroDateLabel();
@@ -303,7 +283,10 @@ function updateHeroDateLabel() {
   const span = el.querySelector("span");
   if (!span) return;
 
-  if (dateMode === "week7") {
+  if (dateMode === "day" && selectedDateIso) {
+    const d = parseIsoDate(selectedDateIso);
+    span.innerText = d ? `${RO_DAYS_FULL[d.getDay()]}, ${d.getDate()} ${RO_MONTHS[d.getMonth()]}` : selectedDateIso;
+  } else {
     const days = getNext7Days();
     const first = days[0];
     const last = days[6];
@@ -311,23 +294,16 @@ function updateHeroDateLabel() {
     span.innerText = sameMonth
       ? `${first.getDate()}–${last.getDate()} ${RO_MONTHS[first.getMonth()]} (7 zile)`
       : `${first.getDate()} ${RO_MONTHS[first.getMonth()].slice(0, 3)} – ${last.getDate()} ${RO_MONTHS[last.getMonth()].slice(0, 3)}`;
-  } else if (dateMode === "day" && selectedDateIso) {
-    const d = parseIsoDate(selectedDateIso);
-    span.innerText = d ? `${RO_DAYS_FULL[d.getDay()]}, ${d.getDate()} ${RO_MONTHS[d.getMonth()]}` : selectedDateIso;
-  } else if (dateMode === "month" && selectedMonthIdx !== null) {
-    span.innerText = `Luna ${RO_MONTHS[selectedMonthIdx]} ${selectedMonthYear}`;
-  } else {
-    span.innerText = "Tot anul (catalog complet)";
   }
 }
 
 function selectDateMode(mode) {
-  dateMode = mode;
-  if (mode !== "day") selectedDateIso = "";
-  if (mode !== "month") selectedMonthIdx = null;
-  if (mode === "week7" && activeTab === "hramuri") {
+  dateMode = mode === "day" ? "day" : "week7";
+  if (dateMode !== "day") selectedDateIso = "";
+  if (activeTab === "hramuri") {
     activeTab = "plan";
     syncTabButtons();
+    updateFilterVisibility();
   }
   renderWeekStrip();
   applyAndRender();
@@ -336,141 +312,47 @@ function selectDateMode(mode) {
 function selectSingleDay(iso) {
   dateMode = "day";
   selectedDateIso = iso;
-  selectedMonthIdx = null;
   if (activeTab === "hramuri" || activeTab === "locatii") {
     activeTab = "plan";
     syncTabButtons();
+    updateFilterVisibility();
   }
-  renderWeekStrip();
-  applyAndRender();
-}
-
-function openCalendarModal() {
-  const modal = document.getElementById("calendarModal");
-  if (!modal) return;
-  renderCalendarModal();
-  modal.classList.remove("hidden");
-}
-
-function closeCalendarModal() {
-  const modal = document.getElementById("calendarModal");
-  if (modal) modal.classList.add("hidden");
-}
-
-function shiftCalendarMonth(delta) {
-  calViewMonth += delta;
-  if (calViewMonth < 0) {
-    calViewMonth = 11;
-    calViewYear -= 1;
-  } else if (calViewMonth > 11) {
-    calViewMonth = 0;
-    calViewYear += 1;
-  }
-  renderCalendarModal();
-}
-
-function renderCalendarModal() {
-  const titleEl = document.getElementById("calMonthTitle");
-  const gridEl = document.getElementById("calDaysGrid");
-  if (!titleEl || !gridEl) return;
-
-  titleEl.innerText = `${RO_MONTHS[calViewMonth]} ${calViewYear}`;
-
-  const firstDay = new Date(calViewYear, calViewMonth, 1);
-  const startOffset = (firstDay.getDay() + 6) % 7; // Monday = 0
-  const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
-  const todayIso = toIsoDate(new Date());
-
-  let html = "";
-  for (let i = 0; i < startOffset; i++) {
-    html += `<div></div>`;
-  }
-
-  for (let day = 1; day <= daysInMonth; day++) {
-    const d = new Date(calViewYear, calViewMonth, day);
-    const iso = toIsoDate(d);
-    const hasEvent = allEventsCache.some((e) => eventMatchesDate(e, d));
-    const isToday = iso === todayIso;
-    const isSelected = dateMode === "day" && selectedDateIso === iso;
-    const isWeekend = d.getDay() === 0 || d.getDay() === 6;
-
-    const btnCls = isSelected
-      ? "bg-[#B91C3C] text-white font-bold"
-      : isToday
-      ? "bg-[#141414] text-white font-bold"
-      : isWeekend
-      ? "hover:bg-rose-50 text-[#B91C3C] font-semibold"
-      : "hover:bg-stone-100 text-stone-800 font-medium";
-
-    html += `
-      <button type="button" onclick="selectSingleDay('${iso}'); closeCalendarModal();"
-              class="h-10 rounded-xl flex flex-col items-center justify-center transition ${btnCls}">
-        <span class="leading-none">${day}</span>
-        ${hasEvent ? `<span class="w-1.5 h-1.5 rounded-full mt-1 ${isSelected || isToday ? "bg-amber-300" : "bg-[#B91C3C]"}"></span>` : `<span class="h-1.5 mt-1"></span>`}
-      </button>
-    `;
-  }
-
-  gridEl.innerHTML = html;
-}
-
-function selectWholeCalendarMonth() {
-  dateMode = "month";
-  selectedMonthIdx = calViewMonth;
-  selectedMonthYear = calViewYear;
-  selectedDateIso = "";
-  closeCalendarModal();
   renderWeekStrip();
   applyAndRender();
 }
 
 // ============================================================================
-// GPS "APROAPE DE MINE" & RADIUS
+// GPS "APROAPE DE MINE"
 // ============================================================================
 
 function toggleNearMe() {
   if (!userCoords.isGps) {
     requestUserLocation();
   } else {
-    // Cycle radius when already GPS active
     const order = [50, 25, 100, 0];
     const next = order[(order.indexOf(radiusKm) + 1) % order.length];
-    setRadiusKm(next);
+    radiusKm = next;
+    syncRadiusUI();
+    applyAndRender();
   }
 }
 
 function requestUserLocation() {
-  const hint = document.getElementById("gpsStatusHint");
-  const btnText = document.getElementById("mapGpsBtnText");
   if (!navigator.geolocation) {
-    if (hint) hint.innerText = "Browserul nu suportă GPS — folosim Chișinău ca referință.";
-    setRadiusKm(50);
+    radiusKm = 50;
+    syncRadiusUI();
+    applyAndRender();
     return;
   }
-
-  if (btnText) btnText.innerText = "Se detectează locația GPS...";
   navigator.geolocation.getCurrentPosition(
     (pos) => {
-      userCoords = {
-        lat: pos.coords.latitude,
-        lng: pos.coords.longitude,
-        isGps: true,
-      };
+      userCoords = { lat: pos.coords.latitude, lng: pos.coords.longitude, isGps: true };
       if (radiusKm === 0) radiusKm = 50;
-      if (btnText) btnText.innerText = "✓ Locația ta GPS este activă";
-      if (hint) {
-        hint.innerText = `Locație detectată (${userCoords.lat.toFixed(3)}°N, ${userCoords.lng.toFixed(3)}°E)`;
-      }
       syncRadiusUI();
       applyAndRender();
-      if (leafletMap) {
-        leafletMap.setView([userCoords.lat, userCoords.lng], 10);
-      }
     },
     () => {
       userCoords = { lat: CHISINAU_COORDS.lat, lng: CHISINAU_COORDS.lng, isGps: false };
-      if (btnText) btnText.innerText = "Activează „Aproape de mine” (GPS)";
-      if (hint) hint.innerText = "Acces GPS refuzat — folosim Chișinău ca referință.";
       if (radiusKm === 0) radiusKm = 50;
       syncRadiusUI();
       applyAndRender();
@@ -479,37 +361,20 @@ function requestUserLocation() {
   );
 }
 
-function setRadiusKm(km) {
-  radiusKm = Number(km) || 0;
-  syncRadiusUI();
-  applyAndRender();
-}
-
 function syncRadiusUI() {
-  document.querySelectorAll(".radius-pill").forEach((btn) => {
-    const r = Number(btn.dataset.radius);
-    if (r === radiusKm) {
-      btn.className = "radius-pill px-3.5 py-1.5 rounded-full bg-[#B91C3C] border border-[#B91C3C] text-xs font-bold text-white transition";
-    } else {
-      btn.className = "radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition";
-    }
-  });
-
   const heroLabel = document.getElementById("heroNearMeLabel");
-  if (heroLabel) {
-    const span = heroLabel.querySelector("span");
-    if (span) {
-      if (userCoords.isGps) {
-        span.innerText = radiusKm > 0 ? `Lângă tine • ${radiusKm} km` : "Lângă tine (GPS activ)";
-      } else {
-        span.innerText = radiusKm > 0 ? `Rază ${radiusKm} km (Chișinău)` : "Aproape de mine";
-      }
-    }
+  if (!heroLabel) return;
+  const span = heroLabel.querySelector("span");
+  if (!span) return;
+  if (userCoords.isGps) {
+    span.innerText = radiusKm > 0 ? `Lângă tine • ${radiusKm} km` : "Lângă tine (GPS)";
+  } else {
+    span.innerText = radiusKm > 0 ? `Rază ${radiusKm} km (Chișinău)` : "Aproape de mine";
   }
 }
 
 // ============================================================================
-// TABS & FILTER CONTROLS
+// TABS & FILTERS
 // ============================================================================
 
 function syncTabButtons() {
@@ -532,19 +397,13 @@ function syncTabButtons() {
 function updateFilterVisibility() {
   const typeEl = document.getElementById("typeFilter");
   const seasonEl = document.getElementById("seasonFilter");
-  const freeWrap = document.getElementById("freeOnlyWrap");
-  const confWrap = document.getElementById("confirmedOnlyWrap");
   const hramNotice = document.getElementById("hramuriNotice");
-  const mapSec = document.getElementById("mapSection");
 
   if (hramNotice) hramNotice.classList.toggle("hidden", activeTab !== "hramuri");
-  if (mapSec) mapSec.classList.toggle("hidden", activeTab === "hramuri");
+  if (seasonEl) seasonEl.classList.add("hidden");
 
   if (activeTab === "plan") {
     typeEl.classList.remove("hidden");
-    seasonEl.classList.add("hidden");
-    freeWrap.classList.remove("hidden");
-    confWrap.classList.remove("hidden");
     typeEl.innerHTML = `
       <option value="Toate">Toate categoriile</option>
       <optgroup label="Evenimente">
@@ -563,9 +422,6 @@ function updateFilterVisibility() {
     `;
   } else if (activeTab === "evenimente") {
     typeEl.classList.remove("hidden");
-    seasonEl.classList.remove("hidden");
-    freeWrap.classList.remove("hidden");
-    confWrap.classList.remove("hidden");
     typeEl.innerHTML = `
       <option value="Toate">Toate tipurile de evenimente</option>
       <option value="Festival Gastronomic">Festival Gastronomic</option>
@@ -577,9 +433,6 @@ function updateFilterVisibility() {
     `;
   } else if (activeTab === "locatii") {
     typeEl.classList.remove("hidden");
-    seasonEl.classList.add("hidden");
-    freeWrap.classList.add("hidden");
-    confWrap.classList.add("hidden");
     typeEl.innerHTML = `
       <option value="Toate">Toate categoriile de locuri</option>
       <option value="Cramă & Resort Turistic">Cramă &amp; Resort Turistic</option>
@@ -589,19 +442,11 @@ function updateFilterVisibility() {
     `;
   } else {
     typeEl.classList.add("hidden");
-    seasonEl.classList.add("hidden");
-    freeWrap.classList.add("hidden");
-    confWrap.classList.add("hidden");
   }
 }
 
 function switchTab(tabName) {
   activeTab = tabName;
-  if (tabName === "evenimente" && dateMode === "week7") {
-    dateMode = "all";
-  } else if (tabName === "plan" && dateMode === "all") {
-    dateMode = "week7";
-  }
   syncTabButtons();
   updateFilterVisibility();
   renderWeekStrip();
@@ -614,58 +459,26 @@ function triggerHeroExplore() {
   if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-function scrollToMap() {
-  if (activeTab === "hramuri") {
-    switchTab("plan");
-  }
-  const mapEl = document.getElementById("mapSection");
-  if (mapEl) {
-    mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
-    setTimeout(() => {
-      if (leafletMap) leafletMap.invalidateSize();
-    }, 350);
-  }
-}
-
-function clearSearchAndReturnToWeek() {
-  document.getElementById("searchInput").value = "";
-  dateMode = "week7";
-  selectedDateIso = "";
-  selectedMonthIdx = null;
-  renderWeekStrip();
-  applyAndRender();
-}
-
 function resetAllFilters() {
   document.getElementById("searchInput").value = "";
   document.getElementById("regionSelect").value = "Toate";
   document.getElementById("typeFilter").value = "Toate";
-  document.getElementById("seasonFilter").value = "Toate";
-  document.getElementById("freeOnlyCheck").checked = false;
-  document.getElementById("confirmedOnlyCheck").checked = false;
-  document.getElementById("mapBoundsCheck").checked = false;
-  filterByMapBounds = false;
   radiusKm = 0;
-  dateMode = activeTab === "plan" ? "week7" : "all";
+  dateMode = "week7";
   selectedDateIso = "";
-  selectedMonthIdx = null;
   syncRadiusUI();
   renderWeekStrip();
   applyAndRender();
 }
 
 // ============================================================================
-// CORE FILTERING, SORTING & RENDERING PIPELINE
+// CORE FILTERING & RENDERING (7 DAYS AHEAD + SEARCH)
 // ============================================================================
 
 function passesSpatialFilters(item) {
   const region = document.getElementById("regionSelect").value;
   if (region !== "Toate" && item.regiune !== region) return false;
   if (radiusKm > 0 && getItemDistanceKm(item) > radiusKm) return false;
-  if (filterByMapBounds && leafletMap && item.lat && item.lng) {
-    const bounds = leafletMap.getBounds();
-    if (!bounds.contains([Number(item.lat), Number(item.lng)])) return false;
-  }
   return true;
 }
 
@@ -689,22 +502,15 @@ function sortItems(items, isLocation = false) {
 async function applyAndRender() {
   const q = document.getElementById("searchInput").value.trim();
   const typeVal = document.getElementById("typeFilter").value;
-  const seasonVal = document.getElementById("seasonFilter").value;
-  const freeOnly = document.getElementById("freeOnlyCheck").checked;
-  const confOnly = document.getElementById("confirmedOnlyCheck").checked;
   const regionVal = document.getElementById("regionSelect").value;
 
-  // Toggle Reset button visibility
-  const hasFilters = q || typeVal !== "Toate" || seasonVal !== "Toate" || freeOnly || confOnly || regionVal !== "Toate" || radiusKm > 0 || filterByMapBounds;
-  document.getElementById("resetFiltersBtn").classList.toggle("hidden", !hasFilters);
+  const hasFilters = Boolean(q || typeVal !== "Toate" || regionVal !== "Toate" || radiusKm > 0);
+  const resetBtn = document.getElementById("resetFiltersBtn");
+  if (resetBtn) resetBtn.classList.toggle("hidden", !hasFilters);
 
-  // If searching, fetch from server FTS5 endpoints so Romanian synonyms/diacritics work
   let eventsPool = allEventsCache;
   let locsPool = allLocationsCache;
   let hramuriPool = allHramuriCache;
-
-  const widenSearch = Boolean(q) && (dateMode === "week7" || dateMode === "day");
-  document.getElementById("searchWideNotice").classList.toggle("hidden", !widenSearch);
 
   if (q) {
     const qp = new URLSearchParams({ q });
@@ -718,23 +524,17 @@ async function applyAndRender() {
     if (hrRes.ok) hramuriPool = (await hrRes.json()).items || [];
   }
 
-  // Filter Events
+  // Filter Events strictly to the 7-day window (or selected day) unless user actively searched by keyword
   const filteredEvents = sortItems(
     eventsPool.filter((e) => {
       if (!passesSpatialFilters(e)) return false;
       if (typeVal !== "Toate" && e.tip !== typeVal) return false;
-      if (activeTab === "evenimente" && seasonVal !== "Toate" && e.sezon !== seasonVal) return false;
-      if (freeOnly && !stripDiacritics(e.pret_intrare).includes("gratuit")) return false;
-      if (confOnly && !stripDiacritics(e.status_data).includes("confirmat") && !stripDiacritics(e.status_data).includes("saptamanal")) return false;
-
-      if (!widenSearch) {
-        if (dateMode === "week7" && !eventMatchesWeek7(e)) return false;
+      if (!q) {
         if (dateMode === "day" && selectedDateIso) {
           const d = parseIsoDate(selectedDateIso);
           if (d && !eventMatchesDate(e, d)) return false;
-        }
-        if (dateMode === "month" && selectedMonthIdx !== null) {
-          if (!eventMatchesMonth(e, selectedMonthIdx)) return false;
+        } else {
+          if (!eventMatchesWeek7(e)) return false;
         }
       }
       return true;
@@ -742,12 +542,10 @@ async function applyAndRender() {
     false
   );
 
-  // Filter Permanent Locations
   const filteredLocs = sortItems(
     locsPool.filter((loc) => {
       if (!passesSpatialFilters(loc)) return false;
       if (typeVal !== "Toate") {
-        // On Plan tab, if user picked an Event type, don't empty locations unless they picked a Location category
         const isLocCat = allLocationsCache.some((x) => x.categorie === typeVal);
         if (activeTab === "locatii" || isLocCat) {
           if (loc.categorie !== typeVal) return false;
@@ -758,26 +556,15 @@ async function applyAndRender() {
     true
   );
 
-  // Filter Hramuri
   const filteredHramuri = hramuriPool.filter((h) => {
     if (regionVal !== "Toate" && h.regiune !== regionVal) return false;
-    if (dateMode === "month" && selectedMonthIdx !== null) {
-      const mNorm = stripDiacritics(RO_MONTHS[selectedMonthIdx]);
-      if (!stripDiacritics(h.luna_principala || h.data_text).includes(mNorm)) return false;
-    }
     return true;
   });
 
-  renderHeadingAndResults(filteredEvents, filteredLocs, filteredHramuri, widenSearch);
-
-  if (activeTab !== "hramuri") {
-    const mapEvents = activeTab === "locatii" ? [] : filteredEvents;
-    const mapLocs = activeTab === "evenimente" ? [] : filteredLocs;
-    updateMapPins(mapEvents, mapLocs);
-  }
+  renderHeadingAndResults(filteredEvents, filteredLocs, filteredHramuri, Boolean(q));
 }
 
-function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
+function renderHeadingAndResults(events, locs, hramuri, isSearching) {
   const headingEl = document.getElementById("sectionHeading");
   const summaryEl = document.getElementById("resultsSummary");
   const root = document.getElementById("resultsRoot");
@@ -786,17 +573,13 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
   const radiusTxt = radiusKm > 0 ? ` în raza de ${radiusKm} km` : "";
 
   if (activeTab === "plan") {
-    if (widenSearch) {
+    if (isSearching) {
       headingEl.innerText = `Rezultate pentru „${document.getElementById("searchInput").value.trim()}”`;
     } else if (dateMode === "day" && selectedDateIso) {
       const d = parseIsoDate(selectedDateIso);
       headingEl.innerText = d ? `Plan pentru ${RO_DAYS_FULL[d.getDay()]}, ${d.getDate()} ${RO_MONTHS[d.getMonth()]}` : "Plan zilnic";
-    } else if (dateMode === "month" && selectedMonthIdx !== null) {
-      headingEl.innerText = `Evenimente & locuri în ${RO_MONTHS[selectedMonthIdx]}`;
-    } else if (dateMode === "all") {
-      headingEl.innerText = "Toate experiențele verificate din Moldova";
     } else {
-      headingEl.innerText = userCoords.isGps ? "În această săptămână lângă tine" : "În această săptămână în Moldova";
+      headingEl.innerText = userCoords.isGps ? "În următoarele 7 zile lângă tine" : "În următoarele 7 zile în Moldova";
     }
 
     summaryEl.innerText = `${events.length} evenimente • ${locs.length} crame, pensiuni & obiective deschise${radiusTxt}`;
@@ -817,7 +600,6 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
                 <span class="w-2 h-2 rounded-full bg-[#B91C3C]"></span>
                 Evenimente &amp; Târguri (${events.length})
               </h3>
-              ${dateMode !== "all" ? `<button onclick="selectDateMode('all')" class="text-xs font-semibold text-stone-500 hover:text-[#141414]">Vezi tot anul →</button>` : ""}
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               ${events.map(renderEventCard).join("")}
@@ -828,10 +610,10 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
           <section class="bg-[#FAF8F5] border border-stone-200 rounded-3xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
               <div class="text-xs font-bold uppercase tracking-wider text-[#B91C3C]">Zi liniștită pentru festivaluri</div>
-              <p class="text-sm text-stone-700 mt-1">Nu sunt festivaluri programate exact în această zi — vezi mai jos <strong>cramele și locurile deschise azi</strong> sau răsfoiește toate evenimentele anului.</p>
+              <p class="text-sm text-stone-700 mt-1">Nu sunt festivaluri programate exact în această zi — vezi mai jos <strong>cramele și locurile deschise azi</strong> sau revino la toate cele 7 zile.</p>
             </div>
-            <button onclick="selectDateMode('all')" class="px-5 py-2.5 rounded-full bg-[#141414] hover:bg-stone-800 text-white text-xs font-bold shrink-0 transition">
-              Vezi tot calendarul anual →
+            <button onclick="selectDateMode('week7')" class="px-5 py-2.5 rounded-full bg-[#141414] hover:bg-stone-800 text-white text-xs font-bold shrink-0 transition">
+              Vezi toate cele 7 zile
             </button>
           </section>
         `;
@@ -859,9 +641,9 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
   }
 
   if (activeTab === "evenimente") {
-    headingEl.innerText = dateMode === "month" && selectedMonthIdx !== null
-      ? `Evenimente & Festivaluri în ${RO_MONTHS[selectedMonthIdx]}`
-      : "Evenimente, Festivaluri & Târguri";
+    headingEl.innerText = isSearching
+      ? `Evenimente pentru „${document.getElementById("searchInput").value.trim()}”`
+      : "Evenimente în următoarele 7 zile";
     summaryEl.innerText = `${events.length} evenimente verificate${radiusTxt}`;
     if (events.length === 0) {
       root.innerHTML = "";
@@ -875,7 +657,7 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
 
   if (activeTab === "locatii") {
     headingEl.innerText = "Crame, Pensiuni & Destinații Autentice";
-    summaryEl.innerText = `${locs.length} locații verificate deschise tot anul${radiusTxt}`;
+    summaryEl.innerText = `${locs.length} locații verificate deschise azi${radiusTxt}`;
     if (locs.length === 0) {
       root.innerHTML = "";
       emptyEl.classList.remove("hidden");
@@ -886,7 +668,6 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
     return;
   }
 
-  // Hramuri
   headingEl.innerText = "Hramuri Urbane Notabile";
   summaryEl.innerText = `${hramuri.length} hramuri documentate în presă`;
   if (hramuri.length === 0) {
@@ -899,7 +680,7 @@ function renderHeadingAndResults(events, locs, hramuri, widenSearch) {
 }
 
 // ============================================================================
-// TRAVLOCALS-STYLE AIRY CARD TEMPLATES
+// CARDS WITH 1-CLICK ADD TO CALENDAR
 // ============================================================================
 
 function getEventTopBadge(e) {
@@ -918,18 +699,15 @@ function renderEventCard(e) {
   const imgSafe = safeUrl(e.imagine_url);
   const km = getItemDistanceKm(e);
   const distTxt = formatDistanceLabel(km);
-  const key = `ev-${e.slug}`;
 
   return `
-    <article class="group flex flex-col"
-             onmouseenter="highlightMapPin('${escapeHtml(key)}', true)"
-             onmouseleave="highlightMapPin('${escapeHtml(key)}', false)">
+    <article class="group flex flex-col">
       <div class="relative aspect-[4/4.2] rounded-2xl overflow-hidden bg-stone-100 mb-3 shadow-xs">
         <a href="/eveniment/${slugSafe}" class="block w-full h-full">
           <img src="${escapeHtml(imgSafe)}" alt="${escapeHtml(e.titlu)}" loading="lazy"
                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
         </a>
-        <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/15"></div>
 
         <div class="absolute top-3 left-3 flex items-center gap-1.5">
           ${getEventTopBadge(e)}
@@ -941,7 +719,14 @@ function renderEventCard(e) {
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
         </button>
 
-        ${distTxt ? `<span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[11px] font-semibold">${escapeHtml(distTxt)}</span>` : ""}
+        <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
+          ${distTxt ? `<span class="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[11px] font-semibold">${escapeHtml(distTxt)}</span>` : `<span></span>`}
+          <a href="/api/evenimente/${slugSafe}/ics" title="Adaugă în Calendar (.ics)"
+             class="px-2.5 py-1 rounded-full bg-white/95 hover:bg-white text-[#141414] text-[11px] font-bold shadow-xs inline-flex items-center gap-1 transition">
+            <svg class="w-3 h-3 text-[#B91C3C]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"/></svg>
+            <span>+ Calendar</span>
+          </a>
+        </div>
       </div>
 
       <div class="text-[11px] font-bold text-[#B91C3C] uppercase tracking-wide truncate">
@@ -963,12 +748,9 @@ function renderLocationCard(loc) {
   const imgSafe = safeUrl(loc.imagine_url);
   const km = getItemDistanceKm(loc);
   const distTxt = formatDistanceLabel(km);
-  const key = `loc-${loc.slug}`;
 
   return `
-    <article class="group flex flex-col"
-             onmouseenter="highlightMapPin('${escapeHtml(key)}', true)"
-             onmouseleave="highlightMapPin('${escapeHtml(key)}', false)">
+    <article class="group flex flex-col">
       <div class="relative aspect-[4/4.2] rounded-2xl overflow-hidden bg-stone-100 mb-3 shadow-xs">
         <a href="/locatie/${slugSafe}" class="block w-full h-full">
           <img src="${escapeHtml(imgSafe)}" alt="${escapeHtml(loc.titlu)}" loading="lazy"
@@ -1046,138 +828,6 @@ function renderHramCard(h) {
 }
 
 // ============================================================================
-// INTERACTIVE LEAFLET MAP (CartoDB Voyager + OSM fallback + GPS Radius)
-// ============================================================================
-
-function initMap() {
-  if (leafletMap) return;
-  const mapEl = document.getElementById("moldovaMap");
-  if (!mapEl) return;
-
-  leafletMap = L.map("moldovaMap", { scrollWheelZoom: false }).setView([47.12, 28.72], 8);
-
-  const voyager = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    maxZoom: 18,
-    attribution: "&copy; OpenStreetMap &copy; CARTO",
-  });
-  voyager.on("tileerror", () => {
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 18,
-      attribution: "&copy; OpenStreetMap",
-    }).addTo(leafletMap);
-  });
-  voyager.addTo(leafletMap);
-
-  mapOverlayLayer = L.layerGroup().addTo(leafletMap);
-  mapMarkersLayer = L.layerGroup().addTo(leafletMap);
-
-  leafletMap.on("moveend", () => {
-    if (!filterByMapBounds) return;
-    clearTimeout(mapMoveTimer);
-    mapMoveTimer = setTimeout(applyAndRender, 260);
-  });
-}
-
-function updateMapPins(events, locs) {
-  initMap();
-  if (!leafletMap || !mapMarkersLayer) return;
-
-  mapMarkersLayer.clearLayers();
-  mapOverlayLayer.clearLayers();
-  markerRegistry.clear();
-
-  // Draw user GPS reference marker & radius circle
-  if (userCoords.isGps || radiusKm > 0) {
-    L.circleMarker([userCoords.lat, userCoords.lng], {
-      radius: 7,
-      color: "#ffffff",
-      fillColor: "#D97706",
-      fillOpacity: 1,
-      weight: 3,
-    })
-      .bindTooltip(userCoords.isGps ? "Locația ta GPS" : "Chișinău (referință)")
-      .addTo(mapOverlayLayer);
-
-    if (radiusKm > 0) {
-      L.circle([userCoords.lat, userCoords.lng], {
-        radius: radiusKm * 1000,
-        color: "#B91C3C",
-        weight: 1.5,
-        dashArray: "6 6",
-        fillColor: "#B91C3C",
-        fillOpacity: 0.06,
-      }).addTo(mapOverlayLayer);
-    }
-  }
-
-  let count = 0;
-
-  events.forEach((e) => {
-    if (!e.lat || !e.lng) return;
-    count++;
-    const km = getItemDistanceKm(e);
-    const key = `ev-${e.slug}`;
-    const shortTitle = e.titlu.length > 20 ? `${e.titlu.slice(0, 18)}…` : e.titlu;
-    const icon = L.divIcon({
-      className: "",
-      html: `<div class="ct-pin ct-pin-event" data-pin-key="${escapeHtml(key)}">${escapeHtml(shortTitle)}</div>`,
-      iconSize: null,
-    });
-    const marker = L.marker([Number(e.lat), Number(e.lng)], { icon });
-    marker.bindPopup(`
-      <div style="font-family:'Plus Jakarta Sans',sans-serif">
-        <img src="${escapeHtml(safeUrl(e.imagine_url))}" style="width:100%;height:115px;object-fit:cover;display:block">
-        <div style="padding:12px">
-          <div style="font-size:10px;font-weight:700;color:#B91C3C;text-transform:uppercase">${escapeHtml(e.tip)}</div>
-          <div style="font-size:14px;font-weight:700;color:#141414;margin:2px 0 4px;line-height:1.25">${escapeHtml(e.titlu)}</div>
-          <div style="font-size:11px;color:#57534E;margin-bottom:8px">${escapeHtml(e.data_text)} • ${escapeHtml(formatDistanceLabel(km))}</div>
-          <a href="/eveniment/${encodeURIComponent(e.slug)}" style="font-size:12px;font-weight:700;color:#B91C3C;text-decoration:none">Vezi detalii →</a>
-        </div>
-      </div>
-    `);
-    marker.addTo(mapMarkersLayer);
-    markerRegistry.set(key, marker);
-  });
-
-  locs.forEach((loc) => {
-    if (!loc.lat || !loc.lng) return;
-    count++;
-    const km = getItemDistanceKm(loc);
-    const key = `loc-${loc.slug}`;
-    const shortTitle = loc.titlu.length > 20 ? `${loc.titlu.slice(0, 18)}…` : loc.titlu;
-    const icon = L.divIcon({
-      className: "",
-      html: `<div class="ct-pin ct-pin-loc" data-pin-key="${escapeHtml(key)}">${escapeHtml(shortTitle)}</div>`,
-      iconSize: null,
-    });
-    const marker = L.marker([Number(loc.lat), Number(loc.lng)], { icon });
-    marker.bindPopup(`
-      <div style="font-family:'Plus Jakarta Sans',sans-serif">
-        <img src="${escapeHtml(safeUrl(loc.imagine_url))}" style="width:100%;height:115px;object-fit:cover;display:block">
-        <div style="padding:12px">
-          <div style="font-size:10px;font-weight:700;color:#047857;text-transform:uppercase">${escapeHtml(loc.categorie)}</div>
-          <div style="font-size:14px;font-weight:700;color:#141414;margin:2px 0 4px;line-height:1.25">${escapeHtml(loc.titlu)}</div>
-          <div style="font-size:11px;color:#57534E;margin-bottom:8px">${escapeHtml(loc.localitate)} • ${escapeHtml(formatDistanceLabel(km))}</div>
-          <a href="/locatie/${encodeURIComponent(loc.slug)}" style="font-size:12px;font-weight:700;color:#047857;text-decoration:none">Vezi detalii →</a>
-        </div>
-      </div>
-    `);
-    marker.addTo(mapMarkersLayer);
-    markerRegistry.set(key, marker);
-  });
-
-  const pinCountEl = document.getElementById("mapPinCount");
-  if (pinCountEl) pinCountEl.innerText = `${count} puncte pe hartă`;
-}
-
-function highlightMapPin(key, isActive) {
-  const el = document.querySelector(`[data-pin-key="${CSS.escape(key)}"]`);
-  if (el) {
-    el.classList.toggle("ct-pin-active", isActive);
-  }
-}
-
-// ============================================================================
 // QUICK PREVIEW & PROPOSE MODALS
 // ============================================================================
 
@@ -1203,6 +853,8 @@ async function openQuickPreview(kind, slug) {
           `<li><a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" class="text-[#B91C3C] hover:underline font-medium">${escapeHtml(s.titlu)} (${escapeHtml(s.publicatie)}) ↗</a></li>`
       )
       .join("");
+
+    const gcalUrl = kind === "eveniment" ? buildGoogleCalendarUrl(item) : "";
 
     document.getElementById("previewContent").innerHTML = `
       <div class="aspect-video bg-stone-200 overflow-hidden rounded-t-3xl relative">
@@ -1238,9 +890,10 @@ async function openQuickPreview(kind, slug) {
           <a href="${escapeHtml(detailPath)}" class="flex-1 text-center bg-[#B91C3C] hover:bg-[#9F1239] text-white font-bold py-2.5 px-5 rounded-full text-xs transition">
             Deschide Pagina Completă →
           </a>
-          ${kind === "eveniment" ? `<a href="/api/evenimente/${encodeURIComponent(item.slug)}/ics" class="bg-[#FAF8F5] border border-stone-300 hover:bg-stone-100 text-[#141414] font-bold py-2.5 px-4 rounded-full text-xs transition">+ Calendar (.ics)</a>` : ""}
+          ${kind === "eveniment" ? `<a href="${escapeHtml(gcalUrl)}" target="_blank" rel="noopener noreferrer" class="bg-[#141414] hover:bg-stone-800 text-white font-bold py-2.5 px-4 rounded-full text-xs transition">+ Google Calendar ↗</a>` : ""}
+          ${kind === "eveniment" ? `<a href="/api/evenimente/${encodeURIComponent(item.slug)}/ics" class="bg-[#FAF8F5] border border-stone-300 hover:bg-stone-100 text-[#141414] font-bold py-2.5 px-4 rounded-full text-xs transition">+ Apple / Outlook (.ics)</a>` : ""}
           <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${item.lat},${item.lng}`)}" target="_blank" rel="noopener noreferrer"
-             class="bg-[#141414] hover:bg-stone-800 text-white font-bold py-2.5 px-4 rounded-full text-xs transition">
+             class="bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold py-2.5 px-4 rounded-full text-xs transition">
             Google Maps ↗
           </a>
         </div>
@@ -1305,7 +958,6 @@ async function submitProposal(ev) {
 // ============================================================================
 
 window.addEventListener("DOMContentLoaded", async () => {
-  // Check URL ?q=... param (JSON-LD SearchAction)
   const urlQ = new URLSearchParams(window.location.search).get("q");
   if (urlQ) {
     document.getElementById("searchInput").value = urlQ;
@@ -1319,27 +971,17 @@ window.addEventListener("DOMContentLoaded", async () => {
   renderWeekStrip();
   await applyAndRender();
 
-  // Event listeners
   document.getElementById("searchInput").addEventListener("input", () => {
     clearTimeout(searchTimer);
     searchTimer = setTimeout(applyAndRender, 240);
   });
 
-  ["regionSelect", "typeFilter", "seasonFilter", "freeOnlyCheck", "confirmedOnlyCheck", "sortSelect"].forEach((id) => {
+  ["regionSelect", "typeFilter", "sortSelect"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) el.addEventListener("change", applyAndRender);
   });
 
-  const boundsCheck = document.getElementById("mapBoundsCheck");
-  if (boundsCheck) {
-    boundsCheck.addEventListener("change", (ev) => {
-      filterByMapBounds = ev.target.checked;
-      applyAndRender();
-    });
-  }
-
-  // Close modals on backdrop click or Escape
-  ["calendarModal", "previewModal", "proposeModal"].forEach((id) => {
+  ["previewModal", "proposeModal"].forEach((id) => {
     const m = document.getElementById(id);
     if (m) {
       m.addEventListener("click", (ev) => {
@@ -1349,7 +991,6 @@ window.addEventListener("DOMContentLoaded", async () => {
   });
   document.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape") {
-      closeCalendarModal();
       closePreviewModal();
       closeProposeModal();
     }

@@ -50,8 +50,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
     html {
       scroll-behavior: smooth;
@@ -64,40 +62,6 @@
     .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    #moldovaMap { height: 460px; width: 100%; z-index: 1; }
-    @media (min-width: 1024px) {
-      #moldovaMap { height: 520px; }
-    }
-    .ct-pin {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px 10px;
-      border-radius: 9999px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
-      border: 2px solid #ffffff;
-      box-shadow: 0 4px 14px rgba(20, 20, 20, 0.24);
-      transition: transform 0.15s ease;
-    }
-    .ct-pin:hover, .ct-pin.ct-pin-active {
-      transform: scale(1.1);
-      z-index: 1000 !important;
-    }
-    .ct-pin-event { background: #B91C3C; color: #ffffff; }
-    .ct-pin-loc { background: #047857; color: #ffffff; }
-    .leaflet-popup-content-wrapper {
-      border-radius: 16px !important;
-      padding: 0 !important;
-      overflow: hidden;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18) !important;
-    }
-    .leaflet-popup-content {
-      margin: 0 !important;
-      width: 240px !important;
-    }
   </style>
 </head>
 <body class="bg-white text-[#141414] min-h-screen flex flex-col antialiased overflow-x-hidden">
@@ -138,9 +102,6 @@
                 class="nav-tab-btn hover:text-white pb-1 border-b-2 border-transparent transition">
           Crame &amp; Locuri (<span id="cnt-locatii">...</span>)
         </button>
-        <button onclick="scrollToMap()" class="hover:text-white pb-1 border-b-2 border-transparent transition">
-          Hartă Live
-        </button>
         <button onclick="switchTab('hramuri')" id="nav-hramuri" role="tab" aria-selected="false"
                 class="nav-tab-btn hover:text-white pb-1 border-b-2 border-transparent transition">
           Hramuri (<span id="cnt-hramuri">...</span>)
@@ -149,10 +110,6 @@
 
       <!-- Top Right Actions -->
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-        <a href="/admin" title="Administrare"
-           class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-        </a>
         <button onclick="openProposeModal()"
                 class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white hover:bg-stone-100 text-[#141414] text-xs font-bold shadow-lg transition flex items-center gap-1.5">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
@@ -171,7 +128,7 @@
         Descoperă Moldova în următoarele <span class="italic text-[#FDE68A]">7 zile</span>.
       </h1>
       <p class="text-sm sm:text-[15px] text-white/85 max-w-xl mx-auto mt-3.5 font-normal">
-        Festivaluri autentice, târguri locale, crame și pensiuni deschise aproape de tine — cu surse reale și hartă interactivă GPS.
+        Festivaluri autentice, târguri locale, crame și pensiuni deschise aproape de tine — cu surse reale și salvare rapidă în calendar.
       </p>
 
       <!-- FLOATING WHITE PILL SEARCH BAR -->
@@ -196,8 +153,8 @@
           </select>
         </div>
 
-        <!-- Segment 2: Când (7 zile / Calendar) -->
-        <button type="button" onclick="openCalendarModal()" class="flex-1 text-left px-3 md:px-5 py-1.5 group">
+        <!-- Segment 2: Când (7 zile) -->
+        <button type="button" onclick="selectDateMode('week7'); triggerHeroExplore();" class="flex-1 text-left px-3 md:px-5 py-1.5 group">
           <div class="text-[10px] font-bold uppercase tracking-wider text-stone-400">Când</div>
           <div id="heroDateLabel" class="text-xs sm:text-sm font-semibold text-[#141414] flex items-center gap-1.5 mt-0.5 group-hover:text-[#B91C3C] transition">
             <svg class="w-4 h-4 text-stone-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
@@ -229,7 +186,7 @@
       <div class="max-w-[1100px] mx-auto px-4 sm:px-8 py-3 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-6 text-center text-white/90 text-[11px] sm:text-xs">
         <div><strong class="text-white">Experiențe 100% Verificate</strong> — doar evenimente reale cu surse oficiale</div>
         <div><strong class="text-white">Planificator pe 7 Zile</strong> — vezi imediat ce e azi și în weekend</div>
-        <div><strong class="text-white">Aproape de Tine</strong> — distanțe exacte GPS și hartă interactivă</div>
+        <div><strong class="text-white">Adaugă în Calendar</strong> — salvează orice eveniment cu un singur clic</div>
       </div>
     </div>
   </section>
@@ -238,8 +195,7 @@
   <!-- 2. STICKY AFISHA-STYLE MINIMALIST 7-DAY CALENDAR RIBBON                 -->
   <!-- ======================================================================= -->
   <section id="plannerRibbon" class="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur-md">
-    <div class="max-w-[1320px] mx-auto px-4 sm:px-8 py-3.5 flex flex-wrap lg:flex-nowrap items-center justify-between gap-4">
-      <!-- Left: Toate 7 zile + 7 Typographic Days -->
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-8 py-3.5 flex items-center justify-center">
       <div class="flex items-center gap-4 sm:gap-6 overflow-x-auto no-scrollbar py-0.5 max-w-full">
         <div class="pr-4 border-r border-stone-200 shrink-0">
           <button id="btnAll7Days" onclick="selectDateMode('week7')"
@@ -247,30 +203,9 @@
             Toate 7 zile
           </button>
         </div>
-        <div id="weekDaysStrip" class="flex items-center gap-4 sm:gap-6 shrink-0">
+        <div id="weekDaysStrip" class="flex items-center gap-4 sm:gap-7 shrink-0">
           <!-- Populat dinamic de app.js: 7 zile tipografice -->
         </div>
-      </div>
-
-      <!-- Right: Calendar lunar + Tot anul + Hartă interactivă -->
-      <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 shrink-0 w-full lg:w-auto justify-between lg:justify-end">
-        <div class="flex items-center gap-1.5 sm:gap-2">
-          <button onclick="openCalendarModal()"
-                  class="px-3 sm:px-3.5 py-2 rounded-full border border-stone-300 hover:border-stone-500 text-xs font-semibold text-stone-700 transition inline-flex items-center gap-1.5">
-            <svg class="w-3.5 h-3.5 text-stone-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-            <span>Calendar</span>
-          </button>
-          <button id="btnAllYear" onclick="selectDateMode('all')"
-                  class="px-3 sm:px-3.5 py-2 rounded-full border border-stone-300 hover:border-stone-500 text-xs font-semibold text-stone-700 transition">
-            Tot anul
-          </button>
-        </div>
-
-        <button onclick="scrollToMap()"
-                class="px-3.5 sm:px-5 py-2 rounded-full bg-[#141414] hover:bg-stone-800 text-white text-xs font-bold inline-flex items-center gap-1.5 sm:gap-2 shadow-xs transition">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
-          <span>Hartă</span>
-        </button>
       </div>
     </div>
   </section>
@@ -316,16 +251,6 @@
           <option value="Permanent">Permanent / Tot anul</option>
         </select>
 
-        <label id="freeOnlyWrap" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200/80 rounded-full px-3.5 py-2 cursor-pointer font-semibold text-stone-700 transition">
-          <input id="freeOnlyCheck" type="checkbox" class="accent-[#B91C3C] rounded">
-          <span>Intrare gratuită</span>
-        </label>
-
-        <label id="confirmedOnlyWrap" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200/80 rounded-full px-3.5 py-2 cursor-pointer font-semibold text-stone-700 transition">
-          <input id="confirmedOnlyCheck" type="checkbox" class="accent-emerald-700 rounded">
-          <span>Doar confirmate</span>
-        </label>
-
         <select id="sortSelect" aria-label="Sortare"
                 class="bg-white border border-stone-300 rounded-full px-3.5 py-2 font-semibold text-stone-800 focus:outline-none cursor-pointer">
           <option value="distance">Sortare: Distanță</option>
@@ -338,14 +263,6 @@
           Resetează
         </button>
       </div>
-    </div>
-
-    <!-- Search Widened Notice (shown when searching overrides 7-day window) -->
-    <div id="searchWideNotice" class="hidden mb-6 bg-[#FAF8F5] border border-stone-200 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-700">
-      <span>Rezultatele căutării includ <strong>tot anul</strong> ca să nu ratezi niciun festival sezonier.</span>
-      <button onclick="clearSearchAndReturnToWeek()" class="font-bold text-[#B91C3C] hover:underline">
-        Revino la planul pe 7 zile →
-      </button>
     </div>
 
     <!-- HRAMURI DISCLAIMER BANNER -->
@@ -371,104 +288,7 @@
       </button>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- 4. INTEGRATED INTERACTIVE GPS MAP SECTION                             -->
-    <!-- ===================================================================== -->
-    <section id="mapSection" class="mt-14 rounded-3xl border border-stone-200 overflow-hidden shadow-xs grid grid-cols-1 lg:grid-cols-12">
-      <!-- Left Control Column -->
-      <div class="lg:col-span-4 bg-[#FAF8F5] p-6 sm:p-8 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-stone-200">
-        <div>
-          <div class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#B91C3C]">Hartă Interactivă GPS</div>
-          <h3 class="font-editorial text-2xl sm:text-3xl text-[#141414] mt-1.5 leading-snug">
-            Explorează ce este deschis aproape de tine
-          </h3>
-          <p class="text-xs sm:text-sm text-stone-600 mt-2.5 leading-relaxed">
-            Activează locația ta pentru a calcula distanțele reale în kilometri și filtrează instant după raza dorită.
-          </p>
-
-          <!-- GPS Action Button -->
-          <div class="mt-5">
-            <button id="mapGpsBtn" onclick="requestUserLocation()"
-                    class="w-full py-2.5 px-4 rounded-full bg-[#B91C3C] hover:bg-[#9F1239] text-white text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm transition">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span id="mapGpsBtnText">Activează „Aproape de mine” (GPS)</span>
-            </button>
-            <div id="gpsStatusHint" class="text-[11px] text-stone-500 mt-2 text-center">
-              Referință implicită: Chișinău (47.01°N, 28.86°E)
-            </div>
-          </div>
-
-          <!-- Radius Pills -->
-          <div class="mt-5">
-            <div class="text-[11px] font-bold uppercase tracking-wider text-stone-400 mb-2">Raza de căutare</div>
-            <div class="flex flex-wrap gap-2">
-              <button onclick="setRadiusKm(25)" data-radius="25" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">25 km</button>
-              <button onclick="setRadiusKm(50)" data-radius="50" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">50 km</button>
-              <button onclick="setRadiusKm(100)" data-radius="100" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">100 km</button>
-              <button onclick="setRadiusKm(0)" data-radius="0" class="radius-pill px-3.5 py-1.5 rounded-full bg-[#141414] border border-[#141414] text-xs font-bold text-white transition">Toată țara</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Legend & Bounds Toggle -->
-        <div class="pt-4 border-t border-stone-200 space-y-3">
-          <label class="inline-flex items-center gap-2 text-xs font-semibold text-stone-700 cursor-pointer">
-            <input id="mapBoundsCheck" type="checkbox" class="accent-[#B91C3C] rounded">
-            <span>Filtrează cardurile după zona vizibilă pe hartă</span>
-          </label>
-          <div class="flex items-center justify-between text-[11px] text-stone-500">
-            <div class="flex items-center gap-3.5">
-              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#B91C3C]"></span>Evenimente</span>
-              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#047857]"></span>Crame &amp; Locuri</span>
-            </div>
-            <span id="mapPinCount" class="font-semibold text-stone-700">...</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Leaflet Map -->
-      <div class="lg:col-span-8 relative bg-stone-100">
-        <div id="moldovaMap"></div>
-      </div>
-    </section>
-
   </main>
-
-  <!-- ======================================================================= -->
-  <!-- MONTHLY CALENDAR MODAL                                                  -->
-  <!-- ======================================================================= -->
-  <div id="calendarModal" class="fixed inset-0 bg-black/55 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative border border-stone-200">
-      <div class="flex items-center justify-between mb-4">
-        <button onclick="shiftCalendarMonth(-1)" class="w-9 h-9 rounded-full border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold">←</button>
-        <div class="text-center">
-          <h3 id="calMonthTitle" class="font-editorial text-2xl text-[#141414]">Decembrie 2026</h3>
-        </div>
-        <button onclick="shiftCalendarMonth(1)" class="w-9 h-9 rounded-full border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold">→</button>
-      </div>
-
-      <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-stone-400 uppercase mb-2">
-        <div>Lu</div><div>Ma</div><div>Mi</div><div>Jo</div><div>Vi</div><div class="text-[#B91C3C]">Sâ</div><div class="text-[#B91C3C]">Du</div>
-      </div>
-      <div id="calDaysGrid" class="grid grid-cols-7 gap-1.5 text-center text-sm">
-        <!-- Populat dinamic -->
-      </div>
-
-      <div class="mt-5 pt-4 border-t border-stone-200 flex items-center justify-between text-xs">
-        <button onclick="selectWholeCalendarMonth()" class="font-bold text-[#B91C3C] hover:underline">
-          Vezi toată luna →
-        </button>
-        <div class="flex items-center gap-2">
-          <button onclick="selectDateMode('week7'); closeCalendarModal();" class="px-3.5 py-1.5 rounded-full bg-stone-100 hover:bg-stone-200 font-semibold text-stone-700">
-            7 zile
-          </button>
-          <button onclick="closeCalendarModal()" class="px-4 py-1.5 rounded-full bg-[#141414] text-white font-bold">
-            Închide
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ======================================================================= -->
   <!-- QUICK PREVIEW MODAL                                                     -->
@@ -560,10 +380,8 @@
           <strong class="text-white">ClubTuristic.md</strong> — Portalul evenimentelor și destinațiilor verificate din Republica Moldova.
         </div>
       </div>
-      <div class="flex flex-wrap items-center gap-5">
-        <a href="/admin" class="text-[#FDE68A] hover:underline">Panou Admin</a>
-        <a href="/api/stats" target="_blank" class="hover:text-white transition">Statistici Live API</a>
-        <a href="/api/evenimente" target="_blank" class="hover:text-white transition">API Evenimente JSON</a>
+      <div class="text-stone-400">
+        © 2026 ClubTuristic.md • Moldova Autentică
       </div>
     </div>
   </footer>

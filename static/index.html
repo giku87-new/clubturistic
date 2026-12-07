@@ -4,52 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ClubTuristic.md — Planificator 7 Zile, Festivaluri, Crame &amp; Locuri Verificate din Moldova</title>
-  <meta name="description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, zilele ușilor deschise la crame și locuri autentice aproape de tine — cu surse media verificate și hartă GPS.">
+  <meta name="description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, zilele ușilor deschise la crame și locuri autentice aproape de tine — cu surse media verificate și salvare rapidă în calendar.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clubturistic.md/">
+  <link rel="canonical" href="__CANONICAL_URL__">
   <link rel="icon" type="image/png" href="/static/images/logo.png">
+  <link rel="preload" as="image" href="/static/images/butuceni.jpg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ClubTuristic.md">
   <meta property="og:locale" content="ro_MD">
   <meta property="og:title" content="ClubTuristic.md — Planificator 7 Zile, Festivaluri, Crame &amp; Locuri Verificate din Moldova">
-  <meta property="og:description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, crame și locuri autentice aproape de tine — cu surse media verificate și hartă GPS.">
-  <meta property="og:url" content="https://clubturistic.md/">
-  <meta property="og:image" content="https://clubturistic.md/static/images/butuceni.jpg">
+  <meta property="og:description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, crame și locuri autentice aproape de tine — cu surse media verificate și salvare rapidă în calendar.">
+  <meta property="og:url" content="__CANONICAL_URL__">
+  <meta property="og:image" content="__ORIGIN__/static/images/butuceni.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ClubTuristic.md — Festivaluri, Târguri, Crame &amp; Locuri Verificate din Moldova">
-  <meta name="twitter:description" content="Ghidul verificat cu surse media, planificator pe 7 zile și hartă GPS pentru festivaluri, crame și locuri autentice din Republica Moldova.">
-  <meta name="twitter:image" content="https://clubturistic.md/static/images/butuceni.jpg">
+  <meta name="twitter:description" content="Ghidul verificat cu surse media, planificator pe 7 zile și salvare rapidă în calendar pentru festivaluri, crame și locuri autentice din Republica Moldova.">
+  <meta name="twitter:image" content="__ORIGIN__/static/images/butuceni.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://clubturistic.md/#website",
-        "url": "https://clubturistic.md/",
+        "@id": "__ORIGIN__/#website",
+        "url": "__ORIGIN__/",
         "name": "ClubTuristic.md",
         "description": "Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri de producători, crame și locuri autentice de vizitat în Republica Moldova.",
         "inLanguage": "ro-MD",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://clubturistic.md/?q={search_term_string}",
+          "target": "__ORIGIN__/?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
       {
         "@type": "Organization",
-        "@id": "https://clubturistic.md/#organization",
+        "@id": "__ORIGIN__/#organization",
         "name": "ClubTuristic Moldova",
-        "url": "https://clubturistic.md/",
-        "logo": "https://clubturistic.md/static/images/logo.png"
+        "url": "__ORIGIN__/",
+        "logo": "__ORIGIN__/static/images/logo.png"
       }
     ]
   }
   </script>
+  <!-- __SSR_ITEMLIST_LD__ -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/static/css/app.css?v=20261207d">
   <style>
     html {
       scroll-behavior: smooth;
@@ -72,6 +74,7 @@
   <section class="relative min-h-[520px] sm:min-h-[560px] w-full overflow-hidden flex flex-col justify-between">
     <img src="/static/images/butuceni.jpg"
          alt="Peisaj autentic din Republica Moldova — Orheiul Vechi"
+         fetchpriority="high"
          class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]">
     <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/38 to-black/80"></div>
 
@@ -273,7 +276,7 @@
 
     <!-- DYNAMIC RESULTS ROOT -->
     <div id="resultsRoot" class="space-y-12">
-      <!-- Populat dinamic de /static/js/app.js -->
+      <!-- __SSR_HOME_RESULTS__ -->
     </div>
 
     <!-- EMPTY STATE -->
@@ -373,15 +376,26 @@
   <!-- FOOTER                                                                  -->
   <!-- ======================================================================= -->
   <footer class="bg-[#141414] text-stone-400 py-10 px-4 sm:px-8 text-xs mt-16">
-    <div class="max-w-[1320px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-2.5">
-        <img src="/static/images/logo.png" alt="ClubTuristic" class="w-7 h-7 rounded-full bg-white p-0.5 object-contain">
-        <div>
-          <strong class="text-white">ClubTuristic.md</strong> — Portalul evenimentelor și destinațiilor verificate din Republica Moldova.
-        </div>
+    <div class="max-w-[1320px] mx-auto space-y-4">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 pb-4 border-b border-stone-800">
+        <strong class="text-white">Ghiduri Moldova:</strong>
+        <a href="/evenimente-weekend-moldova" class="hover:text-white transition">Evenimente în Weekend</a> •
+        <a href="/evenimente-chisinau" class="hover:text-white transition">Evenimente Chișinău</a> •
+        <a href="/evenimente-orhei" class="hover:text-white transition">Evenimente Orhei &amp; Orheiul Vechi</a> •
+        <a href="/crame-moldova" class="hover:text-white transition">Crame Moldova</a> •
+        <a href="/pensiuni-moldova" class="hover:text-white transition">Pensiuni Autentice</a> •
+        <a href="/hramuri-moldova" class="hover:text-white transition">Hramuri Urbane</a>
       </div>
-      <div class="text-stone-400">
-        © 2026 ClubTuristic.md • Moldova Autentică
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <img src="/static/images/logo.png" alt="ClubTuristic" class="w-7 h-7 rounded-full bg-white p-0.5 object-contain">
+          <div>
+            <strong class="text-white">ClubTuristic.md</strong> — Portalul evenimentelor și destinațiilor verificate din Republica Moldova.
+          </div>
+        </div>
+        <div class="text-stone-400">
+          © 2026 ClubTuristic.md • Moldova Autentică
+        </div>
       </div>
     </div>
   </footer>

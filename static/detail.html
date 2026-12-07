@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/static/css/app.css?v=20261207d">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
@@ -50,7 +50,7 @@
   </header>
 
   <main id="detailRoot" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
-    <!-- Populat instantaneu din window.__INITIAL_ITEM__ -->
+    <!-- __SSR_DETAIL_CONTENT__ -->
   </main>
 
   <footer class="bg-[#141414] text-stone-400 py-8 px-4 text-xs mt-12">
@@ -94,23 +94,25 @@
       if (!payload || !payload.item) return;
       const isEvent = payload.item_type === "eveniment";
       const item = payload.item;
+      const rootEl = document.getElementById("detailRoot");
 
-      const surseCards = (item.surse_media || []).map(s => `
-        <a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-[#B91C3C]/40 hover:bg-[#FAF8F5] transition">
-          <div>
-            <div class="text-xs font-bold text-[#141414]">${escapeHtml(s.titlu)}</div>
-            <div class="text-[11px] text-stone-500 mt-0.5">Publicație / Sursă: <strong>${escapeHtml(s.publicatie)}</strong></div>
-          </div>
-          <span class="text-[#B91C3C] text-xs font-bold ml-3 whitespace-nowrap">Deschide ↗</span>
-        </a>
-      `).join("");
+      if (rootEl.children.length === 0) {
+        const surseCards = (item.surse_media || []).map(s => `
+          <a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer"
+             class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-[#B91C3C]/40 hover:bg-[#FAF8F5] transition">
+            <div>
+              <div class="text-xs font-bold text-[#141414]">${escapeHtml(s.titlu)}</div>
+              <div class="text-[11px] text-stone-500 mt-0.5">Publicație / Sursă: <strong>${escapeHtml(s.publicatie)}</strong></div>
+            </div>
+            <span class="text-[#B91C3C] text-xs font-bold ml-3 whitespace-nowrap">Deschide ↗</span>
+          </a>
+        `).join("");
 
-      const statusBadge = item.status_data
-        ? `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">${escapeHtml(item.status_data)}</span>`
-        : `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">✓ Locație activă verificată</span>`;
+        const statusBadge = item.status_data
+          ? `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">${escapeHtml(item.status_data)}</span>`
+          : `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">✓ Locație activă verificată</span>`;
 
-      document.getElementById("detailRoot").innerHTML = `
+        rootEl.innerHTML = `
         <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-xs mb-8">
           <div class="relative aspect-[16/8] sm:aspect-[16/7] bg-stone-200">
             <img src="${escapeHtml(safeUrl(item.imagine_url))}" alt="${escapeHtml(item.titlu)}" class="w-full h-full object-cover">
@@ -259,6 +261,7 @@
           </div>
         </div>
       `;
+      }
 
       const map = L.map("detailMap").setView([item.lat, item.lng], 12);
       const voyager = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {

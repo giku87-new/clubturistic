@@ -16,6 +16,13 @@ import {
 } from "./search_utils.js";
 import { MEDIA_SOURCES } from "./media_sources.js";
 import { runMonitorScan } from "./monitor.js";
+import {
+  SEO_HUBS,
+  buildSeoJsonLd,
+  renderHubPage,
+  renderSsrDetailHtml,
+  renderSsrHomeCards,
+} from "./seo_ssr.js";
 
 const SECURITY_HEADERS = {
   "X-Content-Type-Options": "nosniff",
@@ -311,7 +318,8 @@ async function renderDetailPage(env, requestUrl, itemType, row) {
   const payloadSafe = JSON.stringify({ item_type: itemType, item })
     .replace(/<\//g, "<\\/")
     .replace(/<!--/g, "<\\!--");
-  const jsonLdSafe = buildJsonLd(itemType, item, desc, absImg, requestUrl.href, requestUrl.origin);
+  const jsonLdSafe = buildSeoJsonLd(itemType, item, desc, absImg, requestUrl.href, requestUrl.origin);
+  const ssrDetailHtml = renderSsrDetailHtml(itemType, item);
 
   const replacements = {
     __META_TITLE__: escapeHtmlAttr(pageTitle),
@@ -320,6 +328,7 @@ async function renderDetailPage(env, requestUrl, itemType, row) {
     __OG_URL__: escapeHtmlAttr(requestUrl.href),
     __JSON_LD__: jsonLdSafe,
     __INITIAL_ITEM_JSON__: payloadSafe,
+    "<!-- __SSR_DETAIL_CONTENT__ -->": ssrDetailHtml,
   };
 
   let rendered = tpl;
@@ -739,7 +748,25 @@ export default {
 
       // Static HTML, SEO & JS routes
       if (method === "GET" && (pathname === "/" || pathname === "/index.html")) {
-        return serveStaticFromKv(env, "__static__/index.html", "text/html; charset=utf-8", "public, max-age=300");
+        const tpl = await env.MEDIA_KV.get("__static__/index.html", "text");
+        if (!tpl) {
+          return new Response("Resursa statică nu a fost încărcată în KV.", { status: 404 });
+        }
+        const [evRes, locRes] = await Promise.all([
+          env.DB.prepare("SELECT * FROM evenimente ORDER BY este_recomandat DESC, data_start ASC LIMIT 16").all(),
+          env.DB.prepare("SELECT * FROM locatii ORDER BY este_recomandat DESC LIMIT 18").all(),
+        ]);
+        const ssr = renderSsrHomeCards(evRes.results || [], locRes.results || [], url.origin);
+        const canonical = `${url.origin}/`;
+        const html = tpl
+          .split("__CANONICAL_URL__").join(escapeHtmlAttr(canonical))
+          .split("__ORIGIN__").join(escapeHtmlAttr(url.origin))
+          .split("<!-- __SSR_ITEMLIST_LD__ -->").join(ssr.itemListLd)
+          .split("<!-- __SSR_HOME_RESULTS__ -->").join(ssr.html);
+        return new Response(html, { status: 200, headers: HTML_HEADERS });
+      }
+      if (method === "GET" && SEO_HUBS[pathname]) {
+        return renderHubPage(pathname, env, url.origin, SECURITY_HEADERS);
       }
       if (method === "GET" && pathname === "/robots.txt") {
         const body = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: ${url.origin}/sitemap.xml\n`;
@@ -756,6 +783,10 @@ export default {
         ]);
         const urls = [
           `  <url><loc>${escapeHtmlAttr(url.origin)}/</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>`,
+          ...Object.keys(SEO_HUBS).map(
+            (hubPath) =>
+              `  <url><loc>${escapeHtmlAttr(`${url.origin}${hubPath}`)}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>`
+          ),
         ];
         for (const r of evRes.results || []) {
           const lm = String(r.actualizat_la || today).slice(0, 10);
@@ -777,6 +808,9 @@ export default {
       }
       if (method === "GET" && pathname === "/static/js/app.js") {
         return serveStaticFromKv(env, "__static__/js/app.js", "application/javascript; charset=utf-8", "public, max-age=3600");
+      }
+      if (method === "GET" && pathname === "/static/css/app.css") {
+        return serveStaticFromKv(env, "__static__/css/app.css", "text/css; charset=utf-8", "public, max-age=86400");
       }
       if (method === "GET" && pathname.startsWith("/static/images/")) {
         const filename = decodeURIComponent(pathname.slice("/static/images/".length));

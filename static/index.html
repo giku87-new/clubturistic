@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ClubTuristic.md — Festivaluri, Târguri, Crame &amp; Locuri Verificate din Moldova</title>
-  <meta name="description" content="Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri de producători, zilele ușilor deschise la crame și locuri autentice de vizitat în Republica Moldova.">
+  <title>ClubTuristic.md — Planificator 7 Zile, Festivaluri, Crame &amp; Locuri Verificate din Moldova</title>
+  <meta name="description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, zilele ușilor deschise la crame și locuri autentice aproape de tine — cu surse media verificate și hartă GPS.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://clubturistic.md/">
   <link rel="icon" type="image/png" href="/static/images/logo.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ClubTuristic.md">
   <meta property="og:locale" content="ro_MD">
-  <meta property="og:title" content="ClubTuristic.md — Festivaluri, Târguri, Crame &amp; Locuri Verificate din Moldova">
-  <meta property="og:description" content="Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri de producători, zilele ușilor deschise la crame și locuri autentice de vizitat în Republica Moldova.">
+  <meta property="og:title" content="ClubTuristic.md — Planificator 7 Zile, Festivaluri, Crame &amp; Locuri Verificate din Moldova">
+  <meta property="og:description" content="Descoperă Moldova în următoarele 7 zile: festivaluri, târguri locale, crame și locuri autentice aproape de tine — cu surse media verificate și hartă GPS.">
   <meta property="og:url" content="https://clubturistic.md/">
   <meta property="og:image" content="https://clubturistic.md/static/images/butuceni.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ClubTuristic.md — Festivaluri, Târguri, Crame &amp; Locuri Verificate din Moldova">
-  <meta name="twitter:description" content="Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri de producători, crame și locuri autentice din Republica Moldova.">
+  <meta name="twitter:description" content="Ghidul verificat cu surse media, planificator pe 7 zile și hartă GPS pentru festivaluri, crame și locuri autentice din Republica Moldova.">
   <meta name="twitter:image" content="https://clubturistic.md/static/images/butuceni.jpg">
   <script type="application/ld+json">
   {
@@ -28,7 +28,7 @@
         "@id": "https://clubturistic.md/#website",
         "url": "https://clubturistic.md/",
         "name": "ClubTuristic.md",
-        "description": "Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri, crame și locuri autentice din Republica Moldova.",
+        "description": "Ghidul verificat cu surse media și fotografii reale pentru festivaluri, târguri de producători, crame și locuri autentice de vizitat în Republica Moldova.",
         "inLanguage": "ro-MD",
         "potentialAction": {
           "@type": "SearchAction",
@@ -46,235 +46,455 @@
     ]
   }
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
-    html { scroll-behavior: smooth; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+    .font-editorial {
+      font-family: 'DM Serif Display', Georgia, serif;
+    }
+    .line-clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
     .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-    #moldovaMap { height: 560px; width: 100%; border-radius: 1rem; z-index: 1; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    #moldovaMap { height: 460px; width: 100%; z-index: 1; }
+    @media (min-width: 1024px) {
+      #moldovaMap { height: 520px; }
+    }
+    .ct-pin {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+      border: 2px solid #ffffff;
+      box-shadow: 0 4px 14px rgba(20, 20, 20, 0.24);
+      transition: transform 0.15s ease;
+    }
+    .ct-pin:hover, .ct-pin.ct-pin-active {
+      transform: scale(1.1);
+      z-index: 1000 !important;
+    }
+    .ct-pin-event { background: #B91C3C; color: #ffffff; }
+    .ct-pin-loc { background: #047857; color: #ffffff; }
+    .leaflet-popup-content-wrapper {
+      border-radius: 16px !important;
+      padding: 0 !important;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18) !important;
+    }
+    .leaflet-popup-content {
+      margin: 0 !important;
+      width: 240px !important;
+    }
   </style>
 </head>
-<body class="bg-stone-50 text-stone-900 min-h-screen flex flex-col">
+<body class="bg-white text-[#141414] min-h-screen flex flex-col antialiased overflow-x-hidden">
 
-  <!-- TOP NAVIGATION -->
-  <header class="bg-white/95 backdrop-blur border-b border-stone-200 sticky top-0 z-40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-      <a href="/" class="flex items-center space-x-2.5 group">
-        <img src="/static/images/logo.png" alt="ClubTuristic Moldova" width="38" height="38" class="w-9 h-9 rounded-full object-contain transition transform group-hover:scale-105">
+  <!-- ======================================================================= -->
+  <!-- 1. FULL-BLEED CINEMATIC HERO (Moldova.travel + Travlocals.com)          -->
+  <!-- ======================================================================= -->
+  <section class="relative min-h-[520px] sm:min-h-[560px] w-full overflow-hidden flex flex-col justify-between">
+    <img src="/static/images/butuceni.jpg"
+         alt="Peisaj autentic din Republica Moldova — Orheiul Vechi"
+         class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/38 to-black/80"></div>
+
+    <!-- Transparent Floating Top Navbar -->
+    <header class="relative z-20 max-w-[1320px] w-full mx-auto px-4 sm:px-8 py-5 flex items-center justify-between gap-4 text-white">
+      <a href="/" class="flex items-center gap-2.5 group shrink-0">
+        <img src="/static/images/logo.png" alt="ClubTuristic Moldova" width="40" height="40"
+             class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 p-0.5 object-contain shadow-md transition group-hover:scale-105">
         <div>
-          <div class="font-extrabold text-base tracking-tight text-stone-900 leading-none">
-            ClubTuristic<span class="text-rose-800">.md</span>
+          <div class="font-extrabold text-base sm:text-lg tracking-tight leading-none">
+            ClubTuristic<span class="text-[#F59E0B]">.md</span>
           </div>
-          <div class="text-[11px] text-stone-500 font-medium">Ghid Verificat • Moldova Autentică</div>
+          <div class="text-[10px] text-white/75 font-medium hidden sm:block mt-0.5">Moldova Autentică • Verificat</div>
         </div>
       </a>
 
-      <div class="flex items-center space-x-2 sm:space-x-3 text-xs font-semibold">
-        <button onclick="openProposeModal()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 transition shadow-sm flex items-center space-x-1.5">
-          <span>+</span>
-          <span>Propune Eveniment</span>
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/85" role="tablist">
+        <button onclick="switchTab('plan')" id="nav-plan" role="tab" aria-selected="true"
+                class="nav-tab-btn text-white font-semibold border-b-2 border-white pb-1 transition">
+          Plan 7 Zile
         </button>
-        <a href="/admin" class="px-3 py-2 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-100 transition hidden sm:inline-flex items-center space-x-1">
-          <span>⚙️</span>
-          <span>Admin</span>
+        <button onclick="switchTab('evenimente')" id="nav-evenimente" role="tab" aria-selected="false"
+                class="nav-tab-btn hover:text-white pb-1 border-b-2 border-transparent transition">
+          Evenimente (<span id="cnt-evenimente">...</span>)
+        </button>
+        <button onclick="switchTab('locatii')" id="nav-locatii" role="tab" aria-selected="false"
+                class="nav-tab-btn hover:text-white pb-1 border-b-2 border-transparent transition">
+          Crame &amp; Locuri (<span id="cnt-locatii">...</span>)
+        </button>
+        <button onclick="scrollToMap()" class="hover:text-white pb-1 border-b-2 border-transparent transition">
+          Hartă Live
+        </button>
+        <button onclick="switchTab('hramuri')" id="nav-hramuri" role="tab" aria-selected="false"
+                class="nav-tab-btn hover:text-white pb-1 border-b-2 border-transparent transition">
+          Hramuri (<span id="cnt-hramuri">...</span>)
+        </button>
+      </nav>
+
+      <!-- Top Right Actions -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="/admin" title="Administrare"
+           class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         </a>
+        <button onclick="openProposeModal()"
+                class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white hover:bg-stone-100 text-[#141414] text-xs font-bold shadow-lg transition flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          <span class="sm:hidden">Propune</span>
+          <span class="hidden sm:inline">Propune eveniment</span>
+        </button>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <!-- HERO SECTION -->
-  <section class="bg-gradient-to-br from-stone-900 via-rose-950 to-stone-900 text-white py-10 sm:py-14 px-4">
-    <div class="max-w-5xl mx-auto text-center">
-      <div class="inline-flex items-center space-x-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs text-amber-200 font-medium mb-4">
-        <span>✓</span>
-        <span>100% Verificat cu Surse Media, Imagini Reale &amp; Coordonate GPS</span>
+    <!-- Hero Headline + Floating Travlocals-Style Search Pill -->
+    <div class="relative z-10 max-w-[1040px] w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 text-center text-white">
+      <div class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-white/80 mb-3">
+        Republica Moldova • Ghid Verificat de Weekend
       </div>
-
-      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight mb-3">
-        Evenimente, Festivaluri, Târguri &amp; Zilele Ușilor Deschise din Moldova
+      <h1 class="font-editorial text-3xl sm:text-[54px] leading-[1.08] tracking-tight drop-shadow-sm">
+        Descoperă Moldova în următoarele <span class="italic text-[#FDE68A]">7 zile</span>.
       </h1>
-      <p class="text-sm sm:text-base text-stone-300 max-w-3xl mx-auto mb-6">
-        Descoperă doar locuri și evenimente reale unde merită să mergi în weekend — cu detalii despre cum a fost la edițiile anterioare, ce poți gusta și surse oficiale verificabile.
+      <p class="text-sm sm:text-[15px] text-white/85 max-w-xl mx-auto mt-3.5 font-normal">
+        Festivaluri autentice, târguri locale, crame și pensiuni deschise aproape de tine — cu surse reale și hartă interactivă GPS.
       </p>
 
-      <!-- SEARCH BOX -->
-      <div class="bg-white p-2 rounded-2xl shadow-2xl max-w-4xl mx-auto flex flex-col md:flex-row gap-2 text-stone-800 mb-5">
-        <div class="flex-1 flex items-center px-3 py-2 border-b md:border-b-0 md:border-r border-stone-200">
-          <span class="text-stone-400 mr-2 text-base">🔍</span>
-          <input id="searchInput" type="text" aria-label="Caută evenimente și locații"
-                 placeholder="Caută cireșe, IA MANIA, zeamă, Bostaniada, lavandă, crame, EcoLocal..."
-                 class="w-full bg-transparent text-sm focus:outline-none">
-        </div>
-
-        <div class="flex items-center px-3 py-2 md:border-r border-stone-200 min-w-[140px]">
-          <span class="text-stone-400 mr-1.5 text-sm">📍</span>
-          <select id="regionSelect" aria-label="Selectează regiunea" class="w-full bg-transparent text-xs sm:text-sm font-medium focus:outline-none cursor-pointer">
-            <option value="Toate">Toată Moldova</option>
+      <!-- FLOATING WHITE PILL SEARCH BAR -->
+      <div class="mt-8 bg-white text-[#141414] rounded-3xl md:rounded-full p-2 md:pl-6 shadow-2xl max-w-[920px] mx-auto flex flex-col md:flex-row items-stretch md:items-center md:divide-x divide-stone-200 gap-2 md:gap-0">
+        <!-- Segment 1: Unde / Aproape de mine -->
+        <div class="flex-1 text-left px-3 md:px-0 md:pr-4 py-1.5 flex items-center justify-between gap-2">
+          <button type="button" onclick="toggleNearMe()" class="flex-1 text-left group">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-stone-400">Unde</div>
+            <div id="heroNearMeLabel" class="text-xs sm:text-sm font-semibold text-[#141414] flex items-center gap-1.5 mt-0.5 group-hover:text-[#B91C3C] transition">
+              <svg class="w-4 h-4 text-[#B91C3C] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="truncate">Aproape de mine</span>
+            </div>
+          </button>
+          <select id="regionSelect" aria-label="Selectează regiunea"
+                  class="text-[11px] font-semibold bg-stone-100 hover:bg-stone-200 text-stone-700 rounded-full px-2.5 py-1 focus:outline-none cursor-pointer">
+            <option value="Toate">Toată țara</option>
             <option value="Chișinău">Chișinău</option>
             <option value="Centru">Centru</option>
             <option value="Nord">Nord</option>
             <option value="Sud">Sud</option>
-            <option value="UTA Găgăuzia">UTA Găgăuzia</option>
+            <option value="UTA Găgăuzia">Găgăuzia</option>
           </select>
         </div>
 
-        <div class="flex items-center px-3 py-2 min-w-[130px]">
-          <span class="text-stone-400 mr-1.5 text-sm">🗓️</span>
-          <select id="monthSelect" aria-label="Selectează luna" class="w-full bg-transparent text-xs sm:text-sm font-medium focus:outline-none cursor-pointer">
-            <option value="Toate">Toate Lunile</option>
-            <option value="Ianuarie">Ianuarie</option>
-            <option value="Februarie">Februarie</option>
-            <option value="Martie">Martie</option>
-            <option value="Aprilie">Aprilie</option>
-            <option value="Mai">Mai</option>
-            <option value="Iunie">Iunie</option>
-            <option value="Iulie">Iulie</option>
-            <option value="August">August</option>
-            <option value="Septembrie">Septembrie</option>
-            <option value="Octombrie">Octombrie</option>
-            <option value="Noiembrie">Noiembrie</option>
-            <option value="Decembrie">Decembrie</option>
-          </select>
-        </div>
-
-        <button onclick="applyCurrentSearch()" class="bg-rose-800 hover:bg-rose-700 text-white font-bold text-sm px-6 py-2.5 rounded-xl transition shadow">
-          Caută
+        <!-- Segment 2: Când (7 zile / Calendar) -->
+        <button type="button" onclick="openCalendarModal()" class="flex-1 text-left px-3 md:px-5 py-1.5 group">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-stone-400">Când</div>
+          <div id="heroDateLabel" class="text-xs sm:text-sm font-semibold text-[#141414] flex items-center gap-1.5 mt-0.5 group-hover:text-[#B91C3C] transition">
+            <svg class="w-4 h-4 text-stone-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span class="truncate">Următoarele 7 zile</span>
+          </div>
         </button>
-      </div>
 
-      <!-- QUICK DISCOVERY CHIPS -->
-      <div class="flex flex-wrap justify-center gap-2 text-xs">
-        <span class="text-stone-400 py-1 font-medium">Descoperă rapid:</span>
-        <button onclick="setQuickSearch('cireselor')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-amber-200 border border-amber-400/30 transition">🍒 Cireșe &amp; Cireșar</button>
-        <button onclick="setQuickSearch('IA MANIA')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">👚 IA MANIA</button>
-        <button onclick="setQuickSearch('zeama')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🍲 Zeamă</button>
-        <button onclick="setQuickSearch('Ziua Vinului')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🍷 Ziua Vinului</button>
-        <button onclick="setQuickSearch('Bostaniada')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🎃 Bostaniada</button>
-        <button onclick="setQuickSearch('Lavandă')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">💜 Lavandă</button>
-        <button onclick="setQuickSearch('EcoLocal')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🧺 EcoLocal Sâmbătă</button>
-        <button onclick="setQuickSearch('Orheiul Vechi')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🏰 Orheiul Vechi</button>
-        <button onclick="setQuickSearch('Hederlez')" class="bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full text-stone-100 border border-white/15 transition">🐎 Hederlez</button>
+        <!-- Segment 3: Keyword Search -->
+        <div class="flex-1 text-left px-3 md:px-5 py-1.5">
+          <label for="searchInput" class="block text-[10px] font-bold uppercase tracking-wider text-stone-400">Ce cauți</label>
+          <input id="searchInput" type="text" aria-label="Caută evenimente și locații"
+                 placeholder="Festival, cramă, cireșe, EcoLocal..."
+                 class="w-full bg-transparent text-xs sm:text-sm font-medium text-[#141414] placeholder-stone-400 focus:outline-none mt-0.5">
+        </div>
+
+        <!-- CTA Button -->
+        <div class="md:pl-3 pt-1 md:pt-0">
+          <button type="button" onclick="triggerHeroExplore()"
+                  class="w-full md:w-auto px-7 py-3.5 rounded-full bg-[#B91C3C] hover:bg-[#9F1239] text-white text-sm font-bold flex items-center justify-center gap-2 shadow-md transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span>Explorează</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Subtle Trust Strip -->
+    <div class="relative z-10 border-t border-white/15 bg-black/30 backdrop-blur-sm">
+      <div class="max-w-[1100px] mx-auto px-4 sm:px-8 py-3 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-6 text-center text-white/90 text-[11px] sm:text-xs">
+        <div><strong class="text-white">Experiențe 100% Verificate</strong> — doar evenimente reale cu surse oficiale</div>
+        <div><strong class="text-white">Planificator pe 7 Zile</strong> — vezi imediat ce e azi și în weekend</div>
+        <div><strong class="text-white">Aproape de Tine</strong> — distanțe exacte GPS și hartă interactivă</div>
       </div>
     </div>
   </section>
 
-  <!-- MAIN TABS & FILTERS -->
-  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-7 flex-1">
-
-    <!-- 4 PRIMARY SECTION TABS -->
-    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-4 mb-5">
-      <div class="flex flex-wrap gap-2" role="tablist">
-        <button onclick="switchTab('evenimente')" id="tab-evenimente" role="tab" aria-selected="true"
-                class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-900 text-white shadow-sm transition">
-          🎉 Evenimente, Festivaluri &amp; Târguri (<span id="cnt-evenimente">...</span>)
-        </button>
-        <button onclick="switchTab('locatii')" id="tab-locatii" role="tab" aria-selected="false"
-                class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-stone-300 text-stone-700 hover:bg-stone-100 transition">
-          🍷 Crame, Pensiuni &amp; Locuri (<span id="cnt-locatii">...</span>)
-        </button>
-        <button onclick="switchTab('harta')" id="tab-harta" role="tab" aria-selected="false"
-                class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-stone-300 text-stone-700 hover:bg-stone-100 transition">
-          🗺️ Hartă Interactivă
-        </button>
-        <button onclick="switchTab('hramuri')" id="tab-hramuri" role="tab" aria-selected="false"
-                class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border border-stone-300 text-stone-700 hover:bg-stone-100 transition">
-          ⛪ Hramuri Notabile (<span id="cnt-hramuri">...</span>)
-        </button>
+  <!-- ======================================================================= -->
+  <!-- 2. STICKY AFISHA-STYLE MINIMALIST 7-DAY CALENDAR RIBBON                 -->
+  <!-- ======================================================================= -->
+  <section id="plannerRibbon" class="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur-md">
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-8 py-3.5 flex flex-wrap lg:flex-nowrap items-center justify-between gap-4">
+      <!-- Left: Toate 7 zile + 7 Typographic Days -->
+      <div class="flex items-center gap-4 sm:gap-6 overflow-x-auto no-scrollbar py-0.5 max-w-full">
+        <div class="pr-4 border-r border-stone-200 shrink-0">
+          <button id="btnAll7Days" onclick="selectDateMode('week7')"
+                  class="px-4 py-2 rounded-full bg-[#141414] text-white text-xs font-bold transition shadow-xs">
+            Toate 7 zile
+          </button>
+        </div>
+        <div id="weekDaysStrip" class="flex items-center gap-4 sm:gap-6 shrink-0">
+          <!-- Populat dinamic de app.js: 7 zile tipografice -->
+        </div>
       </div>
 
-      <p id="resultsSummary" class="text-xs font-medium text-stone-500">Se încarcă datele verificate...</p>
+      <!-- Right: Calendar lunar + Tot anul + Hartă interactivă -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 shrink-0 w-full lg:w-auto justify-between lg:justify-end">
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <button onclick="openCalendarModal()"
+                  class="px-3 sm:px-3.5 py-2 rounded-full border border-stone-300 hover:border-stone-500 text-xs font-semibold text-stone-700 transition inline-flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-stone-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span>Calendar</span>
+          </button>
+          <button id="btnAllYear" onclick="selectDateMode('all')"
+                  class="px-3 sm:px-3.5 py-2 rounded-full border border-stone-300 hover:border-stone-500 text-xs font-semibold text-stone-700 transition">
+            Tot anul
+          </button>
+        </div>
+
+        <button onclick="scrollToMap()"
+                class="px-3.5 sm:px-5 py-2 rounded-full bg-[#141414] hover:bg-stone-800 text-white text-xs font-bold inline-flex items-center gap-1.5 sm:gap-2 shadow-xs transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          <span>Hartă</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- 3. MAIN DISCOVERY AREA (TRAVLOCALS-STYLE AIRY CARDS + FILTERS)          -->
+  <!-- ======================================================================= -->
+  <main id="exploreSection" class="max-w-[1320px] w-full mx-auto px-4 sm:px-8 py-9 flex-1">
+
+    <!-- Mobile Tab Switcher -->
+    <div class="flex lg:hidden items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-4 border-b border-stone-200">
+      <button onclick="switchTab('plan')" id="mob-plan" class="mob-tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#141414] text-white shrink-0">Plan 7 Zile</button>
+      <button onclick="switchTab('evenimente')" id="mob-evenimente" class="mob-tab-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-stone-700 shrink-0">Evenimente</button>
+      <button onclick="switchTab('locatii')" id="mob-locatii" class="mob-tab-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-stone-700 shrink-0">Crame &amp; Locuri</button>
+      <button onclick="switchTab('hramuri')" id="mob-hramuri" class="mob-tab-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-stone-700 shrink-0">Hramuri</button>
     </div>
 
-    <!-- SECONDARY FILTERS ROW -->
-    <div id="filtersRow" class="bg-white border border-stone-200 rounded-2xl p-3.5 mb-6 flex flex-wrap items-center justify-between gap-3 shadow-xs">
-      <div class="flex flex-wrap items-center gap-2.5 text-xs">
-        <select id="typeFilter" aria-label="Filtrează după tip" class="bg-stone-50 border border-stone-300 rounded-lg px-3 py-1.5 font-medium text-stone-800 focus:outline-none">
-          <option value="Toate">Toate tipurile</option>
-        </select>
-
-        <select id="seasonFilter" aria-label="Filtrează după anotimp" class="bg-stone-50 border border-stone-300 rounded-lg px-3 py-1.5 font-medium text-stone-800 focus:outline-none">
-          <option value="Toate">Toate anotimpurile</option>
-          <option value="Primăvară">🌱 Primăvară</option>
-          <option value="Vară">☀️ Vară</option>
-          <option value="Toamnă">🍂 Toamnă</option>
-          <option value="Iarnă">❄️ Iarnă</option>
-          <option value="Permanent">🔄 Permanent / Tot anul</option>
-        </select>
-
-        <label id="freeOnlyWrap" class="inline-flex items-center space-x-1.5 bg-stone-50 border border-stone-300 rounded-lg px-3 py-1.5 cursor-pointer font-medium text-stone-700">
-          <input id="freeOnlyCheck" type="checkbox" class="accent-rose-800 rounded">
-          <span>Doar intrare gratuită</span>
-        </label>
-
-        <label id="confirmedOnlyWrap" class="inline-flex items-center space-x-1.5 bg-emerald-50 border border-emerald-300 rounded-lg px-3 py-1.5 cursor-pointer font-semibold text-emerald-900">
-          <input id="confirmedOnlyCheck" type="checkbox" class="accent-emerald-700 rounded">
-          <span>✓ Doar date exacte confirmate</span>
-        </label>
+    <!-- Section Header + Clean Filter Pills -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 id="sectionHeading" class="font-editorial text-3xl sm:text-4xl text-[#141414] leading-tight">
+          În această săptămână lângă tine
+        </h2>
+        <p id="resultsSummary" class="text-sm text-stone-500 mt-1">
+          Se încarcă evenimentele și locurile verificate...
+        </p>
       </div>
 
-      <button onclick="resetAllFilters()" class="text-xs font-semibold text-stone-500 hover:text-rose-800 underline">
-        ✕ Resetează toate filtrele
+      <!-- Quick Category & Utility Filters -->
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <select id="typeFilter" aria-label="Filtrează după tip"
+                class="bg-stone-100 hover:bg-stone-200/80 border border-transparent rounded-full px-3.5 py-2 font-semibold text-stone-800 focus:outline-none cursor-pointer">
+          <option value="Toate">Toate categoriile</option>
+        </select>
+
+        <select id="seasonFilter" aria-label="Filtrează după anotimp"
+                class="bg-stone-100 hover:bg-stone-200/80 border border-transparent rounded-full px-3.5 py-2 font-semibold text-stone-800 focus:outline-none cursor-pointer">
+          <option value="Toate">Toate anotimpurile</option>
+          <option value="Primăvară">Primăvară</option>
+          <option value="Vară">Vară</option>
+          <option value="Toamnă">Toamnă</option>
+          <option value="Iarnă">Iarnă</option>
+          <option value="Permanent">Permanent / Tot anul</option>
+        </select>
+
+        <label id="freeOnlyWrap" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200/80 rounded-full px-3.5 py-2 cursor-pointer font-semibold text-stone-700 transition">
+          <input id="freeOnlyCheck" type="checkbox" class="accent-[#B91C3C] rounded">
+          <span>Intrare gratuită</span>
+        </label>
+
+        <label id="confirmedOnlyWrap" class="inline-flex items-center gap-1.5 bg-stone-100 hover:bg-stone-200/80 rounded-full px-3.5 py-2 cursor-pointer font-semibold text-stone-700 transition">
+          <input id="confirmedOnlyCheck" type="checkbox" class="accent-emerald-700 rounded">
+          <span>Doar confirmate</span>
+        </label>
+
+        <select id="sortSelect" aria-label="Sortare"
+                class="bg-white border border-stone-300 rounded-full px-3.5 py-2 font-semibold text-stone-800 focus:outline-none cursor-pointer">
+          <option value="distance">Sortare: Distanță</option>
+          <option value="date">Sortare: Dată</option>
+          <option value="recommended">Sortare: Recomandate</option>
+        </select>
+
+        <button id="resetFiltersBtn" onclick="resetAllFilters()"
+                class="hidden px-3 py-2 text-xs font-bold text-[#B91C3C] hover:underline">
+          Resetează
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Widened Notice (shown when searching overrides 7-day window) -->
+    <div id="searchWideNotice" class="hidden mb-6 bg-[#FAF8F5] border border-stone-200 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-700">
+      <span>Rezultatele căutării includ <strong>tot anul</strong> ca să nu ratezi niciun festival sezonier.</span>
+      <button onclick="clearSearchAndReturnToWeek()" class="font-bold text-[#B91C3C] hover:underline">
+        Revino la planul pe 7 zile →
       </button>
     </div>
 
-    <!-- HRAMURI DISCLAIMER BANNER (hidden unless tab === 'hramuri') -->
-    <div id="hramuriNotice" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-6 text-xs sm:text-sm text-amber-950">
+    <!-- HRAMURI DISCLAIMER BANNER -->
+    <div id="hramuriNotice" class="hidden bg-amber-50/80 border border-amber-200 rounded-2xl p-4 mb-6 text-xs sm:text-sm text-amber-950">
       <strong>Notă editorială transparentă:</strong> Am exclus intenționat cele ~900 de primării de sate cu date neconfirmate sau sintetice.
-      Această secțiune separată afișează exclusiv marile hramuri urbane documentate în presă, cu program public confirmat și interes turistic real.
+      Această secțiune afișează exclusiv marile hramuri urbane documentate în presă, cu program public confirmat și interes turistic real.
     </div>
 
-    <!-- MAP VIEW CONTAINER (hidden unless tab === 'harta') -->
-    <section id="mapSection" class="hidden mb-6">
-      <div class="bg-white border border-stone-200 rounded-2xl p-3 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-2 px-1 pb-2 text-xs text-stone-600">
-          <div class="flex items-center space-x-4">
-            <span class="inline-flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-rose-700 inline-block"></span><span>Evenimente &amp; Festivaluri</span></span>
-            <span class="inline-flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-emerald-700 inline-block"></span><span>Crame, Pensiuni &amp; Obiective</span></span>
-          </div>
-          <span class="text-stone-400">Dă clic pe orice pin pentru previzualizare și detalii</span>
-        </div>
-        <div id="moldovaMap"></div>
-      </div>
-    </section>
-
-    <!-- CARDS GRID -->
-    <section id="cardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <!-- Populat dinamic via /static/js/app.js -->
-    </section>
+    <!-- DYNAMIC RESULTS ROOT -->
+    <div id="resultsRoot" class="space-y-12">
+      <!-- Populat dinamic de /static/js/app.js -->
+    </div>
 
     <!-- EMPTY STATE -->
-    <div id="emptyState" class="hidden bg-white border border-stone-200 rounded-2xl p-10 text-center max-w-lg mx-auto my-8">
-      <div class="text-4xl mb-2">🔎</div>
-      <h3 class="font-bold text-base text-stone-900 mb-1">Niciun rezultat pentru filtrele selectate</h3>
-      <p class="text-xs text-stone-500 mb-4">Încearcă alt cuvânt cheie sau resetează filtrele pentru a vedea toate evenimentele și locurile verificate.</p>
-      <button onclick="resetAllFilters()" class="px-4 py-2 bg-rose-800 text-white rounded-xl text-xs font-bold hover:bg-rose-700">
+    <div id="emptyState" class="hidden bg-[#FAF8F5] border border-stone-200 rounded-3xl p-12 text-center max-w-lg mx-auto my-8">
+      <div class="w-12 h-12 rounded-full bg-white border border-stone-200 flex items-center justify-center mx-auto mb-3 text-stone-400">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </div>
+      <h3 class="font-editorial text-2xl text-[#141414] mb-1.5">Niciun rezultat pentru filtrele alese</h3>
+      <p class="text-xs text-stone-500 mb-5">Încearcă un alt cuvânt cheie, mărește raza GPS sau vezi întregul catalog anual.</p>
+      <button onclick="resetAllFilters()" class="px-5 py-2.5 bg-[#141414] text-white rounded-full text-xs font-bold hover:bg-stone-800 transition">
         Arată tot catalogul
       </button>
     </div>
 
+    <!-- ===================================================================== -->
+    <!-- 4. INTEGRATED INTERACTIVE GPS MAP SECTION                             -->
+    <!-- ===================================================================== -->
+    <section id="mapSection" class="mt-14 rounded-3xl border border-stone-200 overflow-hidden shadow-xs grid grid-cols-1 lg:grid-cols-12">
+      <!-- Left Control Column -->
+      <div class="lg:col-span-4 bg-[#FAF8F5] p-6 sm:p-8 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-stone-200">
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#B91C3C]">Hartă Interactivă GPS</div>
+          <h3 class="font-editorial text-2xl sm:text-3xl text-[#141414] mt-1.5 leading-snug">
+            Explorează ce este deschis aproape de tine
+          </h3>
+          <p class="text-xs sm:text-sm text-stone-600 mt-2.5 leading-relaxed">
+            Activează locația ta pentru a calcula distanțele reale în kilometri și filtrează instant după raza dorită.
+          </p>
+
+          <!-- GPS Action Button -->
+          <div class="mt-5">
+            <button id="mapGpsBtn" onclick="requestUserLocation()"
+                    class="w-full py-2.5 px-4 rounded-full bg-[#B91C3C] hover:bg-[#9F1239] text-white text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span id="mapGpsBtnText">Activează „Aproape de mine” (GPS)</span>
+            </button>
+            <div id="gpsStatusHint" class="text-[11px] text-stone-500 mt-2 text-center">
+              Referință implicită: Chișinău (47.01°N, 28.86°E)
+            </div>
+          </div>
+
+          <!-- Radius Pills -->
+          <div class="mt-5">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-stone-400 mb-2">Raza de căutare</div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="setRadiusKm(25)" data-radius="25" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">25 km</button>
+              <button onclick="setRadiusKm(50)" data-radius="50" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">50 km</button>
+              <button onclick="setRadiusKm(100)" data-radius="100" class="radius-pill px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs font-semibold text-stone-700 hover:border-stone-500 transition">100 km</button>
+              <button onclick="setRadiusKm(0)" data-radius="0" class="radius-pill px-3.5 py-1.5 rounded-full bg-[#141414] border border-[#141414] text-xs font-bold text-white transition">Toată țara</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legend & Bounds Toggle -->
+        <div class="pt-4 border-t border-stone-200 space-y-3">
+          <label class="inline-flex items-center gap-2 text-xs font-semibold text-stone-700 cursor-pointer">
+            <input id="mapBoundsCheck" type="checkbox" class="accent-[#B91C3C] rounded">
+            <span>Filtrează cardurile după zona vizibilă pe hartă</span>
+          </label>
+          <div class="flex items-center justify-between text-[11px] text-stone-500">
+            <div class="flex items-center gap-3.5">
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#B91C3C]"></span>Evenimente</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#047857]"></span>Crame &amp; Locuri</span>
+            </div>
+            <span id="mapPinCount" class="font-semibold text-stone-700">...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Leaflet Map -->
+      <div class="lg:col-span-8 relative bg-stone-100">
+        <div id="moldovaMap"></div>
+      </div>
+    </section>
+
   </main>
 
-  <!-- QUICK PREVIEW MODAL -->
-  <div id="previewModal" class="fixed inset-0 bg-black/65 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closePreviewModal()" class="sticky top-3 float-right mr-3 mt-3 w-8 h-8 rounded-full bg-stone-900/75 text-white hover:bg-stone-900 flex items-center justify-center text-sm font-bold z-10">✕</button>
+  <!-- ======================================================================= -->
+  <!-- MONTHLY CALENDAR MODAL                                                  -->
+  <!-- ======================================================================= -->
+  <div id="calendarModal" class="fixed inset-0 bg-black/55 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl relative border border-stone-200">
+      <div class="flex items-center justify-between mb-4">
+        <button onclick="shiftCalendarMonth(-1)" class="w-9 h-9 rounded-full border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold">←</button>
+        <div class="text-center">
+          <h3 id="calMonthTitle" class="font-editorial text-2xl text-[#141414]">Decembrie 2026</h3>
+        </div>
+        <button onclick="shiftCalendarMonth(1)" class="w-9 h-9 rounded-full border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-700 font-bold">→</button>
+      </div>
+
+      <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-stone-400 uppercase mb-2">
+        <div>Lu</div><div>Ma</div><div>Mi</div><div>Jo</div><div>Vi</div><div class="text-[#B91C3C]">Sâ</div><div class="text-[#B91C3C]">Du</div>
+      </div>
+      <div id="calDaysGrid" class="grid grid-cols-7 gap-1.5 text-center text-sm">
+        <!-- Populat dinamic -->
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-stone-200 flex items-center justify-between text-xs">
+        <button onclick="selectWholeCalendarMonth()" class="font-bold text-[#B91C3C] hover:underline">
+          Vezi toată luna →
+        </button>
+        <div class="flex items-center gap-2">
+          <button onclick="selectDateMode('week7'); closeCalendarModal();" class="px-3.5 py-1.5 rounded-full bg-stone-100 hover:bg-stone-200 font-semibold text-stone-700">
+            7 zile
+          </button>
+          <button onclick="closeCalendarModal()" class="px-4 py-1.5 rounded-full bg-[#141414] text-white font-bold">
+            Închide
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- QUICK PREVIEW MODAL                                                     -->
+  <!-- ======================================================================= -->
+  <div id="previewModal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closePreviewModal()" aria-label="Închide"
+              class="sticky top-3 float-right mr-3 mt-3 w-9 h-9 rounded-full bg-black/70 text-white hover:bg-black flex items-center justify-center text-sm font-bold z-10">✕</button>
       <div id="previewContent"></div>
     </div>
   </div>
 
-  <!-- PROPOSE EVENT MODAL -->
-  <div id="proposeModal" class="fixed inset-0 bg-black/65 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closeProposeModal()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-700 text-lg font-bold">✕</button>
-      <h2 class="text-lg font-extrabold text-stone-900 mb-1">Propune un Eveniment sau Loc Real</h2>
-      <p class="text-xs text-stone-500 mb-4">Publicăm exclusiv evenimente verificabile. Te rugăm să incluzi un link public oficial (Facebook, site web sau știre media).</p>
+  <!-- ======================================================================= -->
+  <!-- PROPOSE EVENT MODAL                                                     -->
+  <!-- ======================================================================= -->
+  <div id="proposeModal" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeProposeModal()" aria-label="Închide"
+              class="absolute top-5 right-5 w-8 h-8 rounded-full hover:bg-stone-100 text-stone-500 hover:text-stone-900 flex items-center justify-center font-bold">✕</button>
+      <h2 class="font-editorial text-2xl text-[#141414] mb-1">Propune un Eveniment sau Loc Real</h2>
+      <p class="text-xs text-stone-500 mb-5">Publicăm exclusiv evenimente verificabile. Include un link public oficial (Facebook, site web sau știre media).</p>
 
-      <form id="proposeForm" onsubmit="submitProposal(event)" class="space-y-3 text-xs">
+      <form id="proposeForm" onsubmit="submitProposal(event)" class="space-y-3.5 text-xs">
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Tip *</label>
-          <select id="propTip" class="w-full border border-stone-300 rounded-xl px-3 py-2 bg-stone-50">
+          <select id="propTip" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 bg-stone-50 focus:outline-none focus:border-[#B91C3C]">
             <option value="Festival Gastronomic">Festival Gastronomic</option>
             <option value="Festival Cultural & Muzică">Festival Cultural &amp; Muzică</option>
             <option value="Târg Producători & Meșteșuguri">Târg Producători &amp; Meșteșuguri</option>
@@ -285,60 +505,65 @@
 
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Numele evenimentului sau locației *</label>
-          <input id="propTitlu" required type="text" placeholder="Ex: Festivalul Lavandei din..." class="w-full border border-stone-300 rounded-xl px-3 py-2">
+          <input id="propTitlu" required type="text" placeholder="Ex: Festivalul Lavandei din..." class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
         </div>
 
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block font-semibold text-stone-700 mb-1">Localitatea *</label>
-            <input id="propLocalitate" required type="text" placeholder="Ex: s. Holercani" class="w-full border border-stone-300 rounded-xl px-3 py-2">
+            <input id="propLocalitate" required type="text" placeholder="Ex: s. Holercani" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
           </div>
           <div>
             <label class="block font-semibold text-stone-700 mb-1">Raionul</label>
-            <input id="propRaion" type="text" placeholder="Ex: Dubăsari" class="w-full border border-stone-300 rounded-xl px-3 py-2">
+            <input id="propRaion" type="text" placeholder="Ex: Dubăsari" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
           </div>
         </div>
 
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Când are loc / Perioada</label>
-          <input id="propData" type="text" placeholder="Ex: A 2-a sâmbătă din Iulie / Săptămânal sâmbăta" class="w-full border border-stone-300 rounded-xl px-3 py-2">
+          <input id="propData" type="text" placeholder="Ex: A 2-a sâmbătă din Iulie / Săptămânal sâmbăta" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
         </div>
 
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Link sursă oficială / Anunț media (obligatoriu) *</label>
-          <input id="propLink" required type="url" placeholder="https://..." class="w-full border border-stone-300 rounded-xl px-3 py-2">
+          <input id="propLink" required type="url" placeholder="https://..." class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
         </div>
 
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Descriere &amp; ce se întâmplă acolo</label>
-          <textarea id="propDesc" rows="3" placeholder="Program, mâncare tradițională, detalii de acces..." class="w-full border border-stone-300 rounded-xl px-3 py-2"></textarea>
+          <textarea id="propDesc" rows="3" placeholder="Program, mâncare tradițională, detalii de acces..." class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]"></textarea>
         </div>
 
         <div>
           <label class="block font-semibold text-stone-700 mb-1">Contact expeditor (opțional)</label>
-          <input id="propContact" type="text" placeholder="Email sau telefon pentru clarificări" class="w-full border border-stone-300 rounded-xl px-3 py-2">
+          <input id="propContact" type="text" placeholder="Email sau telefon pentru clarificări" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 focus:outline-none focus:border-[#B91C3C]">
         </div>
 
-        <div id="propFeedback" class="hidden p-2.5 rounded-xl text-xs font-semibold"></div>
+        <div id="propFeedback" class="hidden p-3 rounded-xl text-xs font-semibold"></div>
 
-        <div class="pt-2 flex justify-end space-x-2">
-          <button type="button" onclick="closeProposeModal()" class="px-4 py-2 rounded-xl border border-stone-300 text-stone-700 font-semibold">Anulează</button>
-          <button type="submit" class="px-5 py-2 rounded-xl bg-rose-800 hover:bg-rose-700 text-white font-bold">Trimite spre verificare</button>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" onclick="closeProposeModal()" class="px-4 py-2.5 rounded-full border border-stone-300 text-stone-700 font-semibold hover:bg-stone-50">Anulează</button>
+          <button type="submit" class="px-6 py-2.5 rounded-full bg-[#B91C3C] hover:bg-[#9F1239] text-white font-bold shadow-sm">Trimite spre verificare</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- FOOTER -->
-  <footer class="bg-stone-900 text-stone-400 py-7 px-4 text-xs mt-12">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        <strong class="text-white">ClubTuristic.md</strong> — Portalul evenimentelor și destinațiilor verificate din Republica Moldova.
+  <!-- ======================================================================= -->
+  <!-- FOOTER                                                                  -->
+  <!-- ======================================================================= -->
+  <footer class="bg-[#141414] text-stone-400 py-10 px-4 sm:px-8 text-xs mt-16">
+    <div class="max-w-[1320px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <img src="/static/images/logo.png" alt="ClubTuristic" class="w-7 h-7 rounded-full bg-white p-0.5 object-contain">
+        <div>
+          <strong class="text-white">ClubTuristic.md</strong> — Portalul evenimentelor și destinațiilor verificate din Republica Moldova.
+        </div>
       </div>
-      <div class="flex flex-wrap items-center gap-4">
-        <a href="/admin" class="text-amber-400 hover:underline">Panou Admin</a>
-        <a href="/api/stats" target="_blank" class="hover:text-white">Statistici Live API</a>
-        <a href="/api/evenimente" target="_blank" class="hover:text-white">API Evenimente JSON</a>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/admin" class="text-[#FDE68A] hover:underline">Panou Admin</a>
+        <a href="/api/stats" target="_blank" class="hover:text-white transition">Statistici Live API</a>
+        <a href="/api/evenimente" target="_blank" class="hover:text-white transition">API Evenimente JSON</a>
       </div>
     </div>
   </footer>

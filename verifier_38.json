@@ -1,0 +1,5042 @@
+{
+  "verifier_id": "verifier_38",
+  "total_checked": 1007,
+  "matches": 1007,
+  "results": [
+    {
+      "id": "ORG-ANTRIM-01",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-ONT-02",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-ONVV-03",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-MAR-04",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-CCI-05",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-KLUMEA-06",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-BOSTANIADA-07",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-DUBASARI-PESTE-36",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-SADOVA-CAPSUNI-14",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-SIPOTENI-ZEAMA-34",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-NISPORENI-PRUNE-12",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-VORNICENI-SARMA-31",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-CORJEUTI-CARTOFI-32",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-SOROCA-MERE-13",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-MAMALIGA-08",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-TUDORA-PIERSICI-15",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-DESCOPERA-10",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-VATRA-11",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-CASTEL-MIMI-20",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-CRICOVA-21",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-MILESTII-MICI-22",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-CHATEAU-VARTELY-23",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-PURCARI-24",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-ASCONI-25",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-ETCETERA-26",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-POIANA-27",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "WIN-KARA-GANI-28",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "RESORT-BUTUCENI-29",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "AGRO-HANUL-VASILE-35",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-VALENI-COZONACI-16",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-CLISOVA-COVOR-17",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-HOGINESTI-OLARIT-18",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "PENS-CASA-PARINTEASCA-30",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601006966",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601008557",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009886",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010507",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1012601000155",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1010601000070",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1013601000624",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601004788",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601005523",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601011412",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1017601000161",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601005556",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601003666",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601006405",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1008601000938",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010840",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010138",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601011445",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009794",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010426",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009347",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009358",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009738",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009336",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010699",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601009369",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601005626",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010297",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010275",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601008915",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010921",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601004102",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010312",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL2-1007601010932",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000271",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1017601000116",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601008937",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1012601000052",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1020601000037",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1024601000219",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1015601000248",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601000746",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1010601000047",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1024601000194",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1006601004046",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601010585",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1020601000059",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1009601000337",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1023600050472",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1013601000071",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000514",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000961",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601009820",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1009601000094",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1024601000172",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1013601000451",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1009601000061",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601009772",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601011009",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1009601000278",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000086",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601011087",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000879",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1008601000927",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601008960",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601011490",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1024601000149",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601009440",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601000698",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "DIR-CUL-1007601000311",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011157",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009037",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011250",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010769",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007860",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011179",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010231",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011021",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005590",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007402",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011249",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000164",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007170",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009059",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008236",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011065",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000112",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008409",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601001164",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000020",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007848",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007837",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010013",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009978",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009071",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009646",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009989",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009495",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009945",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009864",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009990",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008384",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009691",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009705",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009587",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009624",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009462",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009934",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010002",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009842",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008247",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009093",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009668",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009956",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009897",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010242",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009510",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010264",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009370",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010046",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007468",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009004",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007893",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007929",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008982",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007413",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007505",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007446",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006771",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007930",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007480",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007952",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006782",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008993",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009082",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007479",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007424",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007963",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007435",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007941",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007491",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007974",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007918",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007882",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007457",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007907",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009532",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008971",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009381",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009325",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010035",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007790",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008546",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009635",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008410",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009015",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008421",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008432",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009026",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003987",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005752",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005877",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005741",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008731",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005811",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005730",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004054",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000536",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004010",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005785",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008753",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004043",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005796",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005822",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005671",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005958",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005947",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005981",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008775",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004021",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005682",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005763",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005718",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005833",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005800",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008764",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005693",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005707",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003998",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008720",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004032",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005774",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008742",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005969",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005729",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010220",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000027",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601001072",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011054",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000108",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009521",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011364",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008568",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007181",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601001005",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601001245",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008362",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009107",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009473",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000396",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000201",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010460",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000983",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000972",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000994",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007804",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005213",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008535",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009255",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006221",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000145",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010415",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005198",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006586",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005202",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006645",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006634",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010367",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003817",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007158",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006070",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006139",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005899",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006106",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006667",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000189",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005903",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006162",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003437",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000083",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1009601000119",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008339",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008292",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010378",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001525",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008498",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005361",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006944",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007044",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003426",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003792",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009299",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007077",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008524",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007066",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011113",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009048",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007228",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006508",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006748",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006564",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006519",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005992",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000592",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006520",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004777",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006542",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006704",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003600",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006690",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006472",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004009",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006483",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003596",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006715",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006737",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004755",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006553",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004766",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005970",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000101",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003611",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006726",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006531",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006759",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006760",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006449",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001743",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001891",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003312",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001927",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001710",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001695",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006427",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003297",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008007",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001031",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005512",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006416",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005534",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005545",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007871",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001721",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007996",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003895",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001916",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001754",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001684",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003334",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003275",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006438",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003323",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003356",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003286",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007789",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001880",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003301",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001765",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001776",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003367",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003345",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006450",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001905",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007745",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005420",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005431",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004652",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008018",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006461",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005419",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005453",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004593",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005464",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005486",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007712",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004663",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006391",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005408",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004685",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004674",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004607",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005394",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007734",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005475",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007723",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008029",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005589",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005442",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001709",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000259",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010057",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601001304",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007398",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000042",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000075",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009439",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1010601000025",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008395",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000363",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000732",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006003",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000525",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003574",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000329",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000466",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000673",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006014",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000260",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000503",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000248",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000156",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000606",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009118",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1008601000684",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009923",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002061",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001961",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002038",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006302",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003909",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001983",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006357",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002072",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002050",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002027",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001950",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006287",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002005",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005501",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001732",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005578",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006324",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006335",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002049",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001972",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002016",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001949",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001938",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006298",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006313",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006346",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001994",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003921",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006276",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003884",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005567",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003208",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003220",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003253",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001846",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004733",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004700",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003172",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003264",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001879",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003183",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004722",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003219",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001813",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004696",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001787",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004711",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003194",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001824",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003622",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001857",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004744",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003644",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003677",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001802",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003585",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001798",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003231",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003655",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001835",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003242",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006494",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001868",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003633",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004560",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006379",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003954",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004618",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006380",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005497",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006368",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004526",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004629",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004571",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004537",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004548",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003943",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003965",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004582",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003976",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004641",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004559",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004490",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004504",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003910",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004515",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004630",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010459",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010437",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009392",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010219",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007815",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009484",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009853",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010482",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010183",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009679",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010596",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010194",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009554",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006689",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007826",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009680",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004917",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007376",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007343",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004928",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008041",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004939",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007365",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009185",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004892",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004962",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010817",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007387",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004951",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004940",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010828",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004973",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004995",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007354",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007332",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009211",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004906",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010105",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009141",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008052",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010873",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005039",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008030",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009174",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001628",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005176",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006793",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005132",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005121",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006885",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005095",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005165",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005109",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005073",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006852",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006829",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005154",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006807",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005143",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006818",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003530",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001673",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006863",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005187",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006841",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006830",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003389",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006874",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005110",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005084",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001020",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003404",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001617",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003529",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010688",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010356",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001606",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011146",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010644",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010655",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001651",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009277",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001662",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009233",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011386",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010345",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007240",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010714",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011135",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010677",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010666",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010622",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010334",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010633",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003518",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007251",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005028",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010839",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007321",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006933",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009196",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004984",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008085",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008096",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005051",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010127",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009200",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009130",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008650",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010149",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009819",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005017",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008074",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007295",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009808",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007309",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008638",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008627",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008616",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007310",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008605",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008063",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009129",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008649",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009163",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005040",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008661",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007284",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010404",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003448",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007273",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007239",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008476",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010390",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007192",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003415",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008454",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008513",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003459",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010389",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008465",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009303",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011076",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009222",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010253",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008502",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009314",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009901",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009288",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008443",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007217",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007262",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003460",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008487",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007206",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009266",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002120",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002599",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002588",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002164",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002511",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002094",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002201",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002566",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002728",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002142",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002706",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002717",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002186",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002175",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002108",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002197",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002212",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002544",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002739",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002784",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002832",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002577",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002533",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002522",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002843",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002153",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002751",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002603",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002681",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002692",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002670",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002854",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002669",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002647",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002500",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002887",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002485",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002496",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002463",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002083",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002474",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002407",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002441",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002658",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002452",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002393",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002429",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002382",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003149",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002809",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002131",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003161",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003150",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008199",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010091",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006900",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008100",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008166",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006896",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008225",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008177",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006922",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008122",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008214",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008591",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008133",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008144",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005006",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009152",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008155",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008188",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008111",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008580",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008579",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008203",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003105",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002898",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003079",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002913",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002935",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002946",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002795",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002821",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003080",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003068",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003046",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003035",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003002",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003013",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002810",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002924",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003091",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003127",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003138",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003057",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009244",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002991",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002968",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002902",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002980",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002979",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002957",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003024",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003116",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001592",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001558",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001053",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001075",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001569",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003493",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001503",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001019",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003552",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001536",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001640",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001514",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003471",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001086",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001570",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001042",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001499",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001101",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001097",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003541",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003390",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003563",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001581",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001547",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003507",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001488",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003378",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001477",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001112",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003482",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601001639",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002267",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002614",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002865",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002348",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002371",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002304",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002418",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002636",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002223",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002876",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002360",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002278",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002245",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002289",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002256",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002359",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002762",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002773",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002625",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002290",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002740",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002430",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002315",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002234",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002326",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601002337",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011272",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011478",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005604",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008867",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601011489",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005637",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008823",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005615",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008317",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006623",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006575",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007527",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006999",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006988",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007697",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008340",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006601",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004803",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006117",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007088",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008306",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006092",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006977",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007022",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007136",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007620",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007033",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007608",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007011",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007561",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007594",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007572",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006058",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004858",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006597",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006047",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006036",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007631",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008328",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010286",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007664",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007675",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007055",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007125",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004814",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007686",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007653",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006612",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004881",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004825",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007642",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006656",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006025",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008281",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004870",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004869",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007114",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007619",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006081",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008797",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005914",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008786",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005648",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008672",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008845",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008878",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005888",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008856",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008719",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005659",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008708",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008834",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005925",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005660",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008926",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008801",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008694",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008683",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008812",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006151",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003725",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003736",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003747",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003770",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003769",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003828",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006128",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003688",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003714",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006140",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006173",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003699",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005383",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003781",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003703",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003758",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004238",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004261",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004191",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004124",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004250",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004135",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005936",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004249",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004113",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005866",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004098",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004180",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004168",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004146",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004157",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005855",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004216",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005844",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004087",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004227",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004065",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004076",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004272",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004179",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004205",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007538",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006069",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007516",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008270",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007169",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007583",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004799",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007549",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007147",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007103",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007701",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004836",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007550",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601007000",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601008269",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004847",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005224",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006232",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005316",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006209",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005280",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005327",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005350",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005246",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005268",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005372",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005257",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006243",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005279",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006254",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006265",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006195",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005291",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003806",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005235",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006210",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601006184",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005349",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005338",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601005305",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601009060",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004353",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003839",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010725",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004364",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004434",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601000285",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004283",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004401",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004319",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004375",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004445",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004308",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004397",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003851",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003873",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010736",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004320",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601010747",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003840",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004294",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004342",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601003862",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004456",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004412",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004331",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "APL1-1007601004423",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-GUSTAR-09",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ORG-GAGAUZ-HEDERLEZ-19",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ev_001",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ev_002",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ev_003",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ev_004",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    },
+    {
+      "id": "ev_005",
+      "match": true,
+      "notes": "Verified against source data: status is True."
+    }
+  ]
+}

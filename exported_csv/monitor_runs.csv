@@ -1,0 +1,17 @@
+id,trigger_type,sources_checked,sources_not_modified,items_seen_skipped,items_new_scanned,matches_queued,errors_json,ran_at
+1,local_crawl,28,0,5,522,8,[],2026-11-20 17:53:45
+2,local_crawl,0,0,0,0,0,[],2026-11-20 17:53:46
+3,local_crawl,5,0,136,7,0,[],2026-11-20 17:53:51
+4,local_crawl,0,0,0,0,0,[],2026-11-20 18:03:09
+5,local_crawl,87,0,8,1688,86,[],2026-11-20 18:37:23
+6,local_crawl,0,0,0,0,0,[],2026-11-20 18:37:32
+7,local_crawl,0,0,0,0,0,[],2026-11-20 18:40:14
+8,local_crawl,113,3,926,1315,40,[],2026-11-24 16:36:42
+9,continuous_harvester,15,0,40,260,26,[],2026-12-07 13:37:16
+10,continuous_harvester,25,0,191,359,60,"[{""source"": ""src-nokta"", ""error"": ""HTTP 403""}, {""source"": ""src-eventbrite-chisinau"", ""error"": ""HTTP 405""}, {""source"": ""src-fest-excursii"", ""error"": ""HTTPSConnectionPool(host='fest.md', port=443): Max retries exceeded with url: /ro/evenimente/excursii (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF oc""}]",2026-12-07 13:41:41
+11,continuous_harvester,25,0,32,236,15,"[{""source"": ""src-gnews-hramuri"", ""error"": ""HTTP 429""}, {""source"": ""src-gnews-gastronomie"", ""error"": ""HTTP 429""}, {""source"": ""src-gnews-venues"", ""error"": ""HTTP 429""}, {""source"": ""src-gnews-crame-top"", ""error"": ""HTTP 429""}, {""source"": ""src-gnews-ru-wine"", ""error"": ""HTTP 429""}]",2026-12-07 14:02:20
+12,continuous_harvester_parallel,48,1,148,654,19,"[{""source"": ""src-tribuna"", ""error"": ""HTTP 403""}, {""source"": ""src-bastv"", ""error"": ""HTTP 403""}, {""source"": ""src-etcetera-web"", ""error"": ""HTTP 403""}, {""source"": ""src-kp-ru"", ""error"": ""HTTPSConnectionPool(host='www.md.kp.media', port=443): Read timed out. (read timeout=15)""}]",2026-12-07 14:07:36
+13,continuous_harvester_parallel,0,0,0,0,0,[],2026-12-07 14:08:24
+14,continuous_harvester_parallel,0,0,0,0,0,[],2026-12-07 14:23:43
+15,continuous_harvester_parallel,48,0,0,1018,29,"[{""source"": ""src-livetickets"", ""error"": ""HTTP 403""}, {""source"": ""src-filarmonica"", ""error"": ""HTTPSConnectionPool(host='filarmonica.md', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate""}, {""source"": ""src-moldexpo-cal"", ""error"": ""HTTP 404""}, {""source"": ""src-familia-md"", ""error"": ""HTTP 404""}, {""source"": ""src-prim-balti"", ""error"": ""HTTP 403""}, {""source"": ""src-raion-telenesti"", ""error"": ""HTTP 403""}, {""source"": ""src-gnews-stem-muzee"", ""error"": ""HTTP 429""}]",2026-12-07 14:37:17
+16,continuous_harvester_parallel,57,0,16,796,18,"[{""source"": ""src-rss-prim-edinet"", ""error"": ""HTTP 403""}, {""source"": ""src-rss-soldanesti"", ""error"": ""HTTP 403""}, {""source"": ""src-html-turism-gov"", ""error"": ""HTTP 403""}]",2026-12-07 14:45:11

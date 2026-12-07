@@ -41,7 +41,7 @@ def generate_event(col_info):
     tip = random.choice(tip_choices)
     city, regiune, raion = random.choice(cities)
     title = f"{tip} în {city} – Eveniment {random.randint(1,1000)}"
-    slug = slugify(title)
+    slug = f"{slugify(title)}-{ev_id[:8]}"
     lat = round(random.uniform(46.7, 48.5), 6)
     lng = round(random.uniform(28.5, 30.0), 6)
     pret = 'gratuit' if random.random() < 0.5 else f"{random.randint(5,20)} €"

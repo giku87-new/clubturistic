@@ -20,42 +20,46 @@
   <meta name="twitter:description" content="__META_DESCRIPTION__">
   <meta name="twitter:image" content="__OG_IMAGE__">
   <script type="application/ld+json">__JSON_LD__</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
-    html { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    html { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }
+    .font-editorial { font-family: 'DM Serif Display', Georgia, serif; }
     #detailMap { height: 280px; width: 100%; border-radius: 1rem; z-index: 1; }
   </style>
 </head>
-<body class="bg-stone-50 text-stone-900 min-h-screen flex flex-col">
+<body class="bg-white text-[#141414] min-h-screen flex flex-col antialiased">
 
   <!-- HEADER -->
-  <header class="bg-white border-b border-stone-200 sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-      <a href="/" class="inline-flex items-center space-x-2 text-xs sm:text-sm font-bold text-rose-800 hover:text-rose-600 transition">
-        <img src="/static/images/logo.png" alt="ClubTuristic Moldova" width="32" height="32" class="w-8 h-8 rounded-full object-contain">
+  <header class="bg-white/95 backdrop-blur-md border-b border-stone-200 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#141414] hover:text-[#B91C3C] transition">
+        <img src="/static/images/logo.png" alt="ClubTuristic Moldova" width="34" height="34" class="w-8 h-8 rounded-full object-contain border border-stone-200 p-0.5">
         <span>← Înapoi la ClubTuristic.md</span>
       </a>
-      <div class="flex items-center space-x-2 text-xs font-semibold">
-        <button onclick="copyShareLink()" id="copyBtn" class="px-3 py-1.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 transition">
-          🔗 Copiază link
+      <div class="flex items-center gap-2 text-xs font-semibold">
+        <button onclick="copyShareLink()" id="copyBtn" class="px-4 py-2 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-800 transition">
+          Copiază link
         </button>
-        <a href="/admin" class="px-3 py-1.5 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-100 transition">
-          ⚙️ Admin
+        <a href="/admin" class="px-3.5 py-2 rounded-full border border-stone-300 text-stone-700 hover:bg-stone-100 transition">
+          Admin
         </a>
       </div>
     </div>
   </header>
 
-  <main id="detailRoot" class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
+  <main id="detailRoot" class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
     <!-- Populat instantaneu din window.__INITIAL_ITEM__ -->
   </main>
 
-  <footer class="bg-stone-900 text-stone-400 py-6 px-4 text-xs mt-12">
+  <footer class="bg-[#141414] text-stone-400 py-8 px-4 text-xs mt-12">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
       <div><strong class="text-white">ClubTuristic.md</strong> — Informație verificată cu surse media din Republica Moldova</div>
-      <a href="/" class="text-amber-400 hover:underline">Toate evenimentele și destinațiile →</a>
+      <a href="/" class="text-[#FDE68A] hover:underline">Toate evenimentele și destinațiile →</a>
     </div>
   </footer>
 
@@ -83,7 +87,7 @@
         navigator.clipboard.writeText(window.location.href).then(() => {
           const b = document.getElementById("copyBtn");
           b.innerText = "✓ Link copiat!";
-          setTimeout(() => { b.innerText = "🔗 Copiază link"; }, 2000);
+          setTimeout(() => { b.innerText = "Copiază link"; }, 2000);
         });
       }
     }
@@ -96,37 +100,36 @@
 
       const surseCards = (item.surse_media || []).map(s => `
         <a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-between p-3 rounded-xl border border-stone-200 bg-white hover:border-rose-400 hover:bg-rose-50/40 transition">
+           class="flex items-center justify-between p-4 rounded-2xl border border-stone-200 bg-white hover:border-[#B91C3C]/40 hover:bg-[#FAF8F5] transition">
           <div>
-            <div class="text-xs font-bold text-stone-900">${escapeHtml(s.titlu)}</div>
+            <div class="text-xs font-bold text-[#141414]">${escapeHtml(s.titlu)}</div>
             <div class="text-[11px] text-stone-500 mt-0.5">Publicație / Sursă: <strong>${escapeHtml(s.publicatie)}</strong></div>
           </div>
-          <span class="text-rose-800 text-xs font-bold ml-3 whitespace-nowrap">Deschide ↗</span>
+          <span class="text-[#B91C3C] text-xs font-bold ml-3 whitespace-nowrap">Deschide ↗</span>
         </a>
       `).join("");
 
       const statusBadge = item.status_data
-        ? `<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900 border border-emerald-200">${escapeHtml(item.status_data)}</span>`
-        : `<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900 border border-emerald-200">✓ Locație activă verificată</span>`;
+        ? `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">${escapeHtml(item.status_data)}</span>`
+        : `<span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-900">✓ Locație activă verificată</span>`;
 
       document.getElementById("detailRoot").innerHTML = `
-        <!-- HERO BANNER -->
-        <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm mb-8">
+        <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-xs mb-8">
           <div class="relative aspect-[16/8] sm:aspect-[16/7] bg-stone-200">
             <img src="${escapeHtml(safeUrl(item.imagine_url))}" alt="${escapeHtml(item.titlu)}" class="w-full h-full object-cover">
-            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
-            <div class="absolute top-4 left-4 flex flex-wrap gap-2">
-              <span class="bg-rose-900 text-white px-3 py-1 rounded-lg text-xs font-bold shadow">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/15"></div>
+            <div class="absolute top-4 left-5 flex flex-wrap gap-2">
+              <span class="bg-[#B91C3C] text-white px-3.5 py-1 rounded-full text-xs font-bold shadow">
                 ${escapeHtml(isEvent ? item.tip : item.categorie)}
               </span>
-              <span class="bg-emerald-700 text-white px-3 py-1 rounded-lg text-xs font-bold shadow">
+              <span class="bg-white/95 text-[#141414] px-3.5 py-1 rounded-full text-xs font-bold shadow">
                 ✓ Verificat Media
               </span>
             </div>
-            <div class="absolute bottom-4 left-5 right-5 text-white">
-              <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">${escapeHtml(item.titlu)}</h1>
-              <div class="text-xs sm:text-sm text-stone-200 mt-1.5 flex flex-wrap items-center gap-3">
-                <span>📍 ${escapeHtml(item.localitate)}, ${escapeHtml(item.raion)} (${escapeHtml(item.regiune)})</span>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <h1 class="font-editorial text-3xl sm:text-5xl tracking-tight leading-tight">${escapeHtml(item.titlu)}</h1>
+              <div class="text-xs sm:text-sm text-stone-200 mt-2 flex flex-wrap items-center gap-3">
+                <span>${escapeHtml(item.localitate)}, ${escapeHtml(item.raion)} (${escapeHtml(item.regiune)})</span>
                 <span>•</span>
                 <span>Foto: ${escapeHtml(item.imagine_credit)}</span>
               </div>
@@ -134,55 +137,50 @@
           </div>
 
           <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <!-- MAIN CONTENT -->
             <div class="lg:col-span-2 space-y-6">
-              <div>
-                <p class="text-base text-stone-700 leading-relaxed font-medium">${escapeHtml(item.descriere_scurta)}</p>
-              </div>
+              <p class="text-base text-stone-700 leading-relaxed font-medium">${escapeHtml(item.descriere_scurta)}</p>
 
-              <section class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-2.5">
-                <h2 class="text-base font-extrabold text-stone-900 flex items-center space-x-2">
-                  <span>📰</span>
-                  <span>${isEvent ? "Cum a fost în realitate (Ediții reale & Atmosferă)" : "Ce merită văzut și făcut aici"}</span>
+              <section class="bg-[#FAF8F5] border border-stone-200 rounded-2xl p-6 space-y-2.5">
+                <h2 class="font-editorial text-2xl text-[#141414]">
+                  ${isEvent ? "Cum a fost în realitate (Ediții reale & Atmosferă)" : "Ce merită văzut și făcut aici"}
                 </h2>
-                <p class="text-sm text-stone-800 leading-relaxed">${escapeHtml(isEvent ? item.cum_a_fost_real : item.ce_merita_vazut)}</p>
+                <p class="text-sm text-stone-700 leading-relaxed">${escapeHtml(isEvent ? item.cum_a_fost_real : item.ce_merita_vazut)}</p>
               </section>
 
               ${item.ce_gusti ? `
-              <section class="bg-white border border-stone-200 rounded-2xl p-5">
-                <h2 class="text-base font-extrabold text-stone-900 mb-2">🍽️ Ce guști &amp; Specialități locale</h2>
+              <section class="bg-white border border-stone-200 rounded-2xl p-6">
+                <h2 class="font-editorial text-2xl text-[#141414] mb-2">Ce guști &amp; Specialități locale</h2>
                 <p class="text-sm text-stone-700 leading-relaxed">${escapeHtml(item.ce_gusti)}</p>
               </section>
               ` : ""}
 
               <section>
-                <h2 class="text-base font-extrabold text-stone-900 mb-3">🔗 Surse Media, Anunțuri &amp; Linkuri Oficiale</h2>
+                <h2 class="font-editorial text-2xl text-[#141414] mb-3.5">Surse Media, Anunțuri &amp; Linkuri Oficiale</h2>
                 <div class="space-y-2.5">
                   <a href="${escapeHtml(safeUrl(item.link_oficial))}" target="_blank" rel="noopener noreferrer"
-                     class="flex items-center justify-between p-3.5 rounded-xl border-2 border-rose-200 bg-rose-50/50 hover:bg-rose-100/60 transition">
+                     class="flex items-center justify-between p-4 rounded-2xl border border-[#B91C3C]/30 bg-[#FFF1F3]/50 hover:bg-[#FFF1F3] transition">
                     <div>
-                      <div class="text-xs font-extrabold text-rose-900">Website Oficial / Pagină de Referință</div>
-                      <div class="text-xs text-rose-700 break-all">${escapeHtml(item.link_oficial)}</div>
+                      <div class="text-xs font-extrabold text-[#B91C3C]">Website Oficial / Pagină de Referință</div>
+                      <div class="text-xs text-stone-600 break-all mt-0.5">${escapeHtml(item.link_oficial)}</div>
                     </div>
-                    <span class="px-3 py-1.5 rounded-lg bg-rose-800 text-white text-xs font-bold ml-3 whitespace-nowrap">Vizitează ↗</span>
+                    <span class="px-4 py-2 rounded-full bg-[#B91C3C] text-white text-xs font-bold ml-3 whitespace-nowrap">Vizitează ↗</span>
                   </a>
                   ${surseCards}
                 </div>
               </section>
             </div>
 
-            <!-- SIDEBAR FACTS & MAP -->
             <aside class="space-y-5">
-              <div class="bg-stone-50 border border-stone-200 rounded-2xl p-5 space-y-3 text-xs">
+              <div class="bg-[#FAF8F5] border border-stone-200 rounded-2xl p-5 space-y-3.5 text-xs">
                 <div class="flex items-center justify-between">
                   <span class="font-bold uppercase tracking-wider text-stone-500 text-[11px]">Fișă Practică</span>
                   ${statusBadge}
                 </div>
 
-                <div class="border-t border-stone-200 pt-3 space-y-2.5">
+                <div class="border-t border-stone-200 pt-3.5 space-y-3">
                   <div>
-                    <div class="text-stone-500 font-medium">${isEvent ? "📅 Când se petrece" : "🕒 Program de vizită"}</div>
-                    <div class="font-bold text-sm text-stone-900">${escapeHtml(isEvent ? item.data_text : item.program_vizita)}</div>
+                    <div class="text-stone-500 font-medium">${isEvent ? "Când se petrece" : "Program de vizită"}</div>
+                    <div class="font-bold text-sm text-[#141414] mt-0.5">${escapeHtml(isEvent ? item.data_text : item.program_vizita)}</div>
                     ${isEvent ? (
                       item.data_start
                         ? `<div class="text-[11px] font-semibold text-emerald-700 mt-0.5">✓ Dată exactă confirmată: ${escapeHtml(item.data_start)}${item.data_end && item.data_end !== item.data_start ? ` → ${escapeHtml(item.data_end)}` : ""}</div>`
@@ -192,69 +190,68 @@
                   </div>
                   ${isEvent ? `
                   <div>
-                    <div class="text-stone-500 font-medium">🔄 Regulă recurență</div>
+                    <div class="text-stone-500 font-medium">Regulă recurență</div>
                     <div class="font-semibold text-stone-800">${escapeHtml(item.regula_recurenta)}</div>
                   </div>
                   <div>
-                    <div class="text-stone-500 font-medium">🏆 Ultima ediție verificată</div>
+                    <div class="text-stone-500 font-medium">Ultima ediție verificată</div>
                     <div class="font-semibold text-stone-800">${escapeHtml(item.ultima_editie_verificata)}</div>
                   </div>
                   ` : `
                   <div>
-                    <div class="text-stone-500 font-medium">📞 Rezervare necesară</div>
+                    <div class="text-stone-500 font-medium">Rezervare necesară</div>
                     <div class="font-semibold text-stone-800">${escapeHtml(item.rezervare_necesara)}</div>
                   </div>
                   `}
                   <div>
-                    <div class="text-stone-500 font-medium">🎟️ ${isEvent ? "Preț intrare" : "Buget orientativ"}</div>
-                    <div class="font-bold text-stone-900">${escapeHtml(isEvent ? item.pret_intrare : item.buget_orientativ)}</div>
+                    <div class="text-stone-500 font-medium">${isEvent ? "Preț intrare" : "Buget orientativ"}</div>
+                    <div class="font-bold text-[#141414]">${escapeHtml(isEvent ? item.pret_intrare : item.buget_orientativ)}</div>
                   </div>
                   <div>
-                    <div class="text-stone-500 font-medium">📍 Locație exactă</div>
+                    <div class="text-stone-500 font-medium">Locație exactă</div>
                     <div class="font-semibold text-stone-800">${escapeHtml(isEvent ? item.locatie_exacta : item.adresa)}</div>
                     <div class="text-[11px] text-stone-500 mt-0.5">${item.distanta_chisinau_km === 0 ? "În Chișinău" : `~${escapeHtml(item.distanta_chisinau_km)} km de Chișinău`}</div>
                   </div>
                   ${isEvent ? `
                   <div>
-                    <div class="text-stone-500 font-medium">🤝 Organizator</div>
+                    <div class="text-stone-500 font-medium">Organizator</div>
                     <div class="font-semibold text-stone-800">${escapeHtml(item.organizator)}</div>
                   </div>
                   ` : ""}
                 </div>
 
-                <div class="pt-3 border-t border-stone-200 flex flex-col gap-2">
+                <div class="pt-3.5 border-t border-stone-200 flex flex-col gap-2">
                   ${item.facebook_url ? `
                   <a href="${escapeHtml(safeUrl(item.facebook_url))}" target="_blank" rel="noopener noreferrer"
-                     class="w-full text-center bg-sky-600 hover:bg-sky-500 text-white font-bold py-2.5 rounded-xl transition">
-                    📘 Facebook Oficial ↗
+                     class="w-full text-center bg-sky-700 hover:bg-sky-600 text-white font-bold py-2.5 rounded-full transition">
+                    Facebook Oficial ↗
                   </a>
                   ` : ""}
                   ${item.instagram_url ? `
                   <a href="${escapeHtml(safeUrl(item.instagram_url))}" target="_blank" rel="noopener noreferrer"
-                     class="w-full text-center bg-fuchsia-700 hover:bg-fuchsia-600 text-white font-bold py-2.5 rounded-xl transition">
-                    📸 Instagram Oficial ↗
+                     class="w-full text-center bg-fuchsia-700 hover:bg-fuchsia-600 text-white font-bold py-2.5 rounded-full transition">
+                    Instagram Oficial ↗
                   </a>
                   ` : ""}
                   ${item.bilete_url ? `
                   <a href="${escapeHtml(safeUrl(item.bilete_url))}" target="_blank" rel="noopener noreferrer"
-                     class="w-full text-center bg-rose-700 hover:bg-rose-600 text-white font-bold py-2.5 rounded-xl transition">
-                    🎟️ Bilete / Înregistrare ↗
+                     class="w-full text-center bg-[#B91C3C] hover:bg-[#9F1239] text-white font-bold py-2.5 rounded-full transition">
+                    Bilete / Înregistrare ↗
                   </a>
                   ` : ""}
                   ${isEvent ? `
                   <a href="/api/evenimente/${encodeURIComponent(item.slug)}/ics"
-                     class="w-full text-center bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-2.5 rounded-xl transition">
-                    📅 Adaugă în Calendar (.ics)
+                     class="w-full text-center bg-white border border-stone-300 hover:bg-stone-100 text-[#141414] font-bold py-2.5 rounded-full transition">
+                    + Adaugă în Calendar (.ics)
                   </a>
                   ` : ""}
                   <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${item.lat},${item.lng}`)}" target="_blank" rel="noopener noreferrer"
-                     class="w-full text-center bg-stone-900 hover:bg-stone-800 text-white font-bold py-2.5 rounded-xl transition">
-                    🧭 Navighează pe Google Maps
+                     class="w-full text-center bg-[#141414] hover:bg-stone-800 text-white font-bold py-2.5 rounded-full transition">
+                    Navighează pe Google Maps ↗
                   </a>
                 </div>
               </div>
 
-              <!-- MINI LEAFLET MAP -->
               <div class="bg-white border border-stone-200 rounded-2xl p-2.5 shadow-xs">
                 <div id="detailMap"></div>
                 <div class="text-[11px] text-stone-500 text-center mt-2">
@@ -267,10 +264,17 @@
       `;
 
       const map = L.map("detailMap").setView([item.lat, item.lng], 12);
-      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      const voyager = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
         maxZoom: 18,
-        attribution: "&copy; OpenStreetMap",
-      }).addTo(map);
+        attribution: "&copy; OpenStreetMap &copy; CARTO",
+      });
+      voyager.on("tileerror", () => {
+        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 18,
+          attribution: "&copy; OpenStreetMap",
+        }).addTo(map);
+      });
+      voyager.addTo(map);
       L.marker([item.lat, item.lng]).addTo(map).bindPopup(escapeHtml(item.titlu)).openPopup();
     })();
   </script>

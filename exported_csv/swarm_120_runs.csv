@@ -1,0 +1,28 @@
+agent_id,team_id,role,model_used,status,items_out,tokens,ran_at
+T01-S1A,T01,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,1,5658,2026-11-24 17:02:44
+T01-S1B,T01,Searcher B,baidu/ernie-5.5-flash-preview:free,OK,3,9363,2026-11-24 17:03:09
+T01-S2A,T01,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,2,7152,2026-11-24 17:03:27
+T01-S2B,T01,Searcher B,baidu/ernie-5.5-flash-preview:free,OK,3,8004,2026-11-24 17:03:47
+T01-S3A,T01,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,3,9449,2026-11-24 17:04:16
+T01-S3B,T01,Searcher B,baidu/ernie-5.5-flash-preview:free,OK,5,10996,2026-11-24 17:05:43
+T01-S4A,T01,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,0,6154,2026-11-24 17:05:58
+T01-S4B,T01,Searcher B,baidu/ernie-5.5-flash-preview:free,OK,2,10796,2026-11-24 17:06:41
+T01-R1,T01,Reviewer,,"openrouter/free: Expecting ',' delimiter: line 70 column 6 (char 3058)",0,0,2026-11-24 17:09:02
+T10-S2A,T10,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,0,3279,2026-11-24 17:13:16
+T10-S1A,T10,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,1,4009,2026-11-24 17:13:17
+T10-S3A,T10,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,0,3096,2026-11-24 17:13:19
+T10-S4A,T10,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,0,3190,2026-11-24 17:13:22
+T03-S2A,T03,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,2,3533,2026-11-24 17:13:33
+T03-S1A,T03,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,2,4674,2026-11-24 17:13:35
+T03-S3A,T03,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,1,3336,2026-11-24 17:13:37
+T03-S4A,T03,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,1,3021,2026-11-24 17:13:39
+T04-S3A,T04,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,3,4353,2026-11-24 17:13:49
+T04-S3B,T04,Searcher B,,DAILY_QUOTA_EXHAUSTED,3,0,2026-11-24 17:13:49
+T04-S2A,T04,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,3,5196,2026-11-24 17:13:50
+T04-S2B,T04,Searcher B,,DAILY_QUOTA_EXHAUSTED,3,0,2026-11-24 17:13:50
+T04-S1A,T04,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,4,6028,2026-11-24 17:13:51
+T04-S1B,T04,Searcher B,,DAILY_QUOTA_EXHAUSTED,4,0,2026-11-24 17:13:51
+T04-S4A,T04,Searcher A,baidu/ernie-5.5-flash-preview:free,OK,3,7246,2026-11-24 17:14:07
+T04-S4B,T04,Searcher B,,DAILY_QUOTA_EXHAUSTED,3,0,2026-11-24 17:14:07
+T04-R1,T04,Reviewer,,DAILY_QUOTA_EXHAUSTED,0,0,2026-11-24 17:14:07
+T04-R2,T04,Reviewer,,DAILY_QUOTA_EXHAUSTED,0,0,2026-11-24 17:14:07

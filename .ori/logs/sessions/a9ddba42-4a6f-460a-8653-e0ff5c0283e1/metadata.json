@@ -1,0 +1,17 @@
+{
+  "completedTurns": 0,
+  "endedAt": "2026-11-20T20:11:41.128Z",
+  "failedTurns": 0,
+  "harness": "ori",
+  "lastEventType": "reasoning.delta",
+  "runIds": [
+    {
+      "cwd": "C:\\Users\\geo\\OneDrive\\Documents\\clubturistic.md",
+      "model": "openrouter/free",
+      "prompt": "What is the capital of France?",
+      "runId": "ea19cccb-af65-4a8f-8384-7a5cba47c61d"
+    }
+  ],
+  "sessionId": "a9ddba42-4a6f-460a-8653-e0ff5c0283e1",
+  "startedAt": "2026-11-20T20:11:37.242Z"
+}

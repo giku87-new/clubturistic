@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Festivalul Familiei",
+    "description": "Ediția dedicată familiei la Grădina Botanică din Chișinău cu ateliere creative, zone educative, momente muzicale și activități de conectare intergenerațională.",
+    "city": "Chișinău",
+    "date_range": "16 mai 2026",
+    "source_url": "https://social.gov.md"
+  },
+  {
+    "title": "Festivalul Surprizelor",
+    "description": "Eveniment dedicat copiilor și familiilor în Parcul „Alunelul”, incluzând spectacole, emisiuni interactive, ateliere și zone gastronomice.",
+    "city": "Chișinău",
+    "date_range": "10–11 octombrie 2026",
+    "source_url": "https://fest.md"
+  },
+  {
+    "title": "Spectacol interactiv „Povestea lui Moș Crăciun”",
+    "description": "Spectacol festiv de iarnă pentru copii organizat de Teatrul Independent „Planeta Clounella”, aducând magia sărbătorilor.",
+    "city": "Chișinău",
+    "date_range": "28 noiembrie – 5 decembrie 2026",
+    "source_url": "https://iticket.md"
+  },
+  {
+    "title": "O Iarnă de Povești la Castel Mimi",
+    "description": "Aventură interactivă de Familie de Sfântul Nicolae cu Moș Crăciun, spiriduși detectivi, ateliere de ciocolată, colinde și ansambluri folclorice.",
+    "city": "Bulboaca (Anenii Noi)",
+    "date_range": "19 decembrie 2026",
+    "source_url": "https://fest.md"
+  },
+  {
+    "title": "Repertoriul de Povești la Teatrul Republican de Păpuși „Licurici”",
+    "description": "Spectacole clasice și adaptări pentru copii, incluzând piese precum „Făt-Frumos din Lacrimă” și spectacole de păpuși interactive.",
+    "city": "Chișinău",
+    "date_range": "Noiembrie – Decembrie 2026",
+    "source_url": "https://licurici.md"
+  }
+]

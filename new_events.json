@@ -1,0 +1,42 @@
+[
+    {
+        "id": "ev_001",
+        "name": "Festivalul Familiei",
+        "location": "Gradina Botanica, Chisinau",
+        "date": "2026-05-16",
+        "description": "Eveniment dedicat familiei cu intrare libera, ateliere creative, zone educative, dialog intergenerational si activitati pentru copii organizat de Ministerul Muncii si Protectiei Sociale.",
+        "source": "https://social.gov.md"
+    },
+    {
+        "id": "ev_002",
+        "name": "Summer Fest",
+        "location": "Gradina Botanica, Chisinau",
+        "date": "2026-08-22 - 2026-08-23",
+        "description": "Festival de vara extrem de popular pentru familii si tineri, combinand muzica live, zone de agrement in aer liber si distractie pentru toate varstele.",
+        "source": "https://yayando.com"
+    },
+    {
+        "id": "ev_003",
+        "name": "Festivalul Lupilor",
+        "location": "Orheiul Vechi, satul Trebujeni",
+        "date": "2026-08-07 - 2026-08-09",
+        "description": "Festival care imbina etno-rockul, muzica moderna si traditiile; ziua dedicata familiilor ofera parintilor si copiilor ocazia de a se bucura de natura si ateliere culturale.",
+        "source": "https://livetickets.md"
+    },
+    {
+        "id": "ev_004",
+        "name": "Festivalul DescOpera",
+        "location": "Amfiteatrul natural Butuceni, Orheiul Vechi",
+        "date": "2026-06-01 - 2026-06-30",
+        "description": "Festival de muzica clasica si opera in aer liber pe malul Rautului, experienta culturala unica pentru intreaga familie.",
+        "source": "https://moldovaguides.com"
+    },
+    {
+        "id": "ev_005",
+        "name": "Ziua Nationala a Vinului",
+        "location": "Piata Marii Adunari Nationale, Chisinau",
+        "date": "2026-10-03 - 2026-10-04",
+        "description": "Cel mai mare eveniment turistic si cultural al tarii, cu targuri de artizanat, bucate traditionale, program artistic si atmosfera festiva pentru toate varstele.",
+        "source": "https://mfa.gov.md"
+    }
+]

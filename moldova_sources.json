@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hramul_satului",
+    "name": "Hramul Satului",
+    "type": "event_category",
+    "format": "JSON",
+    "priority": "low",
+    "description": "Patron saint day events for villages, generally low priority for tourism searches."
+  },
+  {
+    "id": "src010",
+    "name": "Visit Chișinău",
+    "type": "website",
+    "format": "HTML",
+    "priority": "high",
+    "description": "Official city portal covering attractions, parks, cultural events, and family‑friendly itineraries in the capital."
+  },
+  {
+    "id": "src011",
+    "name": "Moldova.travel (official tourism portal)",
+    "type": "website",
+    "format": "HTML",
+    "priority": "high",
+    "description": "National tourism site offering region‑wide guides, wine tours, itineraries, and practical travel information."
+  },
+  {
+    "id": "src012",
+    "name": "Turism.gov.md (National Tourism Office)",
+    "type": "website",
+    "format": "HTML",
+    "priority": "high",
+    "description": "Government portal with official events calendar, tourist routes, and strategic tourism resources."
+  },
+  {
+    "id": "src013",
+    "name": "#Călătorii on diez.md",
+    "type": "website",
+    "format": "HTML",
+    "priority": "high",
+    "description": "Youth‑oriented news portal’s travel section featuring road‑trip itineraries, hidden‑gem village guides, and family‑friendly activity lists."
+  },
+  {
+    "id": "src014",
+    "name": "Moldova Travel Blog (local community)",
+    "type": "website",
+    "format": "HTML",
+    "priority": "low",
+    "description": "A community‑run blog that publishes personal travel stories, niche off‑the‑beaten‑path spots, and user‑submitted recommendations."
+  }
+]

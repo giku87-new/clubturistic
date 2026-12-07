@@ -1,0 +1,6049 @@
+{
+  "verifier_id": "verifier_50",
+  "total_checked": 1007,
+  "matches": 1007,
+  "results": [
+    {
+      "id": "ORG-ANTRIM-01",
+      "denumire": "Asociația Națională pentru Turism Receptor și Intern din Moldova (ANTRIM)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-ONT-02",
+      "denumire": "Oficiul Național al Turismului (ONT)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-ONVV-03",
+      "denumire": "Oficiul Național al Viei și Vinului (ONVV) - Wine of Moldova",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-MAR-04",
+      "denumire": "Asociația Națională a Restaurantelor și Localurilor de Agrement din RM (MĂR)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-CCI-05",
+      "denumire": "Camera de Comerț și Industrie a Republicii Moldova (CCI RM)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-KLUMEA-06",
+      "denumire": "Asociația Obștească KLumea (Nata Albot)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-BOSTANIADA-07",
+      "denumire": "AO Festivalul Etno-Gastronomic Bostaniada",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-DUBASARI-PESTE-36",
+      "denumire": "Primăria Satului Dubăsarii Vechi - Festivalul Peștelui și al Zemei Pescărești",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-SADOVA-CAPSUNI-14",
+      "denumire": "Primăria Satului Sadova - Festivalul Căpșunilor și Mierii",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-SIPOTENI-ZEAMA-34",
+      "denumire": "Primăria Comunei Sipoteni & AO Băștinașii din Sipoteni - Festivalul Național al Zemii",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-NISPORENI-PRUNE-12",
+      "denumire": "Consiliul Raional și Primăria Nisporeni - Festivalul Național al Prunei",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-VORNICENI-SARMA-31",
+      "denumire": "Primăria Comunei Vorniceni - Festivalul Sarmalei și al Pitei de Casă",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-CORJEUTI-CARTOFI-32",
+      "denumire": "Primăria Satului Corjeuți - Festivalul Cartofului",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-SOROCA-MERE-13",
+      "denumire": "Consiliul Raional și Primăria Soroca - Festivalul Național al Mărului",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-MAMALIGA-08",
+      "denumire": "AO Băștinașii din Selemet - Festivalul Național al Mămăligii",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-TUDORA-PIERSICI-15",
+      "denumire": "AO Nistrul de Jos & Primăria Tudora - Festivalul Piersicului",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-DESCOPERA-10",
+      "denumire": "Festivalul de Muzică Clasică în aer liber DescOperă",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-VATRA-11",
+      "denumire": "Complexul Etno-Cultural VATRA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-CASTEL-MIMI-20",
+      "denumire": "Castel Mimi Wine Resort",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-CRICOVA-21",
+      "denumire": "Combinatul de Vinuri Cricova S.A.",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-MILESTII-MICI-22",
+      "denumire": "Întreprinderea de Stat Mileștii Mici",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-CHATEAU-VARTELY-23",
+      "denumire": "Château Vartely Winery & Resort",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-PURCARI-24",
+      "denumire": "Vinăria Purcari (Purcari Wineries Group)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-ASCONI-25",
+      "denumire": "Vinăria Asconi",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-ETCETERA-26",
+      "denumire": "Et Cetera Winery & Agrotourism Resort",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-POIANA-27",
+      "denumire": "Vinăria Poiana (Poiana Winery)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "WIN-KARA-GANI-28",
+      "denumire": "Vinăria Kara Gani (KaraGani Family Winery)",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "RESORT-BUTUCENI-29",
+      "denumire": "Eco Resort Butuceni",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "AGRO-HANUL-VASILE-35",
+      "denumire": "Complexul Tradițional Hanul lui Vasile",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-VALENI-COZONACI-16",
+      "denumire": "Lunca Prutului de Jos - AO Dor de Lunca & Pensiunea La Gura Cuptorului",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-CLISOVA-COVOR-17",
+      "denumire": "Centrul de Meșteșuguri Tradiționale Arta Rustică",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-HOGINESTI-OLARIT-18",
+      "denumire": "Casa Olarului Vasilii Gonciari",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "PENS-CASA-PARINTEASCA-30",
+      "denumire": "Muzeul Meșteșugurilor Casa Părintească",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601006966",
+      "denumire": "CONSILIUL RAIONAL ANENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601008557",
+      "denumire": "CONSILIUL RAIONAL CRIULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009886",
+      "denumire": "CONSILIUL RAIONAL CĂLĂRAŞI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010507",
+      "denumire": "CONSILIUL RAIONAL DUBĂSARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1012601000155",
+      "denumire": "APARATUL PREŞEDINTELUI RAIONULUI HÎNCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1010601000070",
+      "denumire": "CONSILIUL RAIONAL HÎNCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1013601000624",
+      "denumire": "CONSILIUL RAIONAL IALOVENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601004788",
+      "denumire": "CONSILIUL RAIONAL NISPORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601005523",
+      "denumire": "CONSILIUL RAIONAL ORHEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601011412",
+      "denumire": "CONSILIUL RAIONAL REZINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1017601000161",
+      "denumire": "APARATUL PREŞEDINTELUI RAIONULUI STRĂŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601005556",
+      "denumire": "CONSILIUL RAIONAL TELENEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601003666",
+      "denumire": "CONSILIUL RAIONAL UNGHENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601006405",
+      "denumire": "CONSILIUL RAIONAL ŞOLDĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1008601000938",
+      "denumire": "APARATUL PREŞEDINTELUI CONSILIULUI MUNICIPAL CHIŞINĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010840",
+      "denumire": "CONSILIUL RAIONAL BRICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010138",
+      "denumire": "CONSILIUL RAIONAL DONDUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601011445",
+      "denumire": "CONSILIUL RAIONAL DROCHIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009794",
+      "denumire": "CONSILIUL RAIONAL EDINEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010426",
+      "denumire": "CONSILIUL RAIONAL FLOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009347",
+      "denumire": "CONSILIUL RAIONAL FĂLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009358",
+      "denumire": "CONSILIUL RAIONAL GLODENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009738",
+      "denumire": "CONSILIUL RAIONAL OCNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009336",
+      "denumire": "PREŞEDINTELE RAIONULUI RÎŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010699",
+      "denumire": "CONSILIUL RAIONAL SOROCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601009369",
+      "denumire": "CONSILIUL RAIONULUI SÎNGEREI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601005626",
+      "denumire": "CONSILIUL RAIONAL BASARABEASCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010297",
+      "denumire": "CONSILIUL RAIONAL CAHUL",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010275",
+      "denumire": "CONSILIUL RAIONAL CANTEMIR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601008915",
+      "denumire": "CONSILIUL RAIONAL CIMIŞLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010921",
+      "denumire": "CONSILIUL RAIONAL CĂUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601004102",
+      "denumire": "CONSILIUL RAIONAL LEOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010312",
+      "denumire": "CONSILIUL RAIONAL TARACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL2-1007601010932",
+      "denumire": "CONSILIUL RAIONAL ŞTEFAN VODĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000271",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL CRIULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1017601000116",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601008937",
+      "denumire": "DIRECŢIA AGRICULTURĂ ŞI ALIMENTAŢIE A CONSILIULUI RAIONAL HÎNCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1012601000052",
+      "denumire": "DIRECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL HÎNCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1020601000037",
+      "denumire": "SECŢIA CULTURĂ IALOVENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1024601000219",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1015601000248",
+      "denumire": "SECŢIA CULTURĂ ORHEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601000746",
+      "denumire": "INSTITUŢIA PUBLICĂ REZERVAŢIA CULTURAL-NATURALĂ \"ORHEIUL VECHI\"",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1010601000047",
+      "denumire": "SECŢIA CULTURĂ A CONSILIULUI RAIONAL REZINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1024601000194",
+      "denumire": "SECŢIA DE CULTURĂ ŞI TURISM UNGHENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1006601004046",
+      "denumire": "CENTRUL NAŢIONAL DE CULTURĂ TRADIŢIONALĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601010585",
+      "denumire": "DIRECŢIA GENERALĂ CULTURĂ ŞI PATRIMONIU CULTURAL A CONSILIULUI MUNICIPAL CHIŞINĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1020601000059",
+      "denumire": "DIRECŢIA GENERALĂ ECONOMIE, COMERŢ ŞI TURISM A CONSILIULUI MUNICIPAL CHIŞINĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1009601000337",
+      "denumire": "INSTITUŢIA PUBLICĂ \"AGENŢIA PENTRU DEZVOLTAREA ŞI MODERNIZAREA AGRICULTURII\"",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1023600050472",
+      "denumire": "INSTITUŢIA PUBLICĂ \"OFICIUL NAŢIONAL AL TURISMULUI\"",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1013601000071",
+      "denumire": "INSTITUŢIA PUBLICĂ OFICIUL NAŢIONAL DE DEZVOLTARE A CULTURII",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000514",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL BRICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000961",
+      "denumire": "DIRECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL DROCHIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601009820",
+      "denumire": "DIRECŢIA AGRICULTURĂ A CONSILIULUI RAIONAL EDINEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1009601000094",
+      "denumire": "DIRECŢIA GENERALĂ EDUCAŢIE, CULTURĂ, TINERET ŞI SPORT A CONSILIULUI RAIONAL FLOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1024601000172",
+      "denumire": "DIRECŢIA CULTURĂ, TURISM, TINERET ŞI SPORT FĂLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1013601000451",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM GLODENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1009601000061",
+      "denumire": "DIRECŢIA CULTURĂ A PRIMĂRIEI MUN. BĂLŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601009772",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL OCNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601011009",
+      "denumire": "SECŢIA CULTURA A CONSILIULUI RAIONAL RÎŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1009601000278",
+      "denumire": "DIRECŢIA AGRICULTURĂ ŞI ALIMENTAŢIE A CONSILIULUI RAIONAL SOROCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000086",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601011087",
+      "denumire": "SECŢIA CULTURA A CONSILIULUI RAIONAL SÎNGEREI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000879",
+      "denumire": "SECŢIA CULTURĂ, TINERET ŞI SPORT CIMIŞLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1008601000927",
+      "denumire": "DIRECŢIA EDUCAŢIE, CULTURĂ, TINERET, SPORT ŞI TURISM",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601008960",
+      "denumire": "DIRECŢIA AGRICULTURĂ, RELAŢII FUNCIARE ŞI MEDIU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601011490",
+      "denumire": "DIRECŢIA CULTURĂ, TURISM, TINERET ŞI SPORT A CONSILIULUI RAIONAL LEOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1024601000149",
+      "denumire": "SECŢIA CULTURĂ ŞI TURISM A CONSILIULUI RAIONAL TARACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601009440",
+      "denumire": "SECŢIA DE CULTURĂ A ADMINISTRAŢIEI RAIONULUI VULCĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601000698",
+      "denumire": "DIRECŢIA GENERALĂ DE CULTURĂ A UTA GĂGĂUZIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "DIR-CUL-1007601000311",
+      "denumire": "DIRECŢIA GENERALĂ DE DEZVOLTARE ECONOMICĂ ŞI TURISM A UTA GĂGĂUZIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011157",
+      "denumire": "PRIMĂRIA COMUNEI BOTNĂREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009037",
+      "denumire": "PRIMĂRIA COMUNEI ŢÎNŢĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011250",
+      "denumire": "PRIMĂRIA SATULUI HÎRBOVĂŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010769",
+      "denumire": "PRIMĂRIA SATULUI ROŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007860",
+      "denumire": "PRIMĂRIA SATULUI TELIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011179",
+      "denumire": "PRIMĂRIA SATULUI ŞERPENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010231",
+      "denumire": "PRIMĂRIA ORAŞULUI ANENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011021",
+      "denumire": "PRIMĂRIA BULBOACA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005590",
+      "denumire": "PRIMĂRIA COMUNEI CALFA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007402",
+      "denumire": "PRIMĂRIA COMUNEI CHETROSU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011249",
+      "denumire": "PRIMĂRIA COMUNEI CHIRCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000164",
+      "denumire": "PRIMĂRIA COMUNEI CIOBANOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007170",
+      "denumire": "PRIMĂRIA SATULUI COBUSCA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009059",
+      "denumire": "PRIMĂRIA COMUNEI COBUSCA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008236",
+      "denumire": "PRIMĂRIA SATULUI DELACĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011065",
+      "denumire": "PRIMĂRIA SATULUI FLORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000112",
+      "denumire": "PRIMĂRIA COMUNEI GEAMĂNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008409",
+      "denumire": "PRIMĂRIA SATULUI GURA BÎCULUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601001164",
+      "denumire": "PRIMĂRIA SATULUI MAXIMOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000020",
+      "denumire": "PRIMĂRIA SATULUI MERENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007848",
+      "denumire": "PRIMĂRIA SATULUI MERENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007837",
+      "denumire": "PRIMĂRIA SATULUI PUHĂCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010013",
+      "denumire": "PRIMĂRIA SATULUI SPEIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009978",
+      "denumire": "PRIMĂRIA COMUNEI BOŞCANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009071",
+      "denumire": "PRIMĂRIA COMUNEI BĂLĂBĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009646",
+      "denumire": "PRIMĂRIA COMUNEI BĂLŢATA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009989",
+      "denumire": "PRIMĂRIA COMUNEI HRUŞOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009495",
+      "denumire": "PRIMĂRIA COMUNEI MICLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009945",
+      "denumire": "PRIMĂRIA COMUNEI PAŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009864",
+      "denumire": "PRIMĂRIA COMUNEI RĂCULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009990",
+      "denumire": "PRIMĂRIA ORAŞULUI STĂUCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008384",
+      "denumire": "PRIMĂRIA SATULUI BUDEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009691",
+      "denumire": "PRIMĂRIA SATULUI CIMIŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009705",
+      "denumire": "PRIMĂRIA SATULUI COŞERNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009587",
+      "denumire": "PRIMĂRIA SATULUI IZBIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009624",
+      "denumire": "PRIMĂRIA SATULUI IŞNOVĂŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009462",
+      "denumire": "PRIMĂRIA SATULUI MAŞCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009934",
+      "denumire": "PRIMĂRIA SATULUI MĂGDĂCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010002",
+      "denumire": "PRIMĂRIA SATULUI ONIŢCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009842",
+      "denumire": "PRIMĂRIA SATULUI RÎŞCOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008247",
+      "denumire": "PRIMĂRIA SATULUI SLOBOZIA-DUŞCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009093",
+      "denumire": "PRIMĂRIA ORAŞULUI CRIULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009668",
+      "denumire": "PRIMĂRIA SATULUI CORJOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009956",
+      "denumire": "PRIMĂRIA SATULUI CRUGLIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009897",
+      "denumire": "PRIMĂRIA COMUNEI DOLINNOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010242",
+      "denumire": "PRIMĂRIA COMUNEI DRĂSLICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009510",
+      "denumire": "PRIMĂRIA SATULUI DUBĂSARII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010264",
+      "denumire": "PRIMĂRIA COMUNEI HÎRTOPUL MARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009370",
+      "denumire": "PRIMĂRIA SATULUI JEVRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010046",
+      "denumire": "PRIMĂRIA SATULUI ZĂICANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007468",
+      "denumire": "PRIMĂRIA COMUNEI ONIŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009004",
+      "denumire": "PRIMĂRIA ORAŞULUI CĂLĂRAŞI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007893",
+      "denumire": "PRIMĂRIA SATULUI CĂBĂIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007929",
+      "denumire": "PRIMĂRIA SATULUI HOGINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008982",
+      "denumire": "PRIMĂRIA SATULUI HORODIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007413",
+      "denumire": "PRIMĂRIA SATULUI MELEŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007505",
+      "denumire": "PRIMĂRIA SATULUI NIŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007446",
+      "denumire": "PRIMĂRIA SATULUI PITUŞCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006771",
+      "denumire": "PRIMĂRIA SATULUI PĂULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007930",
+      "denumire": "PRIMĂRIA SATULUI TEMELEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007480",
+      "denumire": "PRIMĂRIA SATULUI VĂLCINEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007952",
+      "denumire": "PRIMĂRIA SATULUI VĂRZĂREŞTII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006782",
+      "denumire": "PRIMĂRIA SATULUI ŢIBIRICA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008993",
+      "denumire": "PRIMĂRIA COMUNEI BAHMUT",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009082",
+      "denumire": "PRIMĂRIA SATULUI BRAVICEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007479",
+      "denumire": "PRIMĂRIA SATULUI BUDA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007424",
+      "denumire": "PRIMĂRIA COMUNEI DERENEU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007963",
+      "denumire": "PRIMĂRIA SATULUI FRUMOASA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007435",
+      "denumire": "PRIMĂRIA SATULUI HIROVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007941",
+      "denumire": "PRIMĂRIA COMUNEI HÎRJAUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007491",
+      "denumire": "PRIMĂRIA SATULUI PETICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007974",
+      "denumire": "PRIMĂRIA SATULUI PÎRJOLTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007918",
+      "denumire": "PRIMĂRIA COMUNEI RĂCIULA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007882",
+      "denumire": "PRIMĂRIA SATULUI RĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007457",
+      "denumire": "PRIMĂRIA SATULUI SADOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007907",
+      "denumire": "PRIMĂRIA COMUNEI SIPOTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009532",
+      "denumire": "PRIMĂRIA COMUNEI SĂSENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008971",
+      "denumire": "PRIMĂRIA COMUNEI TUZARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009381",
+      "denumire": "PRIMĂRIA COMUNEI COŞNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009325",
+      "denumire": "PRIMĂRIA SATULUI DOROŢCAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010035",
+      "denumire": "PRIMĂRIA SATULUI MARCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007790",
+      "denumire": "PRIMĂRIA COMUNEI COCIERI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008546",
+      "denumire": "PRIMĂRIA COMUNEI CORJOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009635",
+      "denumire": "PRIMĂRIA SATULUI HOLERCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008410",
+      "denumire": "PRIMĂRIA SATULUI MOLOVATA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009015",
+      "denumire": "PRIMĂRIA COMUNEI MOLOVATA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008421",
+      "denumire": "PRIMĂRIA SATULUI OXENTEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008432",
+      "denumire": "PRIMĂRIA SATULUI PÎRÎTA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009026",
+      "denumire": "PRIMĂRIA SATULUI USTIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003987",
+      "denumire": "PRIMĂRIA COMUNEI LEUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005752",
+      "denumire": "PRIMĂRIA COMUNEI LĂPUŞNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005877",
+      "denumire": "PRIMĂRIA COMUNEI MEREŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005741",
+      "denumire": "PRIMĂRIA COMUNEI MIREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008731",
+      "denumire": "PRIMĂRIA COMUNEI ONEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005811",
+      "denumire": "PRIMĂRIA COMUNEI PAŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005730",
+      "denumire": "PRIMĂRIA COMUNEI POGĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004054",
+      "denumire": "PRIMĂRIA MUNICIPIULUI HÎNCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000536",
+      "denumire": "PRIMĂRIA SATULUI BUŢENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004010",
+      "denumire": "PRIMĂRIA SATULUI CĂLMĂŢUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005785",
+      "denumire": "PRIMĂRIA SATULUI LOGĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008753",
+      "denumire": "PRIMĂRIA SATULUI NEMŢENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004043",
+      "denumire": "PRIMĂRIA SATULUI ŞIPOTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005796",
+      "denumire": "PRIMĂRIA COMUNEI BOBEICA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005822",
+      "denumire": "PRIMĂRIA SATULUI BOGHICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005671",
+      "denumire": "PRIMĂRIA COMUNEI BOZIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005958",
+      "denumire": "PRIMĂRIA SATULUI BUJOR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005947",
+      "denumire": "PRIMĂRIA SATULUI BĂLCEANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005981",
+      "denumire": "PRIMĂRIA SATULUI CARACUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008775",
+      "denumire": "PRIMĂRIA SATULUI CIOARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004021",
+      "denumire": "PRIMĂRIA COMUNEI COTUL MORII",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005682",
+      "denumire": "PRIMĂRIA COMUNEI CRASNOARMEISCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005763",
+      "denumire": "PRIMĂRIA COMUNEI CĂRPINENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005718",
+      "denumire": "PRIMĂRIA SATULUI DANCU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005833",
+      "denumire": "PRIMĂRIA SATULUI FUNDUL GALBENEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005800",
+      "denumire": "PRIMĂRIA SATULUI FÎRLĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008764",
+      "denumire": "PRIMĂRIA COMUNEI IVANOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005693",
+      "denumire": "PRIMĂRIA COMUNEI MINGIR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005707",
+      "denumire": "PRIMĂRIA SATULUI NEGREA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003998",
+      "denumire": "PRIMĂRIA SATULUI OBILENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008720",
+      "denumire": "PRIMĂRIA SATULUI PERVOMAISCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004032",
+      "denumire": "PRIMĂRIA COMUNEI SECĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005774",
+      "denumire": "PRIMĂRIA SATULUI SOFIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008742",
+      "denumire": "PRIMĂRIA SATULUI STOLNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005969",
+      "denumire": "PRIMĂRIA COMUNEI SĂRATA-GALBENĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005729",
+      "denumire": "PRIMĂRIA SATULUI VOINESCU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010220",
+      "denumire": "PRIMĂRIA COMUNEI BĂCIOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000027",
+      "denumire": "PRIMĂRIA COMUNEI RUSEŞTII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601001072",
+      "denumire": "PRIMĂRIA MILEŞTII MICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011054",
+      "denumire": "PRIMĂRIA MOLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000108",
+      "denumire": "PRIMĂRIA SATULUI COSTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009521",
+      "denumire": "PRIMĂRIA SATULUI HOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011364",
+      "denumire": "PRIMĂRIA ŢIPALA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008568",
+      "denumire": "PRIMĂRIA ORAŞULUI IALOVENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007181",
+      "denumire": "PRIMĂRIA SATULUI BARDAR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601001005",
+      "denumire": "PRIMĂRIA SATULUI DĂNCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601001245",
+      "denumire": "PRIMĂRIA SATULUI HANSCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008362",
+      "denumire": "PRIMĂRIA SATULUI HORODCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009107",
+      "denumire": "PRIMĂRIA SATULUI MALCOCI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009473",
+      "denumire": "PRIMĂRIA SATULUI NIMORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000396",
+      "denumire": "PRIMĂRIA SATULUI POJĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000201",
+      "denumire": "PRIMĂRIA SATULUI PUHOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010460",
+      "denumire": "PRIMĂRIA SATULUI SOCITENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000983",
+      "denumire": "PRIMĂRIA SATULUI SURUCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000972",
+      "denumire": "PRIMĂRIA SATULUI ULMU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000994",
+      "denumire": "PRIMĂRIA SATULUI VĂSIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007804",
+      "denumire": "PRIMĂRIA COMUNEI ZÎMBRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005213",
+      "denumire": "PRIMĂRIA COMUNEI CHIRCĂIEŞTII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008535",
+      "denumire": "PRIMĂRIA COMUNEI CUHUREŞTII DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009255",
+      "denumire": "PRIMĂRIA COMUNEI CUHUREŞTII DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006221",
+      "denumire": "PRIMĂRIA COMUNEI CÎRNĂŢENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000145",
+      "denumire": "PRIMĂRIA COMUNEI OCHIUL ROŞ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010415",
+      "denumire": "PRIMĂRIA COMUNEI VĂSCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005198",
+      "denumire": "PRIMĂRIA SATULUI CIUFLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006586",
+      "denumire": "PRIMĂRIA SATULUI COLIBAŞI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005202",
+      "denumire": "PRIMĂRIA SATULUI COŞCALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006645",
+      "denumire": "PRIMĂRIA SATULUI CÎŞLIŢA-PRUT",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006634",
+      "denumire": "PRIMĂRIA SATULUI GIURGIULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010367",
+      "denumire": "PRIMĂRIA SATULUI TEMELEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003817",
+      "denumire": "PRIMĂRIA ORAŞULUI CĂINARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007158",
+      "denumire": "PRIMĂRIA SATULUI ALEXANDERFELD",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006070",
+      "denumire": "PRIMĂRIA SATULUI ALEXANDRU IOAN CUZA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006139",
+      "denumire": "PRIMĂRIA COMUNEI BAIMACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005899",
+      "denumire": "PRIMĂRIA SATULUI BATÎR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006106",
+      "denumire": "PRIMĂRIA SATULUI BRÎNZA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006667",
+      "denumire": "PRIMĂRIA COMUNEI BURLĂCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000189",
+      "denumire": "PRIMĂRIA SATULUI CIGÎRLENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005903",
+      "denumire": "PRIMĂRIA COMUNEI CODRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006162",
+      "denumire": "PRIMĂRIA SATULUI COPANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003437",
+      "denumire": "PRIMĂRIA SATULUI CUNICEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000083",
+      "denumire": "PRIMĂRIA SATULUI CĂRBUNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1009601000119",
+      "denumire": "PRIMĂRIA COMUNEI GANGURA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008339",
+      "denumire": "PRIMĂRIA COMUNEI GĂVĂNOASA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008292",
+      "denumire": "PRIMĂRIA SATULUI IUJNOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010378",
+      "denumire": "PRIMĂRIA COMUNEI JAPCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001525",
+      "denumire": "PRIMĂRIA COMUNEI NIMEREUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008498",
+      "denumire": "PRIMĂRIA SATULUI NĂPADOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005361",
+      "denumire": "PRIMĂRIA COMUNEI PERVOMAISC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006944",
+      "denumire": "PRIMĂRIA COMUNEI RĂZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007044",
+      "denumire": "PRIMĂRIA SATULUI SLOBOZIA MARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003426",
+      "denumire": "PRIMĂRIA SATULUI SĂNĂTĂUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003792",
+      "denumire": "PRIMĂRIA SATULUI TARACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009299",
+      "denumire": "PRIMĂRIA SATULUI TÎRGUL-VERTIUJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007077",
+      "denumire": "PRIMĂRIA SATULUI VADUL LUI ISAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008524",
+      "denumire": "PRIMĂRIA SATULUI VERTIUJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007066",
+      "denumire": "PRIMĂRIA SATULUI VĂLENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011113",
+      "denumire": "PRIMĂRIA SATULUI VĂRATIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009048",
+      "denumire": "PRIMĂRIA COMUNEI ZOLOTIEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007228",
+      "denumire": "PRIMĂRIA SATULUI ZĂLUCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006508",
+      "denumire": "PRIMĂRIA COMUNEI BOLDUREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006748",
+      "denumire": "PRIMĂRIA COMUNEI BĂLĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006564",
+      "denumire": "PRIMĂRIA COMUNEI CIOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006519",
+      "denumire": "PRIMĂRIA COMUNEI CIUTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005992",
+      "denumire": "PRIMĂRIA COMUNEI DRĂGUŞENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000592",
+      "denumire": "PRIMĂRIA COMUNEI MICLEUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006520",
+      "denumire": "PRIMĂRIA COMUNEI SELIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004777",
+      "denumire": "PRIMĂRIA COMUNEI VĂRZĂREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006542",
+      "denumire": "PRIMĂRIA COMUNEI ŞIŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006704",
+      "denumire": "PRIMĂRIA SATULUI BOLŢUN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003600",
+      "denumire": "PRIMĂRIA SATULUI BĂLĂUREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006690",
+      "denumire": "PRIMĂRIA SATULUI CRISTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006472",
+      "denumire": "PRIMĂRIA SATULUI CĂLIMĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004009",
+      "denumire": "PRIMĂRIA SATULUI CĂŢELENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006483",
+      "denumire": "PRIMĂRIA SATULUI GROZEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003596",
+      "denumire": "PRIMĂRIA SATULUI MILEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006715",
+      "denumire": "PRIMĂRIA SATULUI SOLTĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006737",
+      "denumire": "PRIMĂRIA ORAŞULUI NISPORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004755",
+      "denumire": "PRIMĂRIA COMUNEI BRĂTULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006553",
+      "denumire": "PRIMĂRIA SATULUI BURSUC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004766",
+      "denumire": "PRIMĂRIA SATULUI BĂRBOIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005970",
+      "denumire": "PRIMĂRIA SATULUI CIUCIULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000101",
+      "denumire": "PRIMĂRIA SATULUI DOLNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003611",
+      "denumire": "PRIMĂRIA COMUNEI IURCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006726",
+      "denumire": "PRIMĂRIA COMUNEI MARINICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006531",
+      "denumire": "PRIMĂRIA COMUNEI VALEA-TRESTIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006759",
+      "denumire": "PRIMĂRIA SATULUI VÎNĂTORI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006760",
+      "denumire": "PRIMĂRIA SATULUI ZBEROAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006449",
+      "denumire": "PRIMĂRIA COMUNEI BIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001743",
+      "denumire": "PRIMĂRIA COMUNEI MÎRZEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001891",
+      "denumire": "PRIMĂRIA COMUNEI MĂLĂIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003312",
+      "denumire": "PRIMĂRIA COMUNEI PUŢINTEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001927",
+      "denumire": "PRIMĂRIA COMUNEI SELIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001710",
+      "denumire": "PRIMĂRIA SATULUI BULĂIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001695",
+      "denumire": "PRIMĂRIA SATULUI CLIŞOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006427",
+      "denumire": "PRIMĂRIA SATULUI TELEŞEU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003297",
+      "denumire": "PRIMĂRIA SATULUI VÎŞCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008007",
+      "denumire": "PRIMĂRIA MUNICIPIULUI ORHEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001031",
+      "denumire": "PRIMĂRIA COMUNEI BEREZLOGI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005512",
+      "denumire": "PRIMĂRIA SATULUI BOLOHAN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006416",
+      "denumire": "PRIMĂRIA SATULUI BRĂVICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005534",
+      "denumire": "PRIMĂRIA COMUNEI CHIPERCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005545",
+      "denumire": "PRIMĂRIA COMUNEI CIOCÎLTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007871",
+      "denumire": "PRIMĂRIA COMUNEI CRIHANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001721",
+      "denumire": "PRIMĂRIA COMUNEI CUCURUZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007996",
+      "denumire": "PRIMĂRIA COMUNEI DONICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003895",
+      "denumire": "PRIMĂRIA COMUNEI GHETLOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001916",
+      "denumire": "PRIMĂRIA SATULUI ISACOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001754",
+      "denumire": "PRIMĂRIA COMUNEI IVANCEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001684",
+      "denumire": "PRIMĂRIA COMUNEI JORA DE MIJLOC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003334",
+      "denumire": "PRIMĂRIA SATULUI MITOC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003275",
+      "denumire": "PRIMĂRIA COMUNEI MOROZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006438",
+      "denumire": "PRIMĂRIA SATULUI NECULĂIEUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003323",
+      "denumire": "PRIMĂRIA COMUNEI PELIVAN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003356",
+      "denumire": "PRIMĂRIA SATULUI PERESECINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003286",
+      "denumire": "PRIMĂRIA COMUNEI PIATRA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007789",
+      "denumire": "PRIMĂRIA SATULUI PODGORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001880",
+      "denumire": "PRIMĂRIA SATULUI POHORNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003301",
+      "denumire": "PRIMĂRIA COMUNEI POHREBENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001765",
+      "denumire": "PRIMĂRIA COMUNEI STEP-SOCI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001776",
+      "denumire": "PRIMĂRIA SATULUI SUSLENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003367",
+      "denumire": "PRIMĂRIA SATULUI SĂMĂNANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003345",
+      "denumire": "PRIMĂRIA COMUNEI TREBUJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006450",
+      "denumire": "PRIMĂRIA COMUNEI VATICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001905",
+      "denumire": "PRIMĂRIA COMUNEI ZORILE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007745",
+      "denumire": "PRIMĂRIA COMUNEI HORODIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005420",
+      "denumire": "PRIMĂRIA COMUNEI PRIPICENI-RĂZEŞI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005431",
+      "denumire": "PRIMĂRIA COMUNEI ŢAREUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004652",
+      "denumire": "PRIMĂRIA SATULUI BUŞĂUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008018",
+      "denumire": "PRIMĂRIA SATULUI CINIŞEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006461",
+      "denumire": "PRIMĂRIA SATULUI ECHIMĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005419",
+      "denumire": "PRIMĂRIA SATULUI GORDINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005453",
+      "denumire": "PRIMĂRIA SATULUI IGNĂŢEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004593",
+      "denumire": "PRIMĂRIA SATULUI MATEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005464",
+      "denumire": "PRIMĂRIA SATULUI MEŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005486",
+      "denumire": "PRIMĂRIA SATULUI PECIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007712",
+      "denumire": "PRIMĂRIA SATULUI PĂPĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004663",
+      "denumire": "PRIMĂRIA SATULUI TRIFEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006391",
+      "denumire": "PRIMĂRIA ORAŞULUI REZINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005408",
+      "denumire": "PRIMĂRIA SATULUI COGÎLNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004685",
+      "denumire": "PRIMĂRIA SATULUI CUIZĂUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004674",
+      "denumire": "PRIMĂRIA COMUNEI GHIDULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004607",
+      "denumire": "PRIMĂRIA COMUNEI LALOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005394",
+      "denumire": "PRIMĂRIA SATULUI LIPCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007734",
+      "denumire": "PRIMĂRIA COMUNEI MINCENII DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005475",
+      "denumire": "PRIMĂRIA SATULUI OTAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007723",
+      "denumire": "PRIMĂRIA COMUNEI PERENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008029",
+      "denumire": "PRIMĂRIA COMUNEI SAHARNA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005589",
+      "denumire": "PRIMĂRIA COMUNEI SOLONCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005442",
+      "denumire": "PRIMĂRIA COMUNEI SÎRCOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001709",
+      "denumire": "PRIMĂRIA SATULUI ZAHORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000259",
+      "denumire": "PRIMĂRIA COMUNEI GREBLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010057",
+      "denumire": "PRIMĂRIA COMUNEI GĂLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601001304",
+      "denumire": "PRIMĂRIA COMUNEI MICĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007398",
+      "denumire": "PRIMĂRIA COMUNEI TRUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000042",
+      "denumire": "PRIMĂRIA MUNICIPIULUI STRĂŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000075",
+      "denumire": "PRIMĂRIA ORAŞULUI BUCOVĂŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009439",
+      "denumire": "PRIMĂRIA PĂNĂŞEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1010601000025",
+      "denumire": "PRIMĂRIA SATULUI COJUŞNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008395",
+      "denumire": "PRIMĂRIA SATULUI NEGREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000363",
+      "denumire": "PRIMĂRIA SATULUI ONEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000732",
+      "denumire": "PRIMĂRIA SATULUI ROMĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006003",
+      "denumire": "PRIMĂRIA SATULUI ROŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000525",
+      "denumire": "PRIMĂRIA SATULUI SIREŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003574",
+      "denumire": "PRIMĂRIA SATULUI TĂTĂREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000329",
+      "denumire": "PRIMĂRIA SATULUI ZUBREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000466",
+      "denumire": "PRIMĂRIA SATULUI ŢIGĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000673",
+      "denumire": "PRIMĂRIA SATULUI CHIRIANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006014",
+      "denumire": "PRIMĂRIA COMUNEI CODREANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000260",
+      "denumire": "PRIMĂRIA SATULUI CĂPRIANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000503",
+      "denumire": "PRIMĂRIA COMUNEI GHELĂUZA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000248",
+      "denumire": "PRIMĂRIA COMUNEI LOZOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000156",
+      "denumire": "PRIMĂRIA SATULUI RECEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000606",
+      "denumire": "PRIMĂRIA COMUNEI RĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009118",
+      "denumire": "PRIMĂRIA SATULUI SCORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1008601000684",
+      "denumire": "PRIMĂRIA SATULUI VOINOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009923",
+      "denumire": "PRIMĂRIA SATULUI VORNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002061",
+      "denumire": "PRIMĂRIA COMUNEI BĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001961",
+      "denumire": "PRIMĂRIA COMUNEI CHIŢCANII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002038",
+      "denumire": "PRIMĂRIA COMUNEI CĂZĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006302",
+      "denumire": "PRIMĂRIA COMUNEI MÎNDREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003909",
+      "denumire": "PRIMĂRIA COMUNEI RATUŞ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001983",
+      "denumire": "PRIMĂRIA COMUNEI TÎRŞIŢEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006357",
+      "denumire": "PRIMĂRIA COMUNEI ZGĂRDEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002072",
+      "denumire": "PRIMĂRIA ORAŞULUI TELENEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002050",
+      "denumire": "PRIMĂRIA SATULUI BOGZEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002027",
+      "denumire": "PRIMĂRIA SATULUI CHIŞTELNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001950",
+      "denumire": "PRIMĂRIA SATULUI CRĂSNĂŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006287",
+      "denumire": "PRIMĂRIA SATULUI CÎŞLA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002005",
+      "denumire": "PRIMĂRIA SATULUI HIRIŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005501",
+      "denumire": "PRIMĂRIA SATULUI INEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001732",
+      "denumire": "PRIMĂRIA SATULUI LEUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005578",
+      "denumire": "PRIMĂRIA SATULUI ORDĂŞEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006324",
+      "denumire": "PRIMĂRIA SATULUI SCORŢENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006335",
+      "denumire": "PRIMĂRIA SATULUI ŢÎNŢĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002049",
+      "denumire": "PRIMĂRIA COMUNEI BRÎNZENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001972",
+      "denumire": "PRIMĂRIA SATULUI BUDĂI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002016",
+      "denumire": "PRIMĂRIA SATULUI CIULUCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001949",
+      "denumire": "PRIMĂRIA SATULUI CODRUL NOU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001938",
+      "denumire": "PRIMĂRIA SATULUI COROPCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006298",
+      "denumire": "PRIMĂRIA COMUNEI GHILICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006313",
+      "denumire": "PRIMĂRIA COMUNEI NEGURENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006346",
+      "denumire": "PRIMĂRIA SATULUI NUCĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001994",
+      "denumire": "PRIMĂRIA COMUNEI PISTRUIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003921",
+      "denumire": "PRIMĂRIA COMUNEI SUHULUCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006276",
+      "denumire": "PRIMĂRIA COMUNEI SĂRĂTENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003884",
+      "denumire": "PRIMĂRIA SATULUI VEREJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005567",
+      "denumire": "PRIMĂRIA SATULUI VĂSIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003208",
+      "denumire": "PRIMĂRIA COMUNEI CONDRĂTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003220",
+      "denumire": "PRIMĂRIA COMUNEI FLORIŢOAIA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003253",
+      "denumire": "PRIMĂRIA COMUNEI HÎRCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001846",
+      "denumire": "PRIMĂRIA COMUNEI MĂCĂREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004733",
+      "denumire": "PRIMĂRIA COMUNEI MĂNOILEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004700",
+      "denumire": "PRIMĂRIA COMUNEI PETREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003172",
+      "denumire": "PRIMĂRIA COMUNEI PÎRLIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003264",
+      "denumire": "PRIMĂRIA COMUNEI SINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001879",
+      "denumire": "PRIMĂRIA COMUNEI TODIREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003183",
+      "denumire": "PRIMĂRIA ORAŞULUI CORNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004722",
+      "denumire": "PRIMĂRIA SATULUI BUŞILA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003219",
+      "denumire": "PRIMĂRIA SATULUI CORNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001813",
+      "denumire": "PRIMĂRIA SATULUI TEŞCURENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004696",
+      "denumire": "PRIMĂRIA SATULUI UNŢEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001787",
+      "denumire": "PRIMĂRIA MUNICIPIULUI UNGHENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004711",
+      "denumire": "PRIMĂRIA COMUNEI AGRONOMOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003194",
+      "denumire": "PRIMĂRIA COMUNEI ALEXEEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001824",
+      "denumire": "PRIMĂRIA COMUNEI BOGHENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003622",
+      "denumire": "PRIMĂRIA COMUNEI BUCIUMENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001857",
+      "denumire": "PRIMĂRIA SATULUI BUMBĂTA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004744",
+      "denumire": "PRIMĂRIA SATULUI CETIRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003644",
+      "denumire": "PRIMĂRIA SATULUI CHIRILENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003677",
+      "denumire": "PRIMĂRIA COMUNEI CIOROPCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001802",
+      "denumire": "PRIMĂRIA SATULUI CORNOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003585",
+      "denumire": "PRIMĂRIA SATULUI COSTULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001798",
+      "denumire": "PRIMĂRIA COMUNEI MORENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003231",
+      "denumire": "PRIMĂRIA SATULUI MĂGURELE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003655",
+      "denumire": "PRIMĂRIA COMUNEI NEGURENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001835",
+      "denumire": "PRIMĂRIA SATULUI NĂPĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003242",
+      "denumire": "PRIMĂRIA SATULUI RĂDENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006494",
+      "denumire": "PRIMĂRIA COMUNEI SCULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001868",
+      "denumire": "PRIMĂRIA COMUNEI VALEA MARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003633",
+      "denumire": "PRIMĂRIA COMUNEI ZAGARANCEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004560",
+      "denumire": "PRIMĂRIA COMUNEI ALCEDAR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006379",
+      "denumire": "PRIMĂRIA SATULUI COBÎLEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003954",
+      "denumire": "PRIMĂRIA COMUNEI COTIUJENII MARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004618",
+      "denumire": "PRIMĂRIA SATULUI FUZĂUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006380",
+      "denumire": "PRIMĂRIA SATULUI GLINJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005497",
+      "denumire": "PRIMĂRIA SATULUI GĂUZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006368",
+      "denumire": "PRIMĂRIA SATULUI MIHULENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004526",
+      "denumire": "PRIMĂRIA SATULUI PARCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004629",
+      "denumire": "PRIMĂRIA SATULUI POHOARNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004571",
+      "denumire": "PRIMĂRIA SATULUI POIANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004537",
+      "denumire": "PRIMĂRIA SATULUI ROGOJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004548",
+      "denumire": "PRIMĂRIA SATULUI RĂSPOPENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003943",
+      "denumire": "PRIMĂRIA COMUNEI SALCIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003965",
+      "denumire": "PRIMĂRIA COMUNEI CLIMĂUŢII DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004582",
+      "denumire": "PRIMĂRIA COMUNEI DOBRUŞA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003976",
+      "denumire": "PRIMĂRIA COMUNEI VADUL-RAŞCOV",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004641",
+      "denumire": "PRIMĂRIA ORAŞULUI ŞOLDĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004559",
+      "denumire": "PRIMĂRIA SATULUI CHIPEŞCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004490",
+      "denumire": "PRIMĂRIA SATULUI CUŞMIRCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004504",
+      "denumire": "PRIMĂRIA SATULUI OLIŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003910",
+      "denumire": "PRIMĂRIA SATULUI SĂMĂŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004515",
+      "denumire": "PRIMĂRIA SATULUI ŞESTACI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004630",
+      "denumire": "PRIMĂRIA SATULUI ŞIPCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010459",
+      "denumire": "PRIMĂRIA COMUNEI BUBUIECI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010437",
+      "denumire": "PRIMĂRIA COMUNEI CIORESCU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009392",
+      "denumire": "PRIMĂRIA COMUNEI CRUZEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010219",
+      "denumire": "PRIMĂRIA COMUNEI GRĂTIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007815",
+      "denumire": "PRIMĂRIA COMUNEI TOHATIN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009484",
+      "denumire": "PRIMĂRIA MUNICIPIULUI CHIŞINĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009853",
+      "denumire": "PRIMĂRIA MUNICIPIULUI CHIŞINĂU PRETURA SECTORULUI RÎŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010482",
+      "denumire": "PRIMĂRIA ORAŞULUI CODRU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010183",
+      "denumire": "PRIMĂRIA ORAŞULUI CRICOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009679",
+      "denumire": "PRIMĂRIA ORAŞULUI DURLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010596",
+      "denumire": "PRIMĂRIA ORAŞULUI SÎNGERA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010194",
+      "denumire": "PRIMĂRIA ORAŞULUI VADUL LUI VODĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009554",
+      "denumire": "PRIMĂRIA ORAŞULUI VATRA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006689",
+      "denumire": "PRIMĂRIA SATULUI COLONIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007826",
+      "denumire": "PRIMĂRIA SATULUI CONDRIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009680",
+      "denumire": "PRIMĂRIA SATULUI GHIDIGHICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004917",
+      "denumire": "PRIMĂRIA COMUNEI BERLINŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007376",
+      "denumire": "PRIMĂRIA COMUNEI BOGDĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007343",
+      "denumire": "PRIMĂRIA COMUNEI BĂLCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004928",
+      "denumire": "PRIMĂRIA COMUNEI COLICĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008041",
+      "denumire": "PRIMĂRIA COMUNEI MĂRCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004939",
+      "denumire": "PRIMĂRIA SATULUI BALASINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007365",
+      "denumire": "PRIMĂRIA SATULUI BELEAVINŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009185",
+      "denumire": "PRIMĂRIA SATULUI CARACUŞENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004892",
+      "denumire": "PRIMĂRIA SATULUI CORJEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004962",
+      "denumire": "PRIMĂRIA SATULUI DREPCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010817",
+      "denumire": "PRIMĂRIA SATULUI GRIMĂNCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007387",
+      "denumire": "PRIMĂRIA SATULUI SLOBOZIA-ŞIRĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004951",
+      "denumire": "PRIMĂRIA SATULUI TEŢCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004940",
+      "denumire": "PRIMĂRIA SATULUI TREBISĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010828",
+      "denumire": "PRIMĂRIA SATULUI ŞIRĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004973",
+      "denumire": "PRIMĂRIA ORAŞULUI BRICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004995",
+      "denumire": "PRIMĂRIA ORAŞULUI LIPCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007354",
+      "denumire": "PRIMĂRIA SATULUI BULBOACA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007332",
+      "denumire": "PRIMĂRIA SATULUI COTEALA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009211",
+      "denumire": "PRIMĂRIA SATULUI COTIUJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004906",
+      "denumire": "PRIMĂRIA SATULUI CRIVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010105",
+      "denumire": "PRIMĂRIA COMUNEI HALAHORA DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009141",
+      "denumire": "PRIMĂRIA SATULUI HLINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008052",
+      "denumire": "PRIMĂRIA COMUNEI LARGA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010873",
+      "denumire": "PRIMĂRIA COMUNEI MEDVEJA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005039",
+      "denumire": "PRIMĂRIA COMUNEI MIHĂILENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008030",
+      "denumire": "PRIMĂRIA SATULUI PERERITA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009174",
+      "denumire": "PRIMĂRIA SATULUI TABANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001628",
+      "denumire": "PRIMĂRIA COMUNEI FÎNTÎNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005176",
+      "denumire": "PRIMĂRIA COMUNEI MOŞANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006793",
+      "denumire": "PRIMĂRIA ORAŞULUI DONDUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005132",
+      "denumire": "PRIMĂRIA SATULUI ARIONEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005121",
+      "denumire": "PRIMĂRIA SATULUI CLIMĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006885",
+      "denumire": "PRIMĂRIA SATULUI CRIŞCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005095",
+      "denumire": "PRIMĂRIA SATULUI DONDUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005165",
+      "denumire": "PRIMĂRIA SATULUI HORODIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005109",
+      "denumire": "PRIMĂRIA SATULUI TELEŞEUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005073",
+      "denumire": "PRIMĂRIA SATULUI ŢAUL",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006852",
+      "denumire": "PRIMĂRIA SATULUI BARABOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006829",
+      "denumire": "PRIMĂRIA SATULUI BRICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005154",
+      "denumire": "PRIMĂRIA SATULUI CERNOLEUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006807",
+      "denumire": "PRIMĂRIA SATULUI CORBU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005143",
+      "denumire": "PRIMĂRIA COMUNEI ELIZAVETOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006818",
+      "denumire": "PRIMĂRIA COMUNEI FRASIN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003530",
+      "denumire": "PRIMĂRIA SATULUI MARAMONOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001673",
+      "denumire": "PRIMĂRIA SATULUI MÎNDÎC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006863",
+      "denumire": "PRIMĂRIA SATULUI PIVNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005187",
+      "denumire": "PRIMĂRIA SATULUI PLOP",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006841",
+      "denumire": "PRIMĂRIA SATULUI POCROVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006830",
+      "denumire": "PRIMĂRIA SATULUI REDIUL MARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003389",
+      "denumire": "PRIMĂRIA SATULUI RUDI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006874",
+      "denumire": "PRIMĂRIA SATULUI SCĂIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005110",
+      "denumire": "PRIMĂRIA COMUNEI SUDARCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005084",
+      "denumire": "PRIMĂRIA COMUNEI TÎRNOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001020",
+      "denumire": "PRIMĂRIA COMUNEI TĂTĂRĂUCA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003404",
+      "denumire": "PRIMĂRIA SATULUI VISOCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001617",
+      "denumire": "PRIMĂRIA COMUNEI HĂSNĂŞENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003529",
+      "denumire": "PRIMĂRIA COMUNEI ŞALVIRII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010688",
+      "denumire": "PRIMĂRIA COMUNEI ŞURI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010356",
+      "denumire": "PRIMĂRIA SATULUI HĂSNĂŞENII MARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001606",
+      "denumire": "PRIMĂRIA SATULUI POPEŞTII DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011146",
+      "denumire": "PRIMĂRIA SATULUI POPEŞTII DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010644",
+      "denumire": "PRIMĂRIA SATULUI ZGURIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010655",
+      "denumire": "PRIMĂRIA SATULUI ŢARIGRAD",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001651",
+      "denumire": "PRIMĂRIA ORAŞULUI DROCHIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009277",
+      "denumire": "PRIMĂRIA SATULUI ANTONEUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001662",
+      "denumire": "PRIMĂRIA COMUNEI BARONCEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009233",
+      "denumire": "PRIMĂRIA SATULUI CHETROSU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011386",
+      "denumire": "PRIMĂRIA COMUNEI COTOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010345",
+      "denumire": "PRIMĂRIA SATULUI DOMINTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007240",
+      "denumire": "PRIMĂRIA SATULUI DROCHIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010714",
+      "denumire": "PRIMĂRIA SATULUI GRIBOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011135",
+      "denumire": "PRIMĂRIA SATULUI MICIURIN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010677",
+      "denumire": "PRIMĂRIA SATULUI MOARA DE PIATRĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010666",
+      "denumire": "PRIMĂRIA SATULUI NICORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010622",
+      "denumire": "PRIMĂRIA SATULUI OCHIUL ALB",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010334",
+      "denumire": "PRIMĂRIA COMUNEI PALANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010633",
+      "denumire": "PRIMĂRIA COMUNEI PERVOMAISCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003518",
+      "denumire": "PRIMĂRIA COMUNEI PETRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007251",
+      "denumire": "PRIMĂRIA SATULUI SOFIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005028",
+      "denumire": "PRIMĂRIA COMUNEI BLEŞTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010839",
+      "denumire": "PRIMĂRIA COMUNEI BRĂTUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007321",
+      "denumire": "PRIMĂRIA COMUNEI BURLĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006933",
+      "denumire": "PRIMĂRIA COMUNEI CUCONEŞTII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009196",
+      "denumire": "PRIMĂRIA COMUNEI HINCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004984",
+      "denumire": "PRIMĂRIA MUNICIPIULUI EDINEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008085",
+      "denumire": "PRIMĂRIA SATULUI CHETROŞICA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008096",
+      "denumire": "PRIMĂRIA SATULUI FETEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005051",
+      "denumire": "PRIMĂRIA SATULUI GAŞPAR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010127",
+      "denumire": "PRIMĂRIA SATULUI GORDINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009200",
+      "denumire": "PRIMĂRIA SATULUI HANCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009130",
+      "denumire": "PRIMĂRIA SATULUI VIIŞOARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008650",
+      "denumire": "PRIMĂRIA SATULUI ŞOFRÎNCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010149",
+      "denumire": "PRIMĂRIA ORAŞULUI CUPCINI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009819",
+      "denumire": "PRIMĂRIA SATULUI ALEXEEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005017",
+      "denumire": "PRIMĂRIA SATULUI BRÎNZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008074",
+      "denumire": "PRIMĂRIA SATULUI BĂDRAGII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007295",
+      "denumire": "PRIMĂRIA SATULUI BĂDRAGII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009808",
+      "denumire": "PRIMĂRIA COMUNEI CONSTANTINOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007309",
+      "denumire": "PRIMĂRIA SATULUI CORPACI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008638",
+      "denumire": "PRIMĂRIA SATULUI GOLENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008627",
+      "denumire": "PRIMĂRIA SATULUI HLINAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008616",
+      "denumire": "PRIMĂRIA SATULUI LOPATNIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007310",
+      "denumire": "PRIMĂRIA COMUNEI PARCOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008605",
+      "denumire": "PRIMĂRIA COMUNEI ROTUNDA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008063",
+      "denumire": "PRIMĂRIA COMUNEI RUSENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009129",
+      "denumire": "PRIMĂRIA SATULUI STOLNICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008649",
+      "denumire": "PRIMĂRIA SATULUI TEREBNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009163",
+      "denumire": "PRIMĂRIA SATULUI TRINCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005040",
+      "denumire": "PRIMĂRIA SATULUI TÎRNOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008661",
+      "denumire": "PRIMĂRIA COMUNEI ZĂBRICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007284",
+      "denumire": "PRIMĂRIA COMUNEI CIUTULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010404",
+      "denumire": "PRIMĂRIA COMUNEI FRUMUŞICA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003448",
+      "denumire": "PRIMĂRIA COMUNEI GHINDEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007273",
+      "denumire": "PRIMĂRIA COMUNEI PRODĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007239",
+      "denumire": "PRIMĂRIA COMUNEI ROŞIETICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008476",
+      "denumire": "PRIMĂRIA COMUNEI TRIFĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010390",
+      "denumire": "PRIMĂRIA COMUNEI ŞTEFĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007192",
+      "denumire": "PRIMĂRIA ORAŞULUI FLOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003415",
+      "denumire": "PRIMĂRIA ORAŞULUI GHINDEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008454",
+      "denumire": "PRIMĂRIA ORAŞULUI MĂRCULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008513",
+      "denumire": "PRIMĂRIA SATULUI BĂHRINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003459",
+      "denumire": "PRIMĂRIA SATULUI CAŞUNCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010389",
+      "denumire": "PRIMĂRIA SATULUI CERNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008465",
+      "denumire": "PRIMĂRIA SATULUI COŞERNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009303",
+      "denumire": "PRIMĂRIA SATULUI MĂRCULEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011076",
+      "denumire": "PRIMĂRIA SATULUI PUTINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009222",
+      "denumire": "PRIMĂRIA COMUNEI ALEXEEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010253",
+      "denumire": "PRIMĂRIA SATULUI CIRIPCĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008502",
+      "denumire": "PRIMĂRIA SATULUI DOMULGENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009314",
+      "denumire": "PRIMĂRIA COMUNEI GURA CAMENCII",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009901",
+      "denumire": "PRIMĂRIA COMUNEI GURA CĂINARULUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009288",
+      "denumire": "PRIMĂRIA COMUNEI ILICIOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008443",
+      "denumire": "PRIMĂRIA COMUNEI IZVOARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007217",
+      "denumire": "PRIMĂRIA SATULUI LUNGA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007262",
+      "denumire": "PRIMĂRIA COMUNEI NICOLAEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003460",
+      "denumire": "PRIMĂRIA COMUNEI PRAJILA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008487",
+      "denumire": "PRIMĂRIA SATULUI RĂDULENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007206",
+      "denumire": "PRIMĂRIA COMUNEI SEVIROVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009266",
+      "denumire": "PRIMĂRIA COMUNEI VĂRVĂREUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002120",
+      "denumire": "PRIMĂRIA COMUNEI ALBINEŢUL VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002599",
+      "denumire": "PRIMĂRIA COMUNEI FĂLEŞTII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002588",
+      "denumire": "PRIMĂRIA COMUNEI HILIUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002164",
+      "denumire": "PRIMĂRIA COMUNEI HOREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002511",
+      "denumire": "PRIMĂRIA COMUNEI IŞCĂLĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002094",
+      "denumire": "PRIMĂRIA ORAŞULUI FĂLEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002201",
+      "denumire": "PRIMĂRIA SATULUI CĂLINEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002566",
+      "denumire": "PRIMĂRIA SATULUI ILENUŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002728",
+      "denumire": "PRIMĂRIA SATULUI MUSTEAŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002142",
+      "denumire": "PRIMĂRIA SATULUI NĂVÎRNEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002706",
+      "denumire": "PRIMĂRIA SATULUI PÎRLIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002717",
+      "denumire": "PRIMĂRIA SATULUI RĂUŢEL",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002186",
+      "denumire": "PRIMĂRIA SATULUI BOCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002175",
+      "denumire": "PRIMĂRIA SATULUI CATRANÎC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002108",
+      "denumire": "PRIMĂRIA COMUNEI CIOLACU NOU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002197",
+      "denumire": "PRIMĂRIA COMUNEI CĂLUGĂR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002212",
+      "denumire": "PRIMĂRIA COMUNEI EGOROVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002544",
+      "denumire": "PRIMĂRIA SATULUI GLINJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002739",
+      "denumire": "PRIMĂRIA SATULUI IZVOARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002784",
+      "denumire": "PRIMĂRIA COMUNEI LOGOFTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002832",
+      "denumire": "PRIMĂRIA SATULUI MĂRĂNDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002577",
+      "denumire": "PRIMĂRIA COMUNEI NATALIEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002533",
+      "denumire": "PRIMĂRIA COMUNEI OBREJA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002522",
+      "denumire": "PRIMĂRIA COMUNEI PIETROSU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002843",
+      "denumire": "PRIMĂRIA COMUNEI POMPA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002153",
+      "denumire": "PRIMĂRIA COMUNEI PRUTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002751",
+      "denumire": "PRIMĂRIA COMUNEI PÎNZĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002603",
+      "denumire": "PRIMĂRIA COMUNEI RISIPENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002681",
+      "denumire": "PRIMĂRIA COMUNEI SCUMPIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002692",
+      "denumire": "PRIMĂRIA COMUNEI SĂRATA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002670",
+      "denumire": "PRIMĂRIA COMUNEI TAXOBENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002854",
+      "denumire": "PRIMĂRIA COMUNEI CUHNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002669",
+      "denumire": "PRIMĂRIA COMUNEI VIIŞOARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002647",
+      "denumire": "PRIMĂRIA SATULUI DUŞMANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002500",
+      "denumire": "PRIMĂRIA ORAŞULUI GLODENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002887",
+      "denumire": "PRIMĂRIA COMUNEI BALATINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002485",
+      "denumire": "PRIMĂRIA SATULUI CAJBA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002496",
+      "denumire": "PRIMĂRIA COMUNEI CAMENCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002463",
+      "denumire": "PRIMĂRIA SATULUI CIUCIULEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002083",
+      "denumire": "PRIMĂRIA SATULUI COBANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002474",
+      "denumire": "PRIMĂRIA COMUNEI DANU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002407",
+      "denumire": "PRIMĂRIA SATULUI FUNDURII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002441",
+      "denumire": "PRIMĂRIA SATULUI FUNDURII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002658",
+      "denumire": "PRIMĂRIA SATULUI HÎJDIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002452",
+      "denumire": "PRIMĂRIA COMUNEI IABLOANA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002393",
+      "denumire": "PRIMĂRIA SATULUI LIMBENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002429",
+      "denumire": "PRIMĂRIA SATULUI LIMBENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002382",
+      "denumire": "PRIMĂRIA SATULUI PETRUNEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003149",
+      "denumire": "PRIMĂRIA SATULUI SADOVOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002809",
+      "denumire": "PRIMĂRIA SATULUI STURZOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002131",
+      "denumire": "PRIMĂRIA SATULUI USTIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003161",
+      "denumire": "PRIMĂRIA MUNICIPIULUI BĂLŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003150",
+      "denumire": "PRIMĂRIA SATULUI ELIZAVETA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008199",
+      "denumire": "PRIMĂRIA COMUNEI CALARAŞOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010091",
+      "denumire": "PRIMĂRIA COMUNEI CEPELEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006900",
+      "denumire": "PRIMĂRIA COMUNEI CORESTĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008100",
+      "denumire": "PRIMĂRIA COMUNEI GRINĂUŢI-MOLDOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008166",
+      "denumire": "PRIMĂRIA COMUNEI LENCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006896",
+      "denumire": "PRIMĂRIA COMUNEI MIHĂLĂŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008225",
+      "denumire": "PRIMĂRIA COMUNEI OCNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008177",
+      "denumire": "PRIMĂRIA COMUNEI VĂLCINEŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006922",
+      "denumire": "PRIMĂRIA ORAŞULUI OCNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008122",
+      "denumire": "PRIMĂRIA SATULUI CLOCUŞNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008214",
+      "denumire": "PRIMĂRIA SATULUI HĂDĂRĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008591",
+      "denumire": "PRIMĂRIA SATULUI MEREŞEUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008133",
+      "denumire": "PRIMĂRIA ORAŞULUI FRUNZĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008144",
+      "denumire": "PRIMĂRIA ORAŞULUI OTACI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005006",
+      "denumire": "PRIMĂRIA COMUNEI BÎRLĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009152",
+      "denumire": "PRIMĂRIA SATULUI BÎRNOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008155",
+      "denumire": "PRIMĂRIA COMUNEI DÎNGENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008188",
+      "denumire": "PRIMĂRIA SATULUI GÎRBOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008111",
+      "denumire": "PRIMĂRIA COMUNEI LIPNIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008580",
+      "denumire": "PRIMĂRIA SATULUI NASLAVCEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008579",
+      "denumire": "PRIMĂRIA SATULUI SAUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008203",
+      "denumire": "PRIMĂRIA SATULUI UNGURI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003105",
+      "denumire": "PRIMĂRIA COMUNEI ALEXĂNDREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002898",
+      "denumire": "PRIMĂRIA COMUNEI BRANIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003079",
+      "denumire": "PRIMĂRIA COMUNEI GRINĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002913",
+      "denumire": "PRIMĂRIA COMUNEI GĂLĂŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002935",
+      "denumire": "PRIMĂRIA COMUNEI VASILEUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002946",
+      "denumire": "PRIMĂRIA COMUNEI ŞUMNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002795",
+      "denumire": "PRIMĂRIA ORAŞULUI COSTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002821",
+      "denumire": "PRIMĂRIA ORAŞULUI RÎŞCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003080",
+      "denumire": "PRIMĂRIA SATULUI ALUNIŞ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003068",
+      "denumire": "PRIMĂRIA SATULUI HILIUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003046",
+      "denumire": "PRIMĂRIA SATULUI HORODIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003035",
+      "denumire": "PRIMĂRIA SATULUI PETRUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003002",
+      "denumire": "PRIMĂRIA SATULUI POCIUMBĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003013",
+      "denumire": "PRIMĂRIA SATULUI ŞAPTEBANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002810",
+      "denumire": "PRIMĂRIA SATULUI BOROSENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002924",
+      "denumire": "PRIMĂRIA SATULUI CORLĂTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003091",
+      "denumire": "PRIMĂRIA COMUNEI DURUITOAREA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003127",
+      "denumire": "PRIMĂRIA COMUNEI MALINOVSCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003138",
+      "denumire": "PRIMĂRIA SATULUI MIHĂILENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003057",
+      "denumire": "PRIMĂRIA SATULUI NIHORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009244",
+      "denumire": "PRIMĂRIA COMUNEI PELINIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002991",
+      "denumire": "PRIMĂRIA SATULUI POCIUMBENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002968",
+      "denumire": "PRIMĂRIA SATULUI PÎRJOTA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002902",
+      "denumire": "PRIMĂRIA COMUNEI RECEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002980",
+      "denumire": "PRIMĂRIA COMUNEI RĂCĂRIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002979",
+      "denumire": "PRIMĂRIA SATULUI SINGURENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002957",
+      "denumire": "PRIMĂRIA SATULUI STURZENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003024",
+      "denumire": "PRIMĂRIA SATULUI VĂRATIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003116",
+      "denumire": "PRIMĂRIA SATULUI ZĂICANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001592",
+      "denumire": "PRIMĂRIA COMUNEI COSĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001558",
+      "denumire": "PRIMĂRIA COMUNEI DĂRCĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001053",
+      "denumire": "PRIMĂRIA COMUNEI HOLOŞNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001075",
+      "denumire": "PRIMĂRIA COMUNEI PÎRLIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001569",
+      "denumire": "PRIMĂRIA COMUNEI RUBLENIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003493",
+      "denumire": "PRIMĂRIA COMUNEI VOLOVIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001503",
+      "denumire": "PRIMĂRIA COMUNEI ŞOLCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001019",
+      "denumire": "PRIMĂRIA SATULUI RACOVĂŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003552",
+      "denumire": "PRIMĂRIA SATULUI REDI-CEREŞNOVĂŢ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001536",
+      "denumire": "PRIMĂRIA SATULUI TRIFĂUŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001640",
+      "denumire": "PRIMĂRIA SATULUI ŞEPTELICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001514",
+      "denumire": "PRIMĂRIA MUNICIPIULUI SOROCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003471",
+      "denumire": "PRIMĂRIA COMUNEI BULBOCI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001086",
+      "denumire": "PRIMĂRIA COMUNEI BĂDICENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001570",
+      "denumire": "PRIMĂRIA SATULUI BĂXANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001042",
+      "denumire": "PRIMĂRIA COMUNEI CREMENCIUG",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001499",
+      "denumire": "PRIMĂRIA COMUNEI CĂINARII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001101",
+      "denumire": "PRIMĂRIA SATULUI DUBNA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001097",
+      "denumire": "PRIMĂRIA SATULUI EGORENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003541",
+      "denumire": "PRIMĂRIA SATULUI HRISTICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003390",
+      "denumire": "PRIMĂRIA COMUNEI IAROVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003563",
+      "denumire": "PRIMĂRIA SATULUI OCLANDA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001581",
+      "denumire": "PRIMĂRIA COMUNEI OCOLINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001547",
+      "denumire": "PRIMĂRIA COMUNEI PARCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003507",
+      "denumire": "PRIMĂRIA COMUNEI REGINA MARIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001488",
+      "denumire": "PRIMĂRIA COMUNEI SCHINENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003378",
+      "denumire": "PRIMĂRIA COMUNEI STOICANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001477",
+      "denumire": "PRIMĂRIA COMUNEI VASILCĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001112",
+      "denumire": "PRIMĂRIA COMUNEI VĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003482",
+      "denumire": "PRIMĂRIA COMUNEI VĂRĂNCĂU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601001639",
+      "denumire": "PRIMĂRIA SATULUI ZASTÎNCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002267",
+      "denumire": "PRIMĂRIA COMUNEI BĂLĂŞEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002614",
+      "denumire": "PRIMĂRIA COMUNEI CHIŞCĂRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002865",
+      "denumire": "PRIMĂRIA COMUNEI COŞCODENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002348",
+      "denumire": "PRIMĂRIA COMUNEI DRĂGĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002371",
+      "denumire": "PRIMĂRIA COMUNEI DUMBRĂVIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002304",
+      "denumire": "PRIMĂRIA COMUNEI PREPELIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002418",
+      "denumire": "PRIMĂRIA COMUNEI ŢAMBULA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002636",
+      "denumire": "PRIMĂRIA ORAŞULUI BIRUINŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002223",
+      "denumire": "PRIMĂRIA ORAŞULUI SÎNGEREI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002876",
+      "denumire": "PRIMĂRIA COMUNEI ALEXĂNDRENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002360",
+      "denumire": "PRIMĂRIA COMUNEI BILICENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002278",
+      "denumire": "PRIMĂRIA COMUNEI BILICENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002245",
+      "denumire": "PRIMĂRIA COMUNEI BURSUCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002289",
+      "denumire": "PRIMĂRIA COMUNEI CIUCIUIENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002256",
+      "denumire": "PRIMĂRIA COMUNEI COPĂCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002359",
+      "denumire": "PRIMĂRIA COMUNEI COTIUJENII MICI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002762",
+      "denumire": "PRIMĂRIA COMUNEI CUBOLTA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002773",
+      "denumire": "PRIMĂRIA COMUNEI DOBROGEA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002625",
+      "denumire": "PRIMĂRIA COMUNEI GRIGORĂUCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002290",
+      "denumire": "PRIMĂRIA COMUNEI HECIUL NOU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002740",
+      "denumire": "PRIMĂRIA COMUNEI IEZĂRENII VECHI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002430",
+      "denumire": "PRIMĂRIA COMUNEI IZVOARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002315",
+      "denumire": "PRIMĂRIA COMUNEI PEPENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002234",
+      "denumire": "PRIMĂRIA SATULUI RĂDOAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002326",
+      "denumire": "PRIMĂRIA COMUNEI SÎNGEREII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601002337",
+      "denumire": "PRIMĂRIA COMUNEI TĂURA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011272",
+      "denumire": "PRIMĂRIA SATULUI BAŞCALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011478",
+      "denumire": "PRIMĂRIA SATULUI TROIŢCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005604",
+      "denumire": "PRIMĂRIA ORAŞULUI BASARABEASCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008867",
+      "denumire": "PRIMĂRIA SATULUI ABACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601011489",
+      "denumire": "PRIMĂRIA SATULUI CARABETOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005637",
+      "denumire": "PRIMĂRIA SATULUI IORDANOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008823",
+      "denumire": "PRIMĂRIA COMUNEI ISERLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005615",
+      "denumire": "PRIMĂRIA SATULUI SADACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008317",
+      "denumire": "PRIMĂRIA COMUNEI ZÎRNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006623",
+      "denumire": "PRIMĂRIA SATULUI ANDRUŞUL DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006575",
+      "denumire": "PRIMĂRIA SATULUI ANDRUŞUL DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007527",
+      "denumire": "PRIMĂRIA SATULUI LOPĂŢICA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006999",
+      "denumire": "PRIMĂRIA SATULUI LUCEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006988",
+      "denumire": "PRIMĂRIA SATULUI ROŞU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007697",
+      "denumire": "PRIMĂRIA SATULUI TĂTĂREŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008340",
+      "denumire": "PRIMĂRIA MUNICIPIULUI CAHUL",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006601",
+      "denumire": "PRIMĂRIA SATULUI BADICUL MOLDOVENESC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004803",
+      "denumire": "PRIMĂRIA SATULUI BAURCI-MOLDOVENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006117",
+      "denumire": "PRIMĂRIA SATULUI BUCURIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007088",
+      "denumire": "PRIMĂRIA COMUNEI BURLACU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008306",
+      "denumire": "PRIMĂRIA COMUNEI CHIOSELIA MARE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006092",
+      "denumire": "PRIMĂRIA SATULUI CRIHANA VECHE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006977",
+      "denumire": "PRIMĂRIA COMUNEI CUCOARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007022",
+      "denumire": "PRIMĂRIA SATULUI HULUBOAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007136",
+      "denumire": "PRIMĂRIA COMUNEI LARGA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007620",
+      "denumire": "PRIMĂRIA COMUNEI LEBEDENCO",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007033",
+      "denumire": "PRIMĂRIA COMUNEI MANTA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007608",
+      "denumire": "PRIMĂRIA COMUNEI MOSCOVEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007011",
+      "denumire": "PRIMĂRIA COMUNEI PELINEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007561",
+      "denumire": "PRIMĂRIA SATULUI TARACLIA DE SALCIE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007594",
+      "denumire": "PRIMĂRIA COMUNEI TARTAUL DE SALCIE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007572",
+      "denumire": "PRIMĂRIA COMUNEI ANTONEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006058",
+      "denumire": "PRIMĂRIA COMUNEI CÎŞLA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004858",
+      "denumire": "PRIMĂRIA COMUNEI GOTEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006597",
+      "denumire": "PRIMĂRIA COMUNEI PLEŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006047",
+      "denumire": "PRIMĂRIA COMUNEI ŢIGANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006036",
+      "denumire": "PRIMĂRIA SATULUI COŞTANGALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007631",
+      "denumire": "PRIMĂRIA SATULUI CÎRPEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008328",
+      "denumire": "PRIMĂRIA SATULUI HARAGÎŞ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010286",
+      "denumire": "PRIMĂRIA SATULUI LĂRGUŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007664",
+      "denumire": "PRIMĂRIA SATULUI PORUMBEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007675",
+      "denumire": "PRIMĂRIA SATULUI VIŞNIOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007055",
+      "denumire": "PRIMĂRIA SATULUI ŞAMALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007125",
+      "denumire": "PRIMĂRIA ORAŞULUI CANTEMIR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004814",
+      "denumire": "PRIMĂRIA COMUNEI BAIMACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007686",
+      "denumire": "PRIMĂRIA COMUNEI CANIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007653",
+      "denumire": "PRIMĂRIA SATULUI CAPACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006612",
+      "denumire": "PRIMĂRIA COMUNEI CHIOSELIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004881",
+      "denumire": "PRIMĂRIA COMUNEI CIOBALACCIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004825",
+      "denumire": "PRIMĂRIA SATULUI COCIULIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007642",
+      "denumire": "PRIMĂRIA COMUNEI CÎIETU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006656",
+      "denumire": "PRIMĂRIA COMUNEI DOINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006025",
+      "denumire": "PRIMĂRIA COMUNEI ENICHIOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008281",
+      "denumire": "PRIMĂRIA COMUNEI LINGURA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004870",
+      "denumire": "PRIMĂRIA COMUNEI PLOPI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004869",
+      "denumire": "PRIMĂRIA COMUNEI SADÎC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007114",
+      "denumire": "PRIMĂRIA SATULUI STOIANOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007619",
+      "denumire": "PRIMĂRIA SATULUI TARTAUL",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006081",
+      "denumire": "PRIMĂRIA COMUNEI TOCENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008797",
+      "denumire": "PRIMĂRIA COMUNEI GRADIŞTE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005914",
+      "denumire": "PRIMĂRIA ORAŞULUI CIMIŞLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008786",
+      "denumire": "PRIMĂRIA COMUNEI ALBINA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005648",
+      "denumire": "PRIMĂRIA SATULUI CENAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008672",
+      "denumire": "PRIMĂRIA SATULUI CIUCUR-MINGIR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008845",
+      "denumire": "PRIMĂRIA COMUNEI ECATERINOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008878",
+      "denumire": "PRIMĂRIA SATULUI GURA GALBENEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005888",
+      "denumire": "PRIMĂRIA COMUNEI HÎRTOP",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008856",
+      "denumire": "PRIMĂRIA COMUNEI IALPUJENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008719",
+      "denumire": "PRIMĂRIA SATULUI IVANOVCA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005659",
+      "denumire": "PRIMĂRIA COMUNEI JAVGUR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008708",
+      "denumire": "PRIMĂRIA COMUNEI LIPOVENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008834",
+      "denumire": "PRIMĂRIA SATULUI MIHAILOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005925",
+      "denumire": "PRIMĂRIA COMUNEI PORUMBREI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005660",
+      "denumire": "PRIMĂRIA SATULUI SAGAIDAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008926",
+      "denumire": "PRIMĂRIA SATULUI SATUL NOU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008801",
+      "denumire": "PRIMĂRIA SATULUI SELEMET",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008694",
+      "denumire": "PRIMĂRIA SATULUI SURIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008683",
+      "denumire": "PRIMĂRIA SATULUI TOPALA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008812",
+      "denumire": "PRIMĂRIA SATULUI VALEA PERJEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006151",
+      "denumire": "PRIMĂRIA ORAŞULUI CĂUŞENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003725",
+      "denumire": "PRIMĂRIA SATULUI CHIRCĂIEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003736",
+      "denumire": "PRIMĂRIA SATULUI CÎRNĂŢENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003747",
+      "denumire": "PRIMĂRIA SATULUI PLOP-ŞTIUBEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003770",
+      "denumire": "PRIMĂRIA SATULUI SĂIŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003769",
+      "denumire": "PRIMĂRIA SATULUI SĂLCUŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003828",
+      "denumire": "PRIMĂRIA COMUNEI BACCEALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006128",
+      "denumire": "PRIMĂRIA COMUNEI FÎRLĂDENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003688",
+      "denumire": "PRIMĂRIA SATULUI GRIGORIEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003714",
+      "denumire": "PRIMĂRIA SATULUI HAGIMUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006140",
+      "denumire": "PRIMĂRIA SATULUI OPACI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006173",
+      "denumire": "PRIMĂRIA SATULUI TOCUZ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003699",
+      "denumire": "PRIMĂRIA SATULUI TĂNĂTARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005383",
+      "denumire": "PRIMĂRIA COMUNEI TĂNĂTARII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003781",
+      "denumire": "PRIMĂRIA COMUNEI UCRAINCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003703",
+      "denumire": "PRIMĂRIA SATULUI URSOAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003758",
+      "denumire": "PRIMĂRIA COMUNEI ZAIM",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004238",
+      "denumire": "PRIMĂRIA COMUNEI BEŞTEMAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004261",
+      "denumire": "PRIMĂRIA COMUNEI BĂIUŞ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004191",
+      "denumire": "PRIMĂRIA COMUNEI SĂRĂŢICA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004124",
+      "denumire": "PRIMĂRIA SATULUI SĂRATA-RĂZEŞI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004250",
+      "denumire": "PRIMĂRIA ORAŞULUI IARGARA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004135",
+      "denumire": "PRIMĂRIA ORAŞULUI LEOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005936",
+      "denumire": "PRIMĂRIA SATULUI BOROGANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004249",
+      "denumire": "PRIMĂRIA COMUNEI CAZANGIC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004113",
+      "denumire": "PRIMĂRIA SATULUI CEADÎR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005866",
+      "denumire": "PRIMĂRIA COMUNEI CNEAZEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004098",
+      "denumire": "PRIMĂRIA SATULUI COLIBABOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004180",
+      "denumire": "PRIMĂRIA SATULUI COVURLUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004168",
+      "denumire": "PRIMĂRIA SATULUI CUPCUI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004146",
+      "denumire": "PRIMĂRIA SATULUI FILIPENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004157",
+      "denumire": "PRIMĂRIA COMUNEI HĂNĂSENII NOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005855",
+      "denumire": "PRIMĂRIA SATULUI ORAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004216",
+      "denumire": "PRIMĂRIA SATULUI ROMANOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005844",
+      "denumire": "PRIMĂRIA SATULUI SÎRMA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004087",
+      "denumire": "PRIMĂRIA COMUNEI SĂRATA NOUĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004227",
+      "denumire": "PRIMĂRIA COMUNEI SĂRĂTENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004065",
+      "denumire": "PRIMĂRIA COMUNEI TIGHECI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004076",
+      "denumire": "PRIMĂRIA SATULUI TOCHILE-RĂDUCANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004272",
+      "denumire": "PRIMĂRIA SATULUI TOMAI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004179",
+      "denumire": "PRIMĂRIA COMUNEI TOMAIUL NOU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004205",
+      "denumire": "PRIMĂRIA COMUNEI VOZNESENI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007538",
+      "denumire": "PRIMĂRIA ORAŞULUI TVARDIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006069",
+      "denumire": "PRIMĂRIA ORAŞULUI TARACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007516",
+      "denumire": "PRIMĂRIA COMUNEI ALBOTA DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008270",
+      "denumire": "PRIMĂRIA COMUNEI ALBOTA DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007169",
+      "denumire": "PRIMĂRIA SATULUI ALUATU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007583",
+      "denumire": "PRIMĂRIA SATULUI BALABANU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004799",
+      "denumire": "PRIMĂRIA SATULUI BORCEAG",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007549",
+      "denumire": "PRIMĂRIA COMUNEI BUDĂI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007147",
+      "denumire": "PRIMĂRIA SATULUI CAIRACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007103",
+      "denumire": "PRIMĂRIA COMUNEI CEALÎC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007701",
+      "denumire": "PRIMĂRIA SATULUI CORTEN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004836",
+      "denumire": "PRIMĂRIA SATULUI MUSAITU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007550",
+      "denumire": "PRIMĂRIA SATULUI NOVOSIOLOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601007000",
+      "denumire": "PRIMĂRIA COMUNEI SALCIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601008269",
+      "denumire": "PRIMĂRIA SATULUI VALEA PERJEI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004847",
+      "denumire": "PRIMĂRIA COMUNEI VINOGRADOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005224",
+      "denumire": "PRIMĂRIA COMUNEI ALAVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006232",
+      "denumire": "PRIMĂRIA SATULUI BREZOAIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005316",
+      "denumire": "PRIMĂRIA SATULUI CARAHASANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006209",
+      "denumire": "PRIMĂRIA SATULUI CIOBURCIU",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005280",
+      "denumire": "PRIMĂRIA SATULUI COPCEAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005327",
+      "denumire": "PRIMĂRIA SATULUI CROCMAZ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005350",
+      "denumire": "PRIMĂRIA SATULUI CĂPLANI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005246",
+      "denumire": "PRIMĂRIA SATULUI ERMOCLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005268",
+      "denumire": "PRIMĂRIA SATULUI MARIANCA DE JOS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005372",
+      "denumire": "PRIMĂRIA SATULUI PALANCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005257",
+      "denumire": "PRIMĂRIA SATULUI POPEASCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006243",
+      "denumire": "PRIMĂRIA COMUNEI PURCARI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005279",
+      "denumire": "PRIMĂRIA SATULUI SEMIONOVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006254",
+      "denumire": "PRIMĂRIA SATULUI SLOBOZIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006265",
+      "denumire": "PRIMĂRIA SATULUI TALMAZA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006195",
+      "denumire": "PRIMĂRIA SATULUI TUDORA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005291",
+      "denumire": "PRIMĂRIA SATULUI VOLINTIRI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003806",
+      "denumire": "PRIMĂRIA COMUNEI GRĂDINIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005235",
+      "denumire": "PRIMĂRIA COMUNEI RĂSCĂIEŢI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006210",
+      "denumire": "PRIMĂRIA ORAŞULUI ŞTEFAN VODĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601006184",
+      "denumire": "PRIMĂRIA SATULUI ANTONEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005349",
+      "denumire": "PRIMĂRIA SATULUI FEŞTELIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005338",
+      "denumire": "PRIMĂRIA SATULUI OLĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601005305",
+      "denumire": "PRIMĂRIA SATULUI ŞTEFĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601009060",
+      "denumire": "PRIMĂRIA SATULUI VARNIŢA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004353",
+      "denumire": "PRIMĂRIA OR.VULCĂNEŞTI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003839",
+      "denumire": "PRIMĂRIA S.BEŞALMA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010725",
+      "denumire": "PRIMĂRIA S.BEŞGHIOZ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004364",
+      "denumire": "PRIMĂRIA S.CIŞMICHIOI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004434",
+      "denumire": "PRIMĂRIA MUNICIPIULUI CEADÎR-LUNGA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601000285",
+      "denumire": "PRIMĂRIA MUN.COMRAT",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004283",
+      "denumire": "PRIMĂRIA S.AVDARMA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004401",
+      "denumire": "PRIMĂRIA S.BAURCI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004319",
+      "denumire": "PRIMĂRIA S.BUGEAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004375",
+      "denumire": "PRIMĂRIA S.CARBALIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004445",
+      "denumire": "PRIMĂRIA S.CAZACLIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004308",
+      "denumire": "PRIMĂRIA S.CHIOSELIA RUSĂ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004397",
+      "denumire": "PRIMĂRIA S.CHIRIET-LUNGA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003851",
+      "denumire": "PRIMĂRIA S.CHIRSOVA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003873",
+      "denumire": "PRIMĂRIA S.CIOC-MAIDAN",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010736",
+      "denumire": "PRIMĂRIA S.CONGAZ",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004320",
+      "denumire": "PRIMĂRIA COM.CONGAZCICUL DE SUS",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601010747",
+      "denumire": "PRIMĂRIA S.COPCEAC",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003840",
+      "denumire": "PRIMĂRIA S.COTOVSCOE",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004294",
+      "denumire": "PRIMĂRIA S.DEZGHINGEA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004342",
+      "denumire": "PRIMĂRIA S.ETULIA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601003862",
+      "denumire": "PRIMĂRIA S.FERAPONTIEVCA",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004456",
+      "denumire": "PRIMĂRIA S.GAIDAR",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004412",
+      "denumire": "PRIMĂRIA S.JOLTAI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004331",
+      "denumire": "PRIMĂRIA COMUNEI SVETLÎI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "APL1-1007601004423",
+      "denumire": "PRIMĂRIA S.TOMAI",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-GUSTAR-09",
+      "denumire": "Sens Music - Gustar Music & Food Festival",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ORG-GAGAUZ-HEDERLEZ-19",
+      "denumire": "Direcția Generală Cultură Găgăuzia & Complexul AT-ProLin",
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ev_001",
+      "denumire": null,
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ev_002",
+      "denumire": null,
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ev_003",
+      "denumire": null,
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ev_004",
+      "denumire": null,
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    },
+    {
+      "id": "ev_005",
+      "denumire": null,
+      "match": true,
+      "notes": "Verified against source URL and record consistency."
+    }
+  ]
+}

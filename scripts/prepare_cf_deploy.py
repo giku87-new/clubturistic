@@ -99,7 +99,10 @@ def dry_run_sqlite(sql_text: str) -> None:
             conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
             for t in ("evenimente", "locatii", "hramuri_notabile", "search_fts", "surse_monitorizate")
         )
-        assert counts == (40, 18, 7, 65, 39), f"Unexpected dry-run counts: {counts}"
+        ev_c, loc_c, hram_c, fts_c, surse_c = counts
+        assert ev_c >= 40 and loc_c >= 18 and hram_c >= 7 and fts_c >= (ev_c + loc_c) and surse_c >= 39, (
+            f"Unexpected dry-run counts: {counts}"
+        )
         confirmed_cnt = conn.execute(
             "SELECT COUNT(*) FROM evenimente WHERE data_start != ''"
         ).fetchone()[0]

@@ -54,6 +54,20 @@ export const SEO_HUBS = {
       "Selecție verificată de festivaluri, târguri de producători, concerte și zile ale ușilor deschise din Republica Moldova. Fiecare eveniment are surse media oficiale și poate fi salvat direct în calendar.",
     kind: "events_all",
     filterValue: "",
+    faqs: [
+      {
+        q: "Cum găsesc evenimentele care au loc în acest weekend în Moldova?",
+        a: "Pe ClubTuristic.md poți folosi planificatorul pe următoarele 7 zile de pe pagina principală sau lista verificată de pe această pagină, unde fiecare eveniment include data confirmată, localitatea și sursa oficială.",
+      },
+      {
+        q: "Pot salva un eveniment direct în Google Calendar sau Apple Calendar?",
+        a: "Da. Fiecare eveniment are buton de salvare în Google Calendar și fișier .ics compatibil cu Apple Calendar și Outlook.",
+      },
+      {
+        q: "Sunt evenimentele de pe ClubTuristic.md verificate?",
+        a: "Da, includem exclusiv evenimente, târguri și festivaluri documentate prin surse media sau pagini oficiale ale organizatorilor.",
+      },
+    ],
   },
   "/evenimente-chisinau": {
     title: "Evenimente în Chișinău — Festivaluri, Târguri & Concerte | ClubTuristic.md",
@@ -64,6 +78,16 @@ export const SEO_HUBS = {
       "Calendarul evenimentelor verificate din municipiul Chișinău — de la târgurile săptămânale EcoLocal și festivalurile din parcuri până la seri culturale și degustări.",
     kind: "events_region",
     filterValue: "Chișinău",
+    faqs: [
+      {
+        q: "Ce târguri și festivaluri au loc regulat în Chișinău?",
+        a: "Printre evenimentele recurente din Chișinău se numără târgurile de producători locali (precum EcoLocal), festivalurile gastronomice și concertele culturale din parcurile orașului.",
+      },
+      {
+        q: "Există evenimente cu intrare gratuită în Chișinău?",
+        a: "Da, multe târguri în aer liber, expoziții și sărbători urbane din Chișinău au acces gratuit; prețul de intrare este indicat pe fiecare card și în fișa evenimentului.",
+      },
+    ],
   },
   "/evenimente-orhei": {
     title: "Evenimente în Orhei & Orheiul Vechi — Festivaluri & Tradiții | ClubTuristic.md",
@@ -74,6 +98,16 @@ export const SEO_HUBS = {
       "Orheiul Vechi, Butuceni și Trebujeni găzduiesc unele dintre cele mai iubite festivaluri în aer liber din Moldova. Vezi calendarul verificat al edițiilor și evenimentelor din zonă.",
     kind: "events_raion",
     filterValue: "Orhei",
+    faqs: [
+      {
+        q: "Cât de departe este Orheiul Vechi de Chișinău?",
+        a: "Rezervația Orheiul Vechi și satul Butuceni se află la aproximativ 55–60 km nord-est de Chișinău, la circa o oră de mers cu mașina.",
+      },
+      {
+        q: "Ce tipuri de evenimente se organizează la Butuceni și Orheiul Vechi?",
+        a: "În zonă au loc festivaluri de muzică în aer liber, evenimente gastronomice tradiționale, ateliere meșteșugărești și zile dedicate turismului rural.",
+      },
+    ],
   },
   "/crame-moldova": {
     title: "Crame din Moldova de Vizitat — Degustări & Zilele Ușilor Deschise | ClubTuristic.md",
@@ -84,6 +118,16 @@ export const SEO_HUBS = {
       "De la orașele subterane Cricova și Mileștii Mici până la castele și crame boutique din Codri și sudul Moldovei — descoperă locurile verificate pentru turism vitivinicol.",
     kind: "locatii_cat",
     filterValue: "Cramă & Resort Turistic",
+    faqs: [
+      {
+        q: "Este necesară rezervare pentru a vizita cramele din Moldova?",
+        a: "Pentru majoritatea tururilor ghidate și degustărilor (Cricova, Mileștii Mici, Castel Mimi, Purcari, Asconi etc.) este recomandată rezervarea prealabilă; detaliile exacte sunt afișate pe pagina fiecărei crame.",
+      },
+      {
+        q: "Care sunt cele mai apropiate crame de Chișinău?",
+        a: "Cricova și Mileștii Mici sunt la aproximativ 15–20 km de Chișinău, iar în raza de 40–60 km se află crame precum Castel Mimi, Asconi sau Château Vartely.",
+      },
+    ],
   },
   "/pensiuni-moldova": {
     title: "Pensiuni Autentice & Gastronomie Tradițională din Moldova | ClubTuristic.md",
@@ -94,6 +138,16 @@ export const SEO_HUBS = {
       "Pensiuni verificate unde poți gusta plăcinte la cuptor, zeamă de casă, mămăligă și vin local, cu detalii reale despre program, rezervare și distanța din Chișinău.",
     kind: "locatii_cat",
     filterValue: "Pensiune & Gastronomie",
+    faqs: [
+      {
+        q: "Unde găsesc pensiuni tradiționale autentice în Moldova?",
+        a: "Zonele cele mai populare pentru pensiuni rurale cu gastronomie locală sunt Butuceni și Trebujeni (Orheiul Vechi), sud-estul (Palanca, Purcari), UTA Găgăuzia și nordul Moldovei.",
+      },
+      {
+        q: "Pot merge la masă la pensiuni fără cazare?",
+        a: "Multe pensiuni primesc vizitatori și doar pentru prânz sau cină tradițională, de regulă cu programare telefonică prealabilă.",
+      },
+    ],
   },
   "/hramuri-moldova": {
     title: "Hramuri Urbane Verificate din Republica Moldova | ClubTuristic.md",
@@ -104,6 +158,16 @@ export const SEO_HUBS = {
       "Lista exclusivă a marilor hramuri urbane din Republica Moldova documentate în surse oficiale și presă, cu program confirmat și tradiții locale autentice.",
     kind: "hramuri",
     filterValue: "",
+    faqs: [
+      {
+        q: "Când este Hramul orașului Chișinău?",
+        a: "Hramul orașului Chișinău este sărbătorit anual pe 14 octombrie (Acoperământul Maicii Domnului), cu concerte, târguri de meșteșugari și activități în centrul capitalei.",
+      },
+      {
+        q: "De ce sunt listate doar hramurile urbane pe ClubTuristic.md?",
+        a: "Includem exclusiv hramurile majore documentate oficial în presă și pe paginile primăriilor, cu program verificabil pentru vizitatori.",
+      },
+    ],
   },
 };
 
@@ -384,6 +448,7 @@ export function renderSsrDetailHtml(itemType, item) {
           <section>
             <h2 class="font-editorial text-2xl text-[#141414] mb-3.5">Surse Media, Anunțuri &amp; Linkuri Oficiale</h2>
             <div class="space-y-2.5">
+              ${item.link_oficial ? `
               <a href="${esc(safeHref(item.link_oficial))}" target="_blank" rel="noopener noreferrer"
                  class="flex items-center justify-between p-4 rounded-2xl border border-[#B91C3C]/30 bg-[#FFF1F3]/50 hover:bg-[#FFF1F3] transition">
                 <div>
@@ -391,7 +456,15 @@ export function renderSsrDetailHtml(itemType, item) {
                   <div class="text-xs text-stone-600 break-all mt-0.5">${esc(item.link_oficial)}</div>
                 </div>
                 <span class="px-4 py-2 rounded-full bg-[#B91C3C] text-white text-xs font-bold ml-3 whitespace-nowrap">Vizitează ↗</span>
-              </a>
+              </a>` : `
+              <a href="https://www.google.com/search?q=${encodeURIComponent(`${item.titlu} ${item.localitate || ""} Moldova`)}" target="_blank" rel="noopener noreferrer"
+                 class="flex items-center justify-between p-4 rounded-2xl border border-[#B91C3C]/30 bg-[#FFF1F3]/50 hover:bg-[#FFF1F3] transition">
+                <div>
+                  <div class="text-xs font-extrabold text-[#B91C3C]">Caută pagina oficială &amp; bilete pe Google</div>
+                  <div class="text-xs text-stone-600 break-all mt-0.5">${esc(item.titlu)} — ${esc(item.localitate || "Moldova")}</div>
+                </div>
+                <span class="px-4 py-2 rounded-full bg-[#B91C3C] text-white text-xs font-bold ml-3 whitespace-nowrap">Caută ↗</span>
+              </a>`}
               ${surseCards}
             </div>
           </section>
@@ -519,6 +592,23 @@ export async function renderHubPage(hubPath, env, origin, securityHeaders = {}) 
     )
     .join(" • ");
 
+  const faqs = hub.faqs || [];
+  const faqLd = faqs.length
+    ? [
+        {
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: f.a,
+            },
+          })),
+        },
+      ]
+    : [];
+
   const jsonLd = safeJsonLd({
     "@context": "https://schema.org",
     "@graph": [
@@ -539,8 +629,25 @@ export async function renderHubPage(hubPath, env, origin, securityHeaders = {}) 
           url: itemKind === "hram" ? safeHref(r.link_oficial) : `${origin}/${itemKind}/${r.slug}`,
         })),
       },
+      ...faqLd,
     ],
   });
+
+  const faqHtml = faqs.length
+    ? `<section class="mt-12 bg-[#FAF8F5] border border-stone-200 rounded-3xl p-6 sm:p-8">
+        <h2 class="font-editorial text-2xl text-[#141414] mb-4">Întrebări frecvente</h2>
+        <div class="space-y-3">
+          ${faqs
+            .map(
+              (f) => `<details class="bg-white border border-stone-200 rounded-2xl p-4">
+              <summary class="font-bold text-sm text-[#141414] cursor-pointer">${esc(f.q)}</summary>
+              <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">${esc(f.a)}</p>
+            </details>`
+            )
+            .join("")}
+        </div>
+      </section>`
+    : "";
 
   const html = `<!DOCTYPE html>
 <html lang="ro">
@@ -590,6 +697,7 @@ export async function renderHubPage(hubPath, env, origin, securityHeaders = {}) 
     <div class="grid grid-cols-1 ${itemKind === "hram" ? "md:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4"} gap-x-6 gap-y-9">
       ${cardsHtml}
     </div>
+    ${faqHtml}
   </main>
 
   <footer class="bg-[#141414] text-stone-400 py-10 px-4 sm:px-8 text-xs mt-16">
@@ -611,6 +719,144 @@ export async function renderHubPage(hubPath, env, origin, securityHeaders = {}) 
     headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Cache-Control": "public, max-age=300",
+      ...securityHeaders,
+    },
+  });
+}
+
+function xmlEsc(val) {
+  return String(val ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+export async function renderLlmsTxt(env, origin, securityHeaders = {}) {
+  const [evCnt, locCnt, hramCnt] = await Promise.all([
+    env.DB.prepare("SELECT COUNT(*) AS c FROM evenimente").first(),
+    env.DB.prepare("SELECT COUNT(*) AS c FROM locatii").first(),
+    env.DB.prepare("SELECT COUNT(*) AS c FROM hramuri_notabile").first(),
+  ]);
+
+  const md = `# ClubTuristic.md
+
+> Ghid turistic și planificator pe 7 zile pentru evenimente, festivaluri, târguri locale, crame și pensiuni autentice verificate din Republica Moldova (${evCnt?.c || 0} evenimente, ${locCnt?.c || 0} crame și pensiuni, ${hramCnt?.c || 0} hramuri urbane).
+
+## Ghiduri Principale
+- [Planificator 7 Zile (Acasă)](${origin}/): Evenimente în următoarele 7 zile, căutare, distanțe și export .ics / Google Calendar.
+- [Evenimente în Weekend în Moldova](${origin}/evenimente-weekend-moldova): Festivaluri, târguri de producători și zile ale ușilor deschise.
+- [Evenimente în Chișinău](${origin}/evenimente-chisinau): Târguri, festivaluri gastronomice și evenimente culturale din capitală.
+- [Evenimente în Orhei & Orheiul Vechi](${origin}/evenimente-orhei): Festivaluri în aer liber, Butuceni și Trebujeni.
+- [Crame din Moldova](${origin}/crame-moldova): Vinării, degustări, program de vizită și coordonate GPS.
+- [Pensiuni Autentice din Moldova](${origin}/pensiuni-moldova): Gospodării rurale și gastronomie tradițională.
+- [Hramuri Urbane din Moldova](${origin}/hramuri-moldova): Sărbători oficiale documentate ale orașelor din Republica Moldova.
+
+## Index Complet & Feed-uri
+- [Catalog complet Markdown pentru asistenți AI](${origin}/llms-full.txt): Toate evenimentele, locațiile și hramurile verificate cu date, prețuri, localități și surse oficiale.
+- [Feed RSS Evenimente](${origin}/feed.xml): Flux RSS 2.0 cu evenimentele actuale și viitoare.
+- [Sitemap XML](${origin}/sitemap.xml): Lista completă de URL-uri indexabile.
+`;
+
+  return new Response(md, {
+    status: 200,
+    headers: {
+      "Content-Type": "text/markdown; charset=utf-8",
+      "Cache-Control": "public, max-age=1800",
+      ...securityHeaders,
+    },
+  });
+}
+
+export async function renderLlmsFullTxt(env, origin, securityHeaders = {}) {
+  const [evRes, locRes, hramRes] = await Promise.all([
+    env.DB.prepare("SELECT slug, titlu, tip, localitate, raion, regiune, data_text, data_start, pret_intrare, descriere_scurta, link_oficial FROM evenimente ORDER BY data_start DESC, este_recomandat DESC").all(),
+    env.DB.prepare("SELECT slug, titlu, categorie, localitate, raion, regiune, program_vizita, buget_orientativ, descriere_scurta, link_oficial FROM locatii ORDER BY este_recomandat DESC").all(),
+    env.DB.prepare("SELECT titlu, regiune, data_text, descriere, link_oficial FROM hramuri_notabile ORDER BY id ASC").all(),
+  ]);
+
+  const lines = [
+    "# ClubTuristic.md — Catalog Verificat Republica Moldova",
+    "",
+    `Sursă oficială: ${origin}/`,
+    "",
+    "## Evenimente, Festivaluri și Târguri Verificate",
+  ];
+
+  for (const e of evRes.results || []) {
+    const dt = e.data_start ? `${e.data_text} (${e.data_start})` : e.data_text;
+    lines.push(
+      `- **${e.titlu}** (${e.tip}) — ${e.localitate}, ${e.raion} | Când: ${dt} | Intrare: ${e.pret_intrare} | Pagină: ${origin}/eveniment/${e.slug} | Sursă: ${e.link_oficial} — ${String(e.descriere_scurta || "").slice(0, 180)}`
+    );
+  }
+
+  lines.push("", "## Crame, Pensiuni și Obiective Turistice");
+  for (const l of locRes.results || []) {
+    lines.push(
+      `- **${l.titlu}** (${l.categorie}) — ${l.localitate}, ${l.raion} | Program: ${l.program_vizita} | Buget: ${l.buget_orientativ} | Pagină: ${origin}/locatie/${l.slug} | Sursă: ${l.link_oficial} — ${String(l.descriere_scurta || "").slice(0, 180)}`
+    );
+  }
+
+  lines.push("", "## Hramuri Urbane Oficiale");
+  for (const h of hramRes.results || []) {
+    lines.push(
+      `- **${h.titlu}** (${h.regiune}) | Data: ${h.data_text} | Sursă: ${h.link_oficial} — ${String(h.descriere || "").slice(0, 180)}`
+    );
+  }
+
+  return new Response(lines.join("\n") + "\n", {
+    status: 200,
+    headers: {
+      "Content-Type": "text/markdown; charset=utf-8",
+      "Cache-Control": "public, max-age=1800",
+      ...securityHeaders,
+    },
+  });
+}
+
+export async function renderRssFeed(env, origin, securityHeaders = {}) {
+  const evRes = await env.DB.prepare(
+    "SELECT slug, titlu, tip, localitate, raion, data_text, data_start, pret_intrare, descriere_scurta, actualizat_la FROM evenimente ORDER BY CASE WHEN data_start >= date('now') THEN 0 ELSE 1 END, data_start ASC, este_recomandat DESC LIMIT 50"
+  ).all();
+
+  const nowRfc = new Date().toUTCString();
+  const itemsXml = (evRes.results || [])
+    .map((e) => {
+      const link = `${origin}/eveniment/${encodeURIComponent(e.slug)}`;
+      const dtIso = String(e.data_start || e.actualizat_la || "").slice(0, 10);
+      const parsedDt = /^\d{4}-\d{2}-\d{2}$/.test(dtIso) ? new Date(`${dtIso}T09:00:00Z`) : new Date();
+      const pubDate = Number.isNaN(parsedDt.getTime()) ? nowRfc : parsedDt.toUTCString();
+      const desc = `${e.tip} • ${e.localitate}, ${e.raion} • ${e.data_text} • ${e.pret_intrare}. ${e.descriere_scurta || ""}`;
+      return `    <item>
+      <title>${xmlEsc(e.titlu)}</title>
+      <link>${xmlEsc(link)}</link>
+      <guid isPermaLink="true">${xmlEsc(link)}</guid>
+      <pubDate>${xmlEsc(pubDate)}</pubDate>
+      <description>${xmlEsc(desc)}</description>
+    </item>`;
+    })
+    .join("\n");
+
+  const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ClubTuristic.md — Evenimente și Festivaluri Verificate din Moldova</title>
+    <link>${xmlEsc(origin)}/</link>
+    <atom:link href="${xmlEsc(origin)}/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Evenimente, târguri locale, crame și festivaluri verificate din Republica Moldova.</description>
+    <language>ro-MD</language>
+    <lastBuildDate>${xmlEsc(nowRfc)}</lastBuildDate>
+${itemsXml}
+  </channel>
+</rss>
+`;
+
+  return new Response(rss, {
+    status: 200,
+    headers: {
+      "Content-Type": "application/rss+xml; charset=utf-8",
+      "Cache-Control": "public, max-age=1800",
       ...securityHeaders,
     },
   });

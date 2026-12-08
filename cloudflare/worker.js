@@ -20,6 +20,9 @@ import {
   SEO_HUBS,
   buildSeoJsonLd,
   renderHubPage,
+  renderLlmsFullTxt,
+  renderLlmsTxt,
+  renderRssFeed,
   renderSsrDetailHtml,
   renderSsrHomeCards,
 } from "./seo_ssr.js";
@@ -768,8 +771,31 @@ export default {
       if (method === "GET" && SEO_HUBS[pathname]) {
         return renderHubPage(pathname, env, url.origin, SECURITY_HEADERS);
       }
+      if (method === "GET" && pathname === "/llms.txt") {
+        return renderLlmsTxt(env, url.origin, SECURITY_HEADERS);
+      }
+      if (method === "GET" && pathname === "/llms-full.txt") {
+        return renderLlmsFullTxt(env, url.origin, SECURITY_HEADERS);
+      }
+      if (method === "GET" && (pathname === "/feed.xml" || pathname === "/rss.xml")) {
+        return renderRssFeed(env, url.origin, SECURITY_HEADERS);
+      }
       if (method === "GET" && pathname === "/robots.txt") {
-        const body = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nSitemap: ${url.origin}/sitemap.xml\n`;
+        const aiAgents = [
+          "Googlebot",
+          "Google-Extended",
+          "Bingbot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "GPTBot",
+          "PerplexityBot",
+          "ClaudeBot",
+          "Claude-SearchBot",
+        ];
+        const rules = ["*", ...aiAgents]
+          .map((ua) => `User-agent: ${ua}\nAllow: /\nDisallow: /admin\nDisallow: /api/`)
+          .join("\n\n");
+        const body = `${rules}\n\nSitemap: ${url.origin}/sitemap.xml\n# AI index: ${url.origin}/llms.txt\n`;
         return new Response(body, {
           status: 200,
           headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600", ...SECURITY_HEADERS },

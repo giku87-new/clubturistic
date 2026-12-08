@@ -733,7 +733,7 @@ export default {
     const { pathname, searchParams } = url;
     const method = request.method.toUpperCase();
 
-    if (url.hostname === "www.clubturistic.md" || url.hostname.endsWith(".workers.dev")) {
+    if (url.hostname === "www.clubturistic.md") {
       return Response.redirect(`https://clubturistic.md${pathname}${url.search}`, 301);
     }
 

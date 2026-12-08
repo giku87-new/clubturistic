@@ -31,6 +31,8 @@ const SECURITY_HEADERS = {
   "X-Content-Type-Options": "nosniff",
   "X-Frame-Options": "DENY",
   "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "Permissions-Policy": "camera=(), microphone=(), payment=()",
 };
 
 const HTML_HEADERS = {
@@ -565,9 +567,17 @@ async function handleGetStats(env) {
 }
 
 async function handleCreatePropunere(request, env) {
+  const contentLen = parseInt(request.headers.get("Content-Length") || "0", 10);
+  if (contentLen > 8192) {
+    return jsonResponse({ detail: "Payload prea mare (max 8 KB)." }, 413);
+  }
+  const rawText = await request.text();
+  if (rawText.length > 8192) {
+    return jsonResponse({ detail: "Payload prea mare (max 8 KB)." }, 413);
+  }
   let body;
   try {
-    body = await request.json();
+    body = JSON.parse(rawText);
   } catch {
     return jsonResponse({ detail: "JSON invalid" }, 400);
   }
@@ -733,8 +743,32 @@ export default {
     const { pathname, searchParams } = url;
     const method = request.method.toUpperCase();
 
-    if (url.hostname === "www.clubturistic.md") {
+    if (url.hostname === "www.clubturistic.md" || url.hostname.endsWith(".workers.dev")) {
       return Response.redirect(`https://clubturistic.md${pathname}${url.search}`, 301);
+    }
+
+    if (!(method === "GET" || method === "HEAD" || (method === "POST" && pathname === "/api/propuneri"))) {
+      return new Response("Method Not Allowed", {
+        status: 405,
+        headers: { Allow: "GET, HEAD", "Cache-Control": "no-store", ...SECURITY_HEADERS },
+      });
+    }
+
+    const lowPath = pathname.toLowerCase();
+    if (
+      lowPath.startsWith("/.env") ||
+      lowPath.startsWith("/.git") ||
+      lowPath.startsWith("/wp-admin") ||
+      lowPath.startsWith("/wp-login") ||
+      lowPath.endsWith(".sql") ||
+      lowPath.endsWith(".db") ||
+      lowPath.endsWith(".sqlite") ||
+      lowPath.endsWith(".bak")
+    ) {
+      return new Response("Not Found", {
+        status: 404,
+        headers: { "Cache-Control": "no-store", ...SECURITY_HEADERS },
+      });
     }
 
     console.log(JSON.stringify({ message: "incoming_request", method, path: pathname }));
